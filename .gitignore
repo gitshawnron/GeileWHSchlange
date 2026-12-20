@@ -1,0 +1,4 @@
+csv-local/
+local-private/
+*.part
+__pycache__/
