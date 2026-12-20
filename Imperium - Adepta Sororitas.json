@@ -6,10 +6,10 @@
     "authorName": "",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 1,
+    "gameSystemRevision": 19,
     "library": false,
     "readme": "Private rule reference update — 2026-12-20. Based on the existing tested catalogue, checked against the faction data snapshot dated 2026-12-19 and Wahapedia’s Adepta Sororitas 11e faction page (Faction Pack 1.5). Added independently worded play references; consult the official faction pack and errata for authoritative rules. https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/",
-    "revision": 26,
+    "revision": 27,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2462,42 +2462,242 @@
                     "id": "4998-13e3-d158-c136",
                     "hidden": false,
                     "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Priority Assets, Take and Hold.\nIn Chapter Approved 2026–27, the selected detachments determine which dispositions are available. Compare the chosen disposition with the opponent’s choice to identify the relevant primary mission."
-                  },
+                  }
+                ],
+                "profiles": [
                   {
-                    "name": "Stratagem: Righteous Vengeance (1 CP)",
+                    "name": "Righteous Vengeance (1 CP)",
                     "id": "49c2-5490-177d-77b2",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase, before choosing the unit to fight.\nTarget: One friendly ADEPTA SORORITAS unit not yet selected to fight.\nEffect: For the remainder of this phase, re-roll melee hit rolls; if the unit is Below Half-strength, melee wound rolls may also be re-rolled."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Fight phase, before choosing the unit to fight."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS unit not yet selected to fight."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "For the remainder of this phase, re-roll melee hit rolls; if the unit is Below Half-strength, melee wound rolls may also be re-rolled."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Divine Intervention (1 CP)",
+                    "name": "Divine Intervention (1 CP)",
                     "id": "dd12-95e1-2465-780b",
                     "hidden": false,
-                    "description": "Type: Epic Deed Stratagem\nCP: 1\nWhen: Any phase, immediately following the destruction of the model.\nTarget: One friendly ADEPTA SORORITAS CHARACTER model, despite it being destroyed.\nEffect: Optionally spend 1–3 Miracle dice. When the phase ends, return the model near its destruction point (as close as possible), outside Engagement Range. It returns independently, not attached, with Starting Strength 1. Remaining wounds = D3 + number of Miracle dice spent, capped at its original wounds.\nRestrictions / FAQ: Not available for SAINT CELESTINE. Each CHARACTER may benefit only once in the battle. FAQ: Miracle dice generated upon this character’s destruction may be spent here."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Any phase, immediately following the destruction of the model."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS CHARACTER model, despite it being destroyed."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Optionally spend 1–3 Miracle dice. When the phase ends, return the model near its destruction point (as close as possible), outside Engagement Range. It returns independently, not attached, with Starting Strength 1. Remaining wounds = D3 + number of Miracle dice spent, capped at its original wounds."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "Not available for SAINT CELESTINE. Each CHARACTER may benefit only once in the battle. FAQ: Miracle dice generated upon this character’s destruction may be spent here."
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Suffering and Sacrifice (1 CP)",
+                    "name": "Suffering and Sacrifice (1 CP)",
                     "id": "34e4-a19e-3111-d973",
                     "hidden": false,
-                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Beginning of the Fight phase.\nTarget: One friendly ADEPTA SORORITAS INFANTRY or ADEPTA SORORITAS WALKER unit.\nEffect: For this phase, enemy models in Engagement Range must direct their attacks at the targeted unit when choosing attack targets."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Beginning of the Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS INFANTRY or ADEPTA SORORITAS WALKER unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "For this phase, enemy models in Engagement Range must direct their attacks at the targeted unit when choosing attack targets."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Praise the Fallen (1 CP)",
+                    "name": "Praise the Fallen (1 CP)",
                     "id": "1bfd-ee68-4831-59d5",
                     "hidden": false,
-                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Opponent’s Shooting phase, immediately after an enemy unit finishes shooting.\nTarget: One friendly ADEPTA SORORITAS unit from which those attacks destroyed at least one model.\nEffect: The friendly unit may retaliate with shooting as in your Shooting phase, exclusively against the enemy shooter and only if that enemy is an eligible target."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Opponent’s Shooting phase, immediately after an enemy unit finishes shooting."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS unit from which those attacks destroyed at least one model."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "The friendly unit may retaliate with shooting as in your Shooting phase, exclusively against the enemy shooter and only if that enemy is an eligible target."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Spirit of the Martyr (2 CP)",
+                    "name": "Spirit of the Martyr (2 CP)",
                     "id": "56fc-45e2-01f6-ff3b",
                     "hidden": false,
-                    "description": "Type: Strategic Ploy Stratagem\nCP: 2\nWhen: Fight phase, immediately following enemy attack target selection.\nTarget: One friendly ADEPTA SORORITAS unit targeted by those attacks.\nEffect: For the rest of the phase, keep each destroyed model that has not fought yet in play until its attacker completes its attacks. That model may fight, then is removed."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Fight phase, immediately following enemy attack target selection."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS unit targeted by those attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "For the rest of the phase, keep each destroyed model that has not fought yet in play until its attacker completes its attacks. That model may fight, then is removed."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Sanctified Immolation (1 CP)",
+                    "name": "Sanctified Immolation (1 CP)",
                     "id": "4106-e42d-c2c9-79ef",
                     "hidden": false,
-                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Any phase, on destruction of the model.\nTarget: A just-destroyed friendly ADEPTA SORORITAS VEHICLE model with Deadly Demise.\nEffect: Trigger its Deadly Demise mortal wounds automatically rather than rolling D6 to determine whether they occur."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Any phase, on destruction of the model."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "A just-destroyed friendly ADEPTA SORORITAS VEHICLE model with Deadly Demise."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Trigger its Deadly Demise mortal wounds automatically rather than rolling D6 to determine whether they occur."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -2584,42 +2784,242 @@
                     "id": "055a-6118-9360-8440",
                     "hidden": false,
                     "description": "Detachment cost: 2 DP.\nAvailable Force Disposition: Purge the Foe.\nIn Chapter Approved 2026–27, the selected detachments determine which dispositions are available. Compare the chosen disposition with the opponent’s choice to identify the relevant primary mission."
-                  },
+                  }
+                ],
+                "profiles": [
                   {
-                    "name": "Stratagem: Lash of Guilt (1 CP)",
+                    "name": "Lash of Guilt (1 CP)",
                     "id": "a044-c2c0-ceeb-23b3",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Your Movement phase, immediately before the friendly unit Advances.\nTarget: One friendly PENITENT unit about to Advance.\nEffect: Advancing does not stop that unit from charging this turn. For PENITENT ENGINES, replace the Advance roll with +6\" Move for the current phase."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Your Movement phase, immediately before the friendly unit Advances."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly PENITENT unit about to Advance."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Advancing does not stop that unit from charging this turn. For PENITENT ENGINES, replace the Advance roll with +6\" Move for the current phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Passion of the Penitent (1 CP)",
+                    "name": "Passion of the Penitent (1 CP)",
                     "id": "0fe1-079f-937f-b091",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase, before choosing the unit to fight.\nTarget: One friendly PENITENT unit not yet chosen to fight this phase.\nEffect: For the remainder of the phase, successful unmodified melee hit rolls of 5 or 6 from PENITENT models in that unit become Critical Hits."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Fight phase, before choosing the unit to fight."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly PENITENT unit not yet chosen to fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "For the remainder of the phase, successful unmodified melee hit rolls of 5 or 6 from PENITENT models in that unit become Critical Hits."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Purity of Suffering (1 CP)",
+                    "name": "Purity of Suffering (1 CP)",
                     "id": "38ef-cbe9-e88e-12e0",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Opponent’s Shooting phase or either Fight phase, immediately after enemy attack targets are chosen.\nTarget: One friendly PENITENT unit selected as a target.\nEffect: PENITENT models in that unit gain Feel No Pain 4+ for the remainder of the phase."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Opponent’s Shooting phase or either Fight phase, immediately after enemy attack targets are chosen."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly PENITENT unit selected as a target."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "PENITENT models in that unit gain Feel No Pain 4+ for the remainder of the phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Final Redemption (1 CP)",
+                    "name": "Final Redemption (1 CP)",
                     "id": "6be6-37b8-6b1a-84eb",
                     "hidden": false,
-                    "description": "Type: Epic Deed Stratagem\nCP: 1\nWhen: Any phase, when the unit has just been destroyed.\nTarget: One friendly PENITENT unit destroyed while within range of an objective you control; eligible despite destruction.\nEffect: Keep control of that objective until an end-of-phase control check where your opponent has the higher Level of Control."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Any phase, when the unit has just been destroyed."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly PENITENT unit destroyed while within range of an objective you control; eligible despite destruction."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Keep control of that objective until an end-of-phase control check where your opponent has the higher Level of Control."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Devout Fanaticism (1 CP)",
+                    "name": "Devout Fanaticism (1 CP)",
                     "id": "5549-3383-fb98-f657",
                     "hidden": false,
-                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Opponent’s Shooting phase, immediately after an enemy unit finishes shooting.\nTarget: One friendly PENITENT unit targeted by that shooting.\nEffect: Make a surge move of up to D6\"."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Opponent’s Shooting phase, immediately after an enemy unit finishes shooting."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly PENITENT unit targeted by that shooting."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Make a surge move of up to D6\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Boundless Zeal (1 CP)",
+                    "name": "Boundless Zeal (1 CP)",
                     "id": "2df3-0f4b-6474-ea1e",
                     "hidden": false,
-                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Your Movement phase, immediately after the unit Falls Back.\nTarget: That friendly ADEPTA SORORITAS unit.\nEffect: For the remainder of the turn, it may either shoot or charge despite Falling Back. A PENITENT unit may do both."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Your Movement phase, immediately after the unit Falls Back."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "That friendly ADEPTA SORORITAS unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "For the remainder of the turn, it may either shoot or charge despite Falling Back. A PENITENT unit may do both."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -2706,42 +3106,242 @@
                     "id": "2f2c-53cb-b778-6804",
                     "hidden": false,
                     "description": "Detachment cost: 2 DP.\nAvailable Force Disposition: Priority Assets.\nIn Chapter Approved 2026–27, the selected detachments determine which dispositions are available. Compare the chosen disposition with the opponent’s choice to identify the relevant primary mission."
-                  },
+                  }
+                ],
+                "profiles": [
                   {
-                    "name": "Stratagem: Shield of Aversion (1 CP)",
+                    "name": "Shield of Aversion (1 CP)",
                     "id": "49be-6aa5-4e0b-7b9d",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Opponent’s Shooting phase or either Fight phase, immediately after enemy target selection.\nTarget: One friendly ADEPTA SORORITAS unit targeted by the attacker.\nEffect: Reduce incoming attack AP by one step, until that attacker finishes its attacks."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Opponent’s Shooting phase or either Fight phase, immediately after enemy target selection."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS unit targeted by the attacker."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Reduce incoming attack AP by one step, until that attacker finishes its attacks."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Righteous Blows (1 CP)",
+                    "name": "Righteous Blows (1 CP)",
                     "id": "8c42-b0fe-d48b-3073",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase, before selecting the unit to fight.\nTarget: One friendly ADEPTA SORORITAS unit not yet chosen to fight.\nEffect: Its melee weapons gain [LETHAL HITS] for this phase. If they kill any enemy models, choose one of the resulting casualties; that casualty’s unit takes a Battle-shock test."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Fight phase, before selecting the unit to fight."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS unit not yet chosen to fight."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Its melee weapons gain [LETHAL HITS] for this phase. If they kill any enemy models, choose one of the resulting casualties; that casualty’s unit takes a Battle-shock test."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Rites of Fire (1 CP)",
+                    "name": "Rites of Fire (1 CP)",
                     "id": "6809-51c7-be48-3a80",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Your Shooting phase, before choosing the unit to shoot.\nTarget: One friendly ADEPTA SORORITAS unit that disembarked this turn and has not been chosen to shoot.\nEffect: For this phase, add 1 to ranged wound rolls against enemy units within 6\" that are also in range of an objective marker. If those attacks kill any enemy models, choose one casualty; its unit takes a Battle-shock test."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Your Shooting phase, before choosing the unit to shoot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS unit that disembarked this turn and has not been chosen to shoot."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "For this phase, add 1 to ranged wound rolls against enemy units within 6\" that are also in range of an objective marker. If those attacks kill any enemy models, choose one casualty; its unit takes a Battle-shock test."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Blazing Ire (2 CP)",
+                    "name": "Blazing Ire (2 CP)",
                     "id": "712e-f00a-b077-8195",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 2\nWhen: Opponent’s Shooting phase, immediately after an enemy unit finishes shooting.\nTarget: One friendly ADEPTA SORORITAS TRANSPORT targeted by the enemy shooting.\nEffect: One embarked unit may disembark using the normal Movement-phase procedure, then shoot as during your Shooting phase. It may fire only at the enemy shooter and only if that enemy is eligible."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Opponent’s Shooting phase, immediately after an enemy unit finishes shooting."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS TRANSPORT targeted by the enemy shooting."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "One embarked unit may disembark using the normal Movement-phase procedure, then shoot as during your Shooting phase. It may fire only at the enemy shooter and only if that enemy is eligible."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Cleansing Flames (2 CP)",
+                    "name": "Cleansing Flames (2 CP)",
                     "id": "46e9-b8b6-9f1b-ae71",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 2\nWhen: Your Shooting phase, before selecting the unit to shoot.\nTarget: One friendly ADEPTA SORORITAS unit not yet chosen to shoot.\nEffect: Its [TORRENT] weapons gain [DEVASTATING WOUNDS] for the remainder of the phase."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Your Shooting phase, before selecting the unit to shoot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS unit not yet chosen to shoot."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Its [TORRENT] weapons gain [DEVASTATING WOUNDS] for the remainder of the phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Carry Forth the Faithful (1 CP)",
+                    "name": "Carry Forth the Faithful (1 CP)",
                     "id": "7f48-2450-a3a3-f286",
                     "hidden": false,
-                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Your Movement phase, immediately before the model Advances.\nTarget: One friendly ADEPTA SORORITAS TRANSPORT model about to Advance.\nEffect: For the rest of the turn you may re-roll its Advance rolls; passengers may disembark despite the Advance, using a Shock Disembark move (Core Rules 18.07)."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Your Movement phase, immediately before the model Advances."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS TRANSPORT model about to Advance."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "For the rest of the turn you may re-roll its Advance rolls; passengers may disembark despite the Advance, using a Shock Disembark move (Core Rules 18.07)."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -2828,42 +3428,242 @@
                     "id": "0dc7-c812-5077-a728",
                     "hidden": false,
                     "description": "Detachment cost: 2 DP.\nAvailable Force Disposition: Take and Hold.\nIn Chapter Approved 2026–27, the selected detachments determine which dispositions are available. Compare the chosen disposition with the opponent’s choice to identify the relevant primary mission."
-                  },
+                  }
+                ],
+                "profiles": [
                   {
-                    "name": "Stratagem: Divine Guidance (1 CP)",
+                    "name": "Divine Guidance (1 CP)",
                     "id": "972e-0fb1-2603-01a3",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Your Shooting phase or the Fight phase, before selecting the unit to shoot/fight.\nTarget: One friendly ADEPTA SORORITAS unit not yet chosen to shoot or fight in the phase.\nEffect: Improve the AP of attacks made by the unit by one step for the phase. Gain one Miracle die if any such attacks destroy enemy models."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Your Shooting phase or the Fight phase, before selecting the unit to shoot/fight."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS unit not yet chosen to shoot or fight in the phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Improve the AP of attacks made by the unit by one step for the phase. Gain one Miracle die if any such attacks destroy enemy models."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Faith and Fury (1 CP)",
+                    "name": "Faith and Fury (1 CP)",
                     "id": "891d-5e0c-29a9-585f",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase before the unit is selected to fight.\nTarget: One friendly ADEPTA SORORITAS unit not yet chosen to fight.\nEffect: Give its melee weapons [LANCE] for the phase. If the unit’s attacks destroy any enemy models this phase, gain one Miracle die."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Fight phase before the unit is selected to fight."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS unit not yet chosen to fight."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Give its melee weapons [LANCE] for the phase. If the unit’s attacks destroy any enemy models this phase, gain one Miracle die."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Light of the Emperor (2 CP)",
+                    "name": "Light of the Emperor (2 CP)",
                     "id": "acbf-7c4d-4062-8f98",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 2\nWhen: Command phase (either player’s).\nTarget: One friendly ADEPTA SORORITAS unit.\nEffect: Until the turn ends, the unit is Blessed: it may disregard any or all modifiers of model characteristics, weapon BS/WS and its own rolls or tests, except saving throw modifiers. If the chosen unit has JUMP PACK, friendly ADEPTA SORORITAS units within 3\" of it are also Blessed until the end of the turn while within that range."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Command phase (either player’s)."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Until the turn ends, the unit is Blessed: it may disregard any or all modifiers of model characteristics, weapon BS/WS and its own rolls or tests, except saving throw modifiers. If the chosen unit has JUMP PACK, friendly ADEPTA SORORITAS units within 3\" of it are also Blessed until the end of the turn while within that range."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Shield of Faith (1 CP)",
+                    "name": "Shield of Faith (1 CP)",
                     "id": "380c-5bf9-92ac-4023",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Any phase, immediately after a friendly ADEPTA SORORITAS unit suffers a mortal wound.\nTarget: That unit, or a friendly ADEPTA SORORITAS JUMP PACK unit within 3\" of it.\nEffect: Gain Feel No Pain 5+ against mortal wounds for the remaining phase. If a JUMP PACK unit is chosen, friendly ADEPTA SORORITAS models in units within 3\" of it also receive that protection during the phase while within range."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Any phase, immediately after a friendly ADEPTA SORORITAS unit suffers a mortal wound."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "That unit, or a friendly ADEPTA SORORITAS JUMP PACK unit within 3\" of it."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Gain Feel No Pain 5+ against mortal wounds for the remaining phase. If a JUMP PACK unit is chosen, friendly ADEPTA SORORITAS models in units within 3\" of it also receive that protection during the phase while within range."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Angelic Descent (1 CP)",
+                    "name": "Angelic Descent (1 CP)",
                     "id": "f763-213c-4382-b4ae",
                     "hidden": false,
-                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: End of the opponent’s Fight phase.\nTarget: One friendly ADEPTA SORORITAS JUMP PACK unit outside enemy Engagement Range.\nEffect: Remove the chosen unit from the battlefield and transfer it to Strategic Reserves."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "End of the opponent’s Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS JUMP PACK unit outside enemy Engagement Range."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Remove the chosen unit from the battlefield and transfer it to Strategic Reserves."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Blinding Radiance (1 CP)",
+                    "name": "Blinding Radiance (1 CP)",
                     "id": "9486-90ab-63f3-3cc5",
                     "hidden": false,
-                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Opponent’s Shooting phase or the Fight phase, immediately after enemy attack targets are chosen.\nTarget: A friendly ADEPTA SORORITAS INFANTRY unit targeted by the attacks, or a friendly ADEPTA SORORITAS JUMP PACK unit within 3\" of such a unit.\nEffect: Incoming attacks against the chosen unit suffer -1 to hit for the phase. If the chosen unit has JUMP PACK, the same protection applies to friendly ADEPTA SORORITAS INFANTRY units within 3\" while they remain within that distance."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Opponent’s Shooting phase or the Fight phase, immediately after enemy attack targets are chosen."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "A friendly ADEPTA SORORITAS INFANTRY unit targeted by the attacks, or a friendly ADEPTA SORORITAS JUMP PACK unit within 3\" of such a unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Incoming attacks against the chosen unit suffer -1 to hit for the phase. If the chosen unit has JUMP PACK, the same protection applies to friendly ADEPTA SORORITAS INFANTRY units within 3\" while they remain within that distance."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -2964,42 +3764,242 @@
                     "id": "069d-46fb-b1ed-a3c4",
                     "hidden": false,
                     "description": "Detachment cost: 2 DP.\nAvailable Force Disposition: Disruption.\nIn Chapter Approved 2026–27, the selected detachments determine which dispositions are available. Compare the chosen disposition with the opponent’s choice to identify the relevant primary mission.\nUnique tag: REVEREND. The army cannot contain two detachments with this tag."
-                  },
+                  }
+                ],
+                "profiles": [
                   {
-                    "name": "Stratagem: Bastion of Faith (1 CP)",
+                    "name": "Bastion of Faith (1 CP)",
                     "id": "beb5-cdc2-788b-bccd",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase, immediately after the enemy chooses attack targets.\nTarget: One friendly CELESTIAN SACRESANTS unit targeted by those attacks.\nEffect: Attacks against that unit suffer -1 to hit for the remainder of the phase. If it is Righteous, nominate one other friendly non-Battle-shocked CELESTIAN SACRESANTS unit within 6\"; give it the same phase-long protection."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Fight phase, immediately after the enemy chooses attack targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly CELESTIAN SACRESANTS unit targeted by those attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Attacks against that unit suffer -1 to hit for the remainder of the phase. If it is Righteous, nominate one other friendly non-Battle-shocked CELESTIAN SACRESANTS unit within 6\"; give it the same phase-long protection."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Path of the Righteous (1 CP)",
+                    "name": "Path of the Righteous (1 CP)",
                     "id": "3e99-498e-0a22-622d",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase, before the unit is selected to fight.\nTarget: One friendly ADEPTA SORORITAS unit not yet chosen to fight.\nEffect: Through the end of the turn, Pile-in and Consolidation movement may cover up to 6\" instead of 3\". If Righteous, its models need not finish each move nearer the closest enemy model, provided they end as near as possible to the closest enemy unit."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Fight phase, before the unit is selected to fight."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS unit not yet chosen to fight."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Through the end of the turn, Pile-in and Consolidation movement may cover up to 6\" instead of 3\". If Righteous, its models need not finish each move nearer the closest enemy model, provided they end as near as possible to the closest enemy unit."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Shield of Denial (1 CP)",
+                    "name": "Shield of Denial (1 CP)",
                     "id": "4c43-b91d-fc7f-840f",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Any phase, immediately following allocation of a mortal wound.\nTarget: The friendly ADEPTA SORORITAS unit to which it was allocated.\nEffect: For the rest of the phase, its models have Feel No Pain 6+ against mortal wounds, improved to 5+ if the unit is Righteous."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Any phase, immediately following allocation of a mortal wound."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "The friendly ADEPTA SORORITAS unit to which it was allocated."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "For the rest of the phase, its models have Feel No Pain 6+ against mortal wounds, improved to 5+ if the unit is Righteous."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: To the Heart of Heresy (1 CP)",
+                    "name": "To the Heart of Heresy (1 CP)",
                     "id": "87ac-4f3d-f7c7-1ae3",
                     "hidden": false,
-                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase, before selecting the unit to fight.\nTarget: One friendly ADEPTA SORORITAS unit not yet chosen to fight.\nEffect: Its melee weapons gain +1 Strength until the turn ends. If Righteous, improve their AP by one step as well, but only through the current phase."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Fight phase, before selecting the unit to fight."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS unit not yet chosen to fight."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Its melee weapons gain +1 Strength until the turn ends. If Righteous, improve their AP by one step as well, but only through the current phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Indefatigable Dedication (1 CP)",
+                    "name": "Indefatigable Dedication (1 CP)",
                     "id": "9b8f-5001-a2af-be36",
                     "hidden": false,
-                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Your Movement phase, just after the unit Falls Back.\nTarget: That friendly ADEPTA SORORITAS unit.\nEffect: It retains eligibility to shoot this turn despite Falling Back; if Righteous it also retains eligibility to charge."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Your Movement phase, just after the unit Falls Back."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "That friendly ADEPTA SORORITAS unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "It retains eligibility to shoot this turn despite Falling Back; if Righteous it also retains eligibility to charge."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Suffer Not the Unfaithful (1 CP)",
+                    "name": "Suffer Not the Unfaithful (1 CP)",
                     "id": "1e17-9160-d0ef-25fd",
                     "hidden": false,
-                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Your Shooting phase or the Fight phase, before selecting the unit to shoot/fight.\nTarget: One friendly Righteous ADEPTA SORORITAS unit not yet chosen to shoot or fight this phase.\nEffect: Choose [LETHAL HITS] or [SUSTAINED HITS 1]. Its weapons gain the chosen ability for the remaining phase."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Your Shooting phase or the Fight phase, before selecting the unit to shoot/fight."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly Righteous ADEPTA SORORITAS unit not yet chosen to shoot or fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Choose [LETHAL HITS] or [SUSTAINED HITS 1]. Its weapons gain the chosen ability for the remaining phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -3083,24 +4083,125 @@
                     "id": "49fc-a071-361a-1533",
                     "hidden": false,
                     "description": "Detachment cost: 1 DP.\nAvailable Force Disposition: Reconnaissance.\nIn Chapter Approved 2026–27, the selected detachments determine which dispositions are available. Compare the chosen disposition with the opponent’s choice to identify the relevant primary mission."
-                  },
+                  }
+                ],
+                "profiles": [
                   {
-                    "name": "Stratagem: Inspirational Battle Canticles (1 CP)",
+                    "name": "Inspirational Battle Canticles (1 CP)",
                     "id": "3a66-1514-df58-4575",
                     "hidden": false,
-                    "description": "Type: Stratagem\nCP: 1\nWhen: Beginning of either Command phase.\nTarget: One friendly ADEPTA SORORITAS INFANTRY FLY unit or EXORCIST unit.\nEffect: Choose a friendly Battle-shocked ADEPTA SORORITAS unit within 6\" of the target and remove its Battle-shocked status."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Beginning of either Command phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS INFANTRY FLY unit or EXORCIST unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Choose a friendly Battle-shocked ADEPTA SORORITAS unit within 6\" of the target and remove its Battle-shocked status."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Harmonised Exorcism (1 CP)",
+                    "name": "Harmonised Exorcism (1 CP)",
                     "id": "4379-72fa-21fc-af17",
                     "hidden": false,
-                    "description": "Type: Stratagem\nCP: 1\nWhen: Your Shooting phase, as a friendly EXORCIST is chosen to shoot.\nTarget: That EXORCIST unit.\nEffect: Nominate a unit visible to a friendly ADEPTA SORORITAS INFANTRY FLY unit and within 9\" of it. The EXORCIST gains +1 to hit with ranged attacks against the nominated unit."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Your Shooting phase, as a friendly EXORCIST is chosen to shoot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "That EXORCIST unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Nominate a unit visible to a friendly ADEPTA SORORITAS INFANTRY FLY unit and within 9\" of it. The EXORCIST gains +1 to hit with ranged attacks against the nominated unit."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Devastating Reprise (1 CP)",
+                    "name": "Devastating Reprise (1 CP)",
                     "id": "ca79-61e5-1cab-611d",
                     "hidden": false,
-                    "description": "Type: Stratagem\nCP: 1\nWhen: Your Shooting phase, after a friendly EXORCIST has shot.\nTarget: One friendly ADEPTA SORORITAS INFANTRY FLY unit.\nEffect: Choose one enemy unit hit by that EXORCIST’s ranged attacks, excluding MONSTER or VEHICLE units. The targeted friendly unit’s ranged attacks against the chosen enemy gain [DEVASTATING WOUNDS]."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Your Shooting phase, after a friendly EXORCIST has shot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "One friendly ADEPTA SORORITAS INFANTRY FLY unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Choose one enemy unit hit by that EXORCIST’s ranged attacks, excluding MONSTER or VEHICLE units. The targeted friendly unit’s ranged attacks against the chosen enemy gain [DEVASTATING WOUNDS]."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -3191,24 +4292,125 @@
                     "id": "f877-b924-2109-a152",
                     "hidden": false,
                     "description": "Detachment cost: 1 DP.\nAvailable Force Disposition: Take and Hold.\nIn Chapter Approved 2026–27, the selected detachments determine which dispositions are available. Compare the chosen disposition with the opponent’s choice to identify the relevant primary mission.\nUnique tag: REVEREND. The army cannot contain two detachments with this tag."
-                  },
+                  }
+                ],
+                "profiles": [
                   {
-                    "name": "Stratagem: Sanctified Blows (1 CP)",
+                    "name": "Sanctified Blows (1 CP)",
                     "id": "2297-8564-f964-7be4",
                     "hidden": false,
-                    "description": "Type: Stratagem\nCP: 1\nWhen: Fight phase, when choosing a friendly CELESTIAN SACRESANTS unit to fight.\nTarget: That CELESTIAN SACRESANTS unit.\nEffect: Apply +1 Attacks and +1 Strength to its melee attacks."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Fight phase, when choosing a friendly CELESTIAN SACRESANTS unit to fight."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "That CELESTIAN SACRESANTS unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Apply +1 Attacks and +1 Strength to its melee attacks."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Faithful Fortitude (1 CP)",
+                    "name": "Faithful Fortitude (1 CP)",
                     "id": "f038-1d27-87c1-41be",
                     "hidden": false,
-                    "description": "Type: Stratagem\nCP: 1\nWhen: Any phase, when a friendly CELESTIAN SACRESANTS unit suffers a mortal wound.\nTarget: That CELESTIAN SACRESANTS unit.\nEffect: It gains Feel No Pain 5+ against mortal wounds for the remainder of the phase."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Any phase, when a friendly CELESTIAN SACRESANTS unit suffers a mortal wound."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "That CELESTIAN SACRESANTS unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "It gains Feel No Pain 5+ against mortal wounds for the remainder of the phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   },
                   {
-                    "name": "Stratagem: Unflinching Determination (1 CP)",
+                    "name": "Unflinching Determination (1 CP)",
                     "id": "b43f-f935-7fbf-9e01",
                     "hidden": false,
-                    "description": "Type: Stratagem\nCP: 1\nWhen: Your Movement phase, when choosing a friendly CELESTIAN SACRESANTS unit to Advance or Fall Back.\nTarget: That CELESTIAN SACRESANTS unit.\nEffect: Its ranged attacks gain [ASSAULT] through the end of the turn; the chosen move does not remove its eligibility to shoot or charge."
+                    "typeId": "6f2e-8ae3-eb77-27a7",
+                    "typeName": "Stratagems",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "d11d-263f-62fa-76a1",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "37e5-c350-20f6-b4b7",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "29b8-c101-827f-3d89",
+                        "$text": "Your Movement phase, when choosing a friendly CELESTIAN SACRESANTS unit to Advance or Fall Back."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9795-a273-53f3-9442",
+                        "$text": "That CELESTIAN SACRESANTS unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "299e-59d3-f746-4858",
+                        "$text": "Its ranged attacks gain [ASSAULT] through the end of the turn; the chosen move does not remove its eligibility to shoot or charge."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "054e-a37a-1051-d2d5",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
