@@ -8,8 +8,8 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "readme": "",
-    "revision": 25,
+    "readme": "Private rule reference update — 2026-12-20. Based on the existing tested catalogue, checked against the faction data snapshot dated 2026-12-19 and Wahapedia’s Adepta Sororitas 11e faction page (Faction Pack 1.5). Added independently worded play references; consult the official faction pack and errata for authoritative rules. https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/",
+    "revision": 26,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1433,7 +1433,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "In your Shooting phase, this unit can select one **visible** enemy unit within 12\". That enemy unit is **condemned**:\n- While a unit is **condemned**, that unit has +3\" **detection range**.",
+            "$text": "During your Shooting phase, this unit may condemn a single visible enemy unit within 12\". Increase that condemned unit's detection range by 3\".",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ],
@@ -1525,43 +1525,43 @@
       {
         "name": "Acts of Faith",
         "id": "7ef7-dca6-e2ea-ecc8",
-        "description": "If your Army Faction is ^^**Adepta Sororitas**^^, each unit from your army with this ability can perform one Act of Faith per phase. This is done using Miracle dice.\n\nGAINING MIRACLE DICE\nIf your Army Faction is ^^**Adepta Sororitas**^^, you gain 1 Miracle dice:\n- At the start of each turn.\n- Each time an ^^**Adepta Sororitas**^^ unit from your army is destroyed.\n\nEach time you gain a Miracle dice, roll one D6. The number you roll is the value of that Miracle dice. This value cannot be changed or re-rolled, unless a rule specifically states otherwise. Keep your Miracle dice to one side – this is your Miracle dice pool.\n\nPERFORMING AN ACT OF FAITH\nBefore making a dice roll for a model or unit from your army with the Acts of Faith ability, if you have one or more dice in your Miracle dice pool, that unit can perform an Act of Faith. If it does, select one of the dice from your Miracle dice pool to substitute that dice roll (if a roll involves more than one dice, e.g. a Charge roll or Battle-shock test, only a single dice can\nbe substituted). The dice that is being substituted is not rolled; instead the value of the selected Miracle dice is used as if it had been rolled (this counts as an unmodified dice roll of that value for all rules purposes). Each Miracle dice can only be selected for substitution once. Once all Miracle dice substitutions have been made, remove the chosen Miracle dice from your Miracle dice pool, and roll all remaining, unsubstituted dice that are a part of the dice roll. You can use Miracle dice when a unit performs an Act of Faith for any of the following types of dice roll:\n■ Advance roll\n■ Battle-shock test\n■ Charge roll\n■ Damage roll\n■ Hit roll\n■ Saving throw\n■ Wound roll",
+        "description": "ARMY FACTION: ADEPTA SORORITAS\n\nMiracle dice generation: gain one die at the beginning of every turn (yours and your opponent's), and one whenever a friendly ADEPTA SORORITAS unit is destroyed. For each new die, roll D6 and record its result in your Miracle dice pool. That result stays fixed unless a rule permits a change.\n\nActs of Faith: each friendly unit with this ability may spend one Miracle die per phase (unless another rule changes that limit). Before rolling, select a stored die to replace one die of the roll. Even for a roll using several dice, replace just one. Treat its recorded value as the unmodified result; remove it from the pool and roll any remaining dice normally.\n\nEligible rolls: Advance, Battle-shock, Charge, Damage, Hit, saving throws and Wound.\n\nFAQ reference:\n- A re-roll is also eligible for an Act of Faith, subject to the unit's normal usage limit.\n- Re-rolling a roll that already used a Miracle die does not preserve its value or recover the spent die; the Act of Faith still counts.\n- In the attack sequence, the attacker may substitute one die before rolling a batch of hits or wounds, or before an individual damage roll. The defender may substitute one die before rolling a batch of saves against wounding attacks.",
         "hidden": false
       },
       {
         "name": "The Blood of Martyrs",
         "id": "afa4-169c-3aaa-650",
-        "description": "Each time an ADEPTA SORORITAS model from your army makes an attack, add 1 to the Hit roll if that model’s unit is below its Starting Strength, and add 1 to the Wound roll, as well, if that model’s unit is Below Half-strength.",
+        "description": "For attacks by friendly ADEPTA SORORITAS models, apply +1 to hit if the attacking model belongs to a unit below Starting Strength. If that unit is also Below Half-strength, apply +1 to wound in addition.",
         "hidden": false
       },
       {
         "name": "Desperate for Redemption",
         "id": "909a-664e-ff1a-1985",
-        "description": "At the start of your Command phase, you can select one of the following Vows of Atonement to be active for your army until the start of the your next Command phase. You can only select each Vow of Atonement once per battle.\n\n\nThe Path of the Penitent: Add 3\" to the Move characteristic of PENITENT model from your army.\n\n\nAbsolution in Battle: Each time a unit from your army is selected to fight, if that units made a Charge move this turn, until the end of the phase, add 1 to the Attacks and Strength characteristics of melee weapons equipped by PENITENT models in that unit.\n\n\nDeath Before Disgrace: Each time a PENITENT model from your army is destroyed by a melee attack, if that model has not fought this phase, roll one D6. On a 2+, do not remove it from play; the destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+        "description": "At the beginning of your Command phase you may activate one Vow of Atonement; it expires at the beginning of your following Command phase. Each of the three options may normally be chosen only once per battle.\n\nThe Path of the Penitent: friendly PENITENT models gain +3\" Move.\nAbsolution in Battle: when a friendly unit is chosen to fight after making a Charge move this turn, its PENITENT models' melee weapons gain +1 Attack and +1 Strength for the rest of the phase.\nDeath Before Disgrace: for a friendly PENITENT model killed by a melee attack before it has fought in the current phase, roll D6. On 2+, leave the model temporarily in play and let it fight once the attacking unit finishes its attacks, then remove it.",
         "hidden": false
       },
       {
         "name": "Fervent Purgation",
         "id": "4130-3962-d1f1-2a04",
-        "description": "Ranged weapons equipped by ADEPTA SORORITAS models from your army have the [ASSAULT] ability, and each time an attack made with such a weapon targets a unit within 6\", add 1 to the Strength characteristic of that attack.",
+        "description": "Friendly ADEPTA SORORITAS models gain [ASSAULT] on their ranged weapons. Ranged attacks made with those weapons against a target no more than 6\" away gain +1 Strength.",
         "hidden": false
       },
       {
         "name": "Sacred Rites",
         "id": "acd2-395b-e1b4-0918",
-        "description": "Each Adepta Sororitas unit from your army can perform up to two Acts of Faith per phase, instead of just one.",
+        "description": "Increase the Act of Faith allowance for each friendly ADEPTA SORORITAS unit from one to two per phase.",
         "hidden": false
       },
       {
         "name": "Righteous Purpose",
         "id": "cb5e-57b9-c416-c2a5",
-        "description": "In your Command phase, you can select up to 3 ^^**Adepta Sororitas^^** units from your army (including units that are embarked within ^^**Transports^^**), until the start of your next Command phase, those units are Righteous. While a unit is Righteous:\n■ Add 1\" to the Move characteristic of models in that unit.\n■ Improve the Leadership characteristic of models in that unit by 1.\n■ Improve the Weapon Skill and Ballistic Skill characteristics of weapons equipped by ^^**Battle Sisters Squad^^**, ^^**Celestian Insidiants^^**, ^^**Celestian Sacresants^^** and ^^**Paragon Warsuits^^** models in that unit by 1.",
+        "description": "During your Command phase, nominate up to three friendly ADEPTA SORORITAS units, including embarked units. They become Righteous until your following Command phase begins.\n\nRighteous units: their models gain +1\" Move and improve Leadership by 1. Weapons of BATTLE SISTERS SQUAD, CELESTIAN INSIDIANTS, CELESTIAN SACRESANTS and PARAGON WARSUITS models in those units also improve both BS and WS by 1.\n\nReverend: this detachment cannot be combined with any other detachment bearing the REVEREND tag.",
         "hidden": false
       },
       {
         "name": "Keywords",
         "id": "f84c-5011-816f-3fb6",
-        "description": "While a ^^**Celestian Sacresants^^** unit from your army is not Battle‑shocked, add 1 to the Objective Control characteristic of ^^**Celestian Sacresants^^** models in that unit.",
+        "description": "Friendly CELESTIAN SACRESANTS models receive +1 Objective Control whenever their CELESTIAN SACRESANTS unit is not Battle-shocked.",
         "hidden": false
       }
     ],
@@ -2455,6 +2455,50 @@
                     "targetId": "afa4-169c-3aaa-650",
                     "type": "rule"
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Force Disposition — Hallowed Martyrs",
+                    "id": "4998-13e3-d158-c136",
+                    "hidden": false,
+                    "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Priority Assets, Take and Hold.\nIn Chapter Approved 2026–27, the selected detachments determine which dispositions are available. Compare the chosen disposition with the opponent’s choice to identify the relevant primary mission."
+                  },
+                  {
+                    "name": "Stratagem: Righteous Vengeance (1 CP)",
+                    "id": "49c2-5490-177d-77b2",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase, before choosing the unit to fight.\nTarget: One friendly ADEPTA SORORITAS unit not yet selected to fight.\nEffect: For the remainder of this phase, re-roll melee hit rolls; if the unit is Below Half-strength, melee wound rolls may also be re-rolled."
+                  },
+                  {
+                    "name": "Stratagem: Divine Intervention (1 CP)",
+                    "id": "dd12-95e1-2465-780b",
+                    "hidden": false,
+                    "description": "Type: Epic Deed Stratagem\nCP: 1\nWhen: Any phase, immediately following the destruction of the model.\nTarget: One friendly ADEPTA SORORITAS CHARACTER model, despite it being destroyed.\nEffect: Optionally spend 1–3 Miracle dice. When the phase ends, return the model near its destruction point (as close as possible), outside Engagement Range. It returns independently, not attached, with Starting Strength 1. Remaining wounds = D3 + number of Miracle dice spent, capped at its original wounds.\nRestrictions / FAQ: Not available for SAINT CELESTINE. Each CHARACTER may benefit only once in the battle. FAQ: Miracle dice generated upon this character’s destruction may be spent here."
+                  },
+                  {
+                    "name": "Stratagem: Suffering and Sacrifice (1 CP)",
+                    "id": "34e4-a19e-3111-d973",
+                    "hidden": false,
+                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Beginning of the Fight phase.\nTarget: One friendly ADEPTA SORORITAS INFANTRY or ADEPTA SORORITAS WALKER unit.\nEffect: For this phase, enemy models in Engagement Range must direct their attacks at the targeted unit when choosing attack targets."
+                  },
+                  {
+                    "name": "Stratagem: Praise the Fallen (1 CP)",
+                    "id": "1bfd-ee68-4831-59d5",
+                    "hidden": false,
+                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Opponent’s Shooting phase, immediately after an enemy unit finishes shooting.\nTarget: One friendly ADEPTA SORORITAS unit from which those attacks destroyed at least one model.\nEffect: The friendly unit may retaliate with shooting as in your Shooting phase, exclusively against the enemy shooter and only if that enemy is an eligible target."
+                  },
+                  {
+                    "name": "Stratagem: Spirit of the Martyr (2 CP)",
+                    "id": "56fc-45e2-01f6-ff3b",
+                    "hidden": false,
+                    "description": "Type: Strategic Ploy Stratagem\nCP: 2\nWhen: Fight phase, immediately following enemy attack target selection.\nTarget: One friendly ADEPTA SORORITAS unit targeted by those attacks.\nEffect: For the rest of the phase, keep each destroyed model that has not fought yet in play until its attacker completes its attacks. That model may fight, then is removed."
+                  },
+                  {
+                    "name": "Stratagem: Sanctified Immolation (1 CP)",
+                    "id": "4106-e42d-c2c9-79ef",
+                    "hidden": false,
+                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Any phase, on destruction of the model.\nTarget: A just-destroyed friendly ADEPTA SORORITAS VEHICLE model with Deadly Demise.\nEffect: Trigger its Deadly Demise mortal wounds automatically rather than rolling D6 to determine whether they occur."
+                  }
                 ]
               },
               {
@@ -2532,6 +2576,50 @@
                     "hidden": false,
                     "targetId": "909a-664e-ff1a-1985",
                     "type": "rule"
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Force Disposition — Penitent Host",
+                    "id": "055a-6118-9360-8440",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Disposition: Purge the Foe.\nIn Chapter Approved 2026–27, the selected detachments determine which dispositions are available. Compare the chosen disposition with the opponent’s choice to identify the relevant primary mission."
+                  },
+                  {
+                    "name": "Stratagem: Lash of Guilt (1 CP)",
+                    "id": "a044-c2c0-ceeb-23b3",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Your Movement phase, immediately before the friendly unit Advances.\nTarget: One friendly PENITENT unit about to Advance.\nEffect: Advancing does not stop that unit from charging this turn. For PENITENT ENGINES, replace the Advance roll with +6\" Move for the current phase."
+                  },
+                  {
+                    "name": "Stratagem: Passion of the Penitent (1 CP)",
+                    "id": "0fe1-079f-937f-b091",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase, before choosing the unit to fight.\nTarget: One friendly PENITENT unit not yet chosen to fight this phase.\nEffect: For the remainder of the phase, successful unmodified melee hit rolls of 5 or 6 from PENITENT models in that unit become Critical Hits."
+                  },
+                  {
+                    "name": "Stratagem: Purity of Suffering (1 CP)",
+                    "id": "38ef-cbe9-e88e-12e0",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Opponent’s Shooting phase or either Fight phase, immediately after enemy attack targets are chosen.\nTarget: One friendly PENITENT unit selected as a target.\nEffect: PENITENT models in that unit gain Feel No Pain 4+ for the remainder of the phase."
+                  },
+                  {
+                    "name": "Stratagem: Final Redemption (1 CP)",
+                    "id": "6be6-37b8-6b1a-84eb",
+                    "hidden": false,
+                    "description": "Type: Epic Deed Stratagem\nCP: 1\nWhen: Any phase, when the unit has just been destroyed.\nTarget: One friendly PENITENT unit destroyed while within range of an objective you control; eligible despite destruction.\nEffect: Keep control of that objective until an end-of-phase control check where your opponent has the higher Level of Control."
+                  },
+                  {
+                    "name": "Stratagem: Devout Fanaticism (1 CP)",
+                    "id": "5549-3383-fb98-f657",
+                    "hidden": false,
+                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Opponent’s Shooting phase, immediately after an enemy unit finishes shooting.\nTarget: One friendly PENITENT unit targeted by that shooting.\nEffect: Make a surge move of up to D6\"."
+                  },
+                  {
+                    "name": "Stratagem: Boundless Zeal (1 CP)",
+                    "id": "2df3-0f4b-6474-ea1e",
+                    "hidden": false,
+                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Your Movement phase, immediately after the unit Falls Back.\nTarget: That friendly ADEPTA SORORITAS unit.\nEffect: For the remainder of the turn, it may either shoot or charge despite Falling Back. A PENITENT unit may do both."
                   }
                 ]
               },
@@ -2611,6 +2699,50 @@
                     "targetId": "4130-3962-d1f1-2a04",
                     "type": "rule"
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Force Disposition — Bringers of Flame",
+                    "id": "2f2c-53cb-b778-6804",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Disposition: Priority Assets.\nIn Chapter Approved 2026–27, the selected detachments determine which dispositions are available. Compare the chosen disposition with the opponent’s choice to identify the relevant primary mission."
+                  },
+                  {
+                    "name": "Stratagem: Shield of Aversion (1 CP)",
+                    "id": "49be-6aa5-4e0b-7b9d",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Opponent’s Shooting phase or either Fight phase, immediately after enemy target selection.\nTarget: One friendly ADEPTA SORORITAS unit targeted by the attacker.\nEffect: Reduce incoming attack AP by one step, until that attacker finishes its attacks."
+                  },
+                  {
+                    "name": "Stratagem: Righteous Blows (1 CP)",
+                    "id": "8c42-b0fe-d48b-3073",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase, before selecting the unit to fight.\nTarget: One friendly ADEPTA SORORITAS unit not yet chosen to fight.\nEffect: Its melee weapons gain [LETHAL HITS] for this phase. If they kill any enemy models, choose one of the resulting casualties; that casualty’s unit takes a Battle-shock test."
+                  },
+                  {
+                    "name": "Stratagem: Rites of Fire (1 CP)",
+                    "id": "6809-51c7-be48-3a80",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Your Shooting phase, before choosing the unit to shoot.\nTarget: One friendly ADEPTA SORORITAS unit that disembarked this turn and has not been chosen to shoot.\nEffect: For this phase, add 1 to ranged wound rolls against enemy units within 6\" that are also in range of an objective marker. If those attacks kill any enemy models, choose one casualty; its unit takes a Battle-shock test."
+                  },
+                  {
+                    "name": "Stratagem: Blazing Ire (2 CP)",
+                    "id": "712e-f00a-b077-8195",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 2\nWhen: Opponent’s Shooting phase, immediately after an enemy unit finishes shooting.\nTarget: One friendly ADEPTA SORORITAS TRANSPORT targeted by the enemy shooting.\nEffect: One embarked unit may disembark using the normal Movement-phase procedure, then shoot as during your Shooting phase. It may fire only at the enemy shooter and only if that enemy is eligible."
+                  },
+                  {
+                    "name": "Stratagem: Cleansing Flames (2 CP)",
+                    "id": "46e9-b8b6-9f1b-ae71",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 2\nWhen: Your Shooting phase, before selecting the unit to shoot.\nTarget: One friendly ADEPTA SORORITAS unit not yet chosen to shoot.\nEffect: Its [TORRENT] weapons gain [DEVASTATING WOUNDS] for the remainder of the phase."
+                  },
+                  {
+                    "name": "Stratagem: Carry Forth the Faithful (1 CP)",
+                    "id": "7f48-2450-a3a3-f286",
+                    "hidden": false,
+                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Your Movement phase, immediately before the model Advances.\nTarget: One friendly ADEPTA SORORITAS TRANSPORT model about to Advance.\nEffect: For the rest of the turn you may re-roll its Advance rolls; passengers may disembark despite the Advance, using a Shock Disembark move (Core Rules 18.07)."
+                  }
                 ]
               },
               {
@@ -2688,6 +2820,50 @@
                     "hidden": false,
                     "targetId": "acd2-395b-e1b4-0918",
                     "type": "rule"
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Force Disposition — Army of Faith",
+                    "id": "0dc7-c812-5077-a728",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Disposition: Take and Hold.\nIn Chapter Approved 2026–27, the selected detachments determine which dispositions are available. Compare the chosen disposition with the opponent’s choice to identify the relevant primary mission."
+                  },
+                  {
+                    "name": "Stratagem: Divine Guidance (1 CP)",
+                    "id": "972e-0fb1-2603-01a3",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Your Shooting phase or the Fight phase, before selecting the unit to shoot/fight.\nTarget: One friendly ADEPTA SORORITAS unit not yet chosen to shoot or fight in the phase.\nEffect: Improve the AP of attacks made by the unit by one step for the phase. Gain one Miracle die if any such attacks destroy enemy models."
+                  },
+                  {
+                    "name": "Stratagem: Faith and Fury (1 CP)",
+                    "id": "891d-5e0c-29a9-585f",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase before the unit is selected to fight.\nTarget: One friendly ADEPTA SORORITAS unit not yet chosen to fight.\nEffect: Give its melee weapons [LANCE] for the phase. If the unit’s attacks destroy any enemy models this phase, gain one Miracle die."
+                  },
+                  {
+                    "name": "Stratagem: Light of the Emperor (2 CP)",
+                    "id": "acbf-7c4d-4062-8f98",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 2\nWhen: Command phase (either player’s).\nTarget: One friendly ADEPTA SORORITAS unit.\nEffect: Until the turn ends, the unit is Blessed: it may disregard any or all modifiers of model characteristics, weapon BS/WS and its own rolls or tests, except saving throw modifiers. If the chosen unit has JUMP PACK, friendly ADEPTA SORORITAS units within 3\" of it are also Blessed until the end of the turn while within that range."
+                  },
+                  {
+                    "name": "Stratagem: Shield of Faith (1 CP)",
+                    "id": "380c-5bf9-92ac-4023",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Any phase, immediately after a friendly ADEPTA SORORITAS unit suffers a mortal wound.\nTarget: That unit, or a friendly ADEPTA SORORITAS JUMP PACK unit within 3\" of it.\nEffect: Gain Feel No Pain 5+ against mortal wounds for the remaining phase. If a JUMP PACK unit is chosen, friendly ADEPTA SORORITAS models in units within 3\" of it also receive that protection during the phase while within range."
+                  },
+                  {
+                    "name": "Stratagem: Angelic Descent (1 CP)",
+                    "id": "f763-213c-4382-b4ae",
+                    "hidden": false,
+                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: End of the opponent’s Fight phase.\nTarget: One friendly ADEPTA SORORITAS JUMP PACK unit outside enemy Engagement Range.\nEffect: Remove the chosen unit from the battlefield and transfer it to Strategic Reserves."
+                  },
+                  {
+                    "name": "Stratagem: Blinding Radiance (1 CP)",
+                    "id": "9486-90ab-63f3-3cc5",
+                    "hidden": false,
+                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Opponent’s Shooting phase or the Fight phase, immediately after enemy attack targets are chosen.\nTarget: A friendly ADEPTA SORORITAS INFANTRY unit targeted by the attacks, or a friendly ADEPTA SORORITAS JUMP PACK unit within 3\" of such a unit.\nEffect: Incoming attacks against the chosen unit suffer -1 to hit for the phase. If the chosen unit has JUMP PACK, the same protection applies to friendly ADEPTA SORORITAS INFANTRY units within 3\" while they remain within that distance."
                   }
                 ]
               },
@@ -2781,6 +2957,50 @@
                     "targetId": "f84c-5011-816f-3fb6",
                     "type": "rule"
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Force Disposition — Champions of Faith",
+                    "id": "069d-46fb-b1ed-a3c4",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Disposition: Disruption.\nIn Chapter Approved 2026–27, the selected detachments determine which dispositions are available. Compare the chosen disposition with the opponent’s choice to identify the relevant primary mission.\nUnique tag: REVEREND. The army cannot contain two detachments with this tag."
+                  },
+                  {
+                    "name": "Stratagem: Bastion of Faith (1 CP)",
+                    "id": "beb5-cdc2-788b-bccd",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase, immediately after the enemy chooses attack targets.\nTarget: One friendly CELESTIAN SACRESANTS unit targeted by those attacks.\nEffect: Attacks against that unit suffer -1 to hit for the remainder of the phase. If it is Righteous, nominate one other friendly non-Battle-shocked CELESTIAN SACRESANTS unit within 6\"; give it the same phase-long protection."
+                  },
+                  {
+                    "name": "Stratagem: Path of the Righteous (1 CP)",
+                    "id": "3e99-498e-0a22-622d",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase, before the unit is selected to fight.\nTarget: One friendly ADEPTA SORORITAS unit not yet chosen to fight.\nEffect: Through the end of the turn, Pile-in and Consolidation movement may cover up to 6\" instead of 3\". If Righteous, its models need not finish each move nearer the closest enemy model, provided they end as near as possible to the closest enemy unit."
+                  },
+                  {
+                    "name": "Stratagem: Shield of Denial (1 CP)",
+                    "id": "4c43-b91d-fc7f-840f",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Any phase, immediately following allocation of a mortal wound.\nTarget: The friendly ADEPTA SORORITAS unit to which it was allocated.\nEffect: For the rest of the phase, its models have Feel No Pain 6+ against mortal wounds, improved to 5+ if the unit is Righteous."
+                  },
+                  {
+                    "name": "Stratagem: To the Heart of Heresy (1 CP)",
+                    "id": "87ac-4f3d-f7c7-1ae3",
+                    "hidden": false,
+                    "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase, before selecting the unit to fight.\nTarget: One friendly ADEPTA SORORITAS unit not yet chosen to fight.\nEffect: Its melee weapons gain +1 Strength until the turn ends. If Righteous, improve their AP by one step as well, but only through the current phase."
+                  },
+                  {
+                    "name": "Stratagem: Indefatigable Dedication (1 CP)",
+                    "id": "9b8f-5001-a2af-be36",
+                    "hidden": false,
+                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Your Movement phase, just after the unit Falls Back.\nTarget: That friendly ADEPTA SORORITAS unit.\nEffect: It retains eligibility to shoot this turn despite Falling Back; if Righteous it also retains eligibility to charge."
+                  },
+                  {
+                    "name": "Stratagem: Suffer Not the Unfaithful (1 CP)",
+                    "id": "1e17-9160-d0ef-25fd",
+                    "hidden": false,
+                    "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Your Shooting phase or the Fight phase, before selecting the unit to shoot/fight.\nTarget: One friendly Righteous ADEPTA SORORITAS unit not yet chosen to shoot or fight this phase.\nEffect: Choose [LETHAL HITS] or [SUSTAINED HITS 1]. Its weapons gain the chosen ability for the remaining phase."
+                  }
                 ]
               },
               {
@@ -2855,8 +3075,32 @@
                   {
                     "name": "Angelic Judgement",
                     "id": "39fc-8577-d30a-79b9",
-                    "description": "Friendly **ADEPTA SORORITAS INFANTRY FLY** units have the following ability: **Condemnatory Psalms**: In your Shooting phase, this unit can select one **visible** enemy unit within 12\". That enemy unit is **condemned**:\n- While a unit is **condemned**, that unit has +3\" **detection range**. ",
+                    "description": "Friendly ADEPTA SORORITAS INFANTRY FLY units gain Condemnatory Psalms: during your Shooting phase, the unit may condemn one enemy unit it can see within 12\". A condemned unit has its detection range increased by 3\".",
                     "hidden": false
+                  },
+                  {
+                    "name": "Force Disposition — Chorus of Condemnation",
+                    "id": "49fc-a071-361a-1533",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Disposition: Reconnaissance.\nIn Chapter Approved 2026–27, the selected detachments determine which dispositions are available. Compare the chosen disposition with the opponent’s choice to identify the relevant primary mission."
+                  },
+                  {
+                    "name": "Stratagem: Inspirational Battle Canticles (1 CP)",
+                    "id": "3a66-1514-df58-4575",
+                    "hidden": false,
+                    "description": "Type: Stratagem\nCP: 1\nWhen: Beginning of either Command phase.\nTarget: One friendly ADEPTA SORORITAS INFANTRY FLY unit or EXORCIST unit.\nEffect: Choose a friendly Battle-shocked ADEPTA SORORITAS unit within 6\" of the target and remove its Battle-shocked status."
+                  },
+                  {
+                    "name": "Stratagem: Harmonised Exorcism (1 CP)",
+                    "id": "4379-72fa-21fc-af17",
+                    "hidden": false,
+                    "description": "Type: Stratagem\nCP: 1\nWhen: Your Shooting phase, as a friendly EXORCIST is chosen to shoot.\nTarget: That EXORCIST unit.\nEffect: Nominate a unit visible to a friendly ADEPTA SORORITAS INFANTRY FLY unit and within 9\" of it. The EXORCIST gains +1 to hit with ranged attacks against the nominated unit."
+                  },
+                  {
+                    "name": "Stratagem: Devastating Reprise (1 CP)",
+                    "id": "ca79-61e5-1cab-611d",
+                    "hidden": false,
+                    "description": "Type: Stratagem\nCP: 1\nWhen: Your Shooting phase, after a friendly EXORCIST has shot.\nTarget: One friendly ADEPTA SORORITAS INFANTRY FLY unit.\nEffect: Choose one enemy unit hit by that EXORCIST’s ranged attacks, excluding MONSTER or VEHICLE units. The targeted friendly unit’s ranged attacks against the chosen enemy gain [DEVASTATING WOUNDS]."
                   }
                 ]
               },
@@ -2939,8 +3183,32 @@
                   {
                     "name": "Holy Quest",
                     "id": "7b9a-baf9-9366-459c",
-                    "description": "Friendly **CELESTIAN** units’ attacks have +1 **BS** and **WS**. \n\nThis **detachment** has the **REVEREND** tag and cannot be taken with another **REVEREND detachment**.",
+                    "description": "Attacks by friendly CELESTIAN units receive +1 BS and WS.\n\nReverend: do not include another detachment that has the REVEREND tag.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Force Disposition — Sacred Champions",
+                    "id": "f877-b924-2109-a152",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Disposition: Take and Hold.\nIn Chapter Approved 2026–27, the selected detachments determine which dispositions are available. Compare the chosen disposition with the opponent’s choice to identify the relevant primary mission.\nUnique tag: REVEREND. The army cannot contain two detachments with this tag."
+                  },
+                  {
+                    "name": "Stratagem: Sanctified Blows (1 CP)",
+                    "id": "2297-8564-f964-7be4",
+                    "hidden": false,
+                    "description": "Type: Stratagem\nCP: 1\nWhen: Fight phase, when choosing a friendly CELESTIAN SACRESANTS unit to fight.\nTarget: That CELESTIAN SACRESANTS unit.\nEffect: Apply +1 Attacks and +1 Strength to its melee attacks."
+                  },
+                  {
+                    "name": "Stratagem: Faithful Fortitude (1 CP)",
+                    "id": "f038-1d27-87c1-41be",
+                    "hidden": false,
+                    "description": "Type: Stratagem\nCP: 1\nWhen: Any phase, when a friendly CELESTIAN SACRESANTS unit suffers a mortal wound.\nTarget: That CELESTIAN SACRESANTS unit.\nEffect: It gains Feel No Pain 5+ against mortal wounds for the remainder of the phase."
+                  },
+                  {
+                    "name": "Stratagem: Unflinching Determination (1 CP)",
+                    "id": "b43f-f935-7fbf-9e01",
+                    "hidden": false,
+                    "description": "Type: Stratagem\nCP: 1\nWhen: Your Movement phase, when choosing a friendly CELESTIAN SACRESANTS unit to Advance or Fall Back.\nTarget: That CELESTIAN SACRESANTS unit.\nEffect: Its ranged attacks gain [ASSAULT] through the end of the turn; the chosen move does not remove its eligibility to shoot or charge."
                   }
                 ]
               },
@@ -3025,8 +3293,14 @@
                   {
                     "name": "Hymns of Battle",
                     "id": "b048-4d3f-d3dc-29bb",
-                    "description": "- Enhancements selected from this **detachment** do not count towards the total number of enhancements in your army. \n- Friendly **ADEPTA SORORITAS CHARACTER** units have +1 **Ld**.",
+                    "description": "Enhancements from Sanctified Orators are exempt from the army's overall enhancement count. Friendly ADEPTA SORORITAS CHARACTER units receive +1 Ld.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Force Disposition — Sanctified Orators",
+                    "id": "1a29-be98-1e5f-94d2",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Disposition: Disruption.\nIn Chapter Approved 2026–27, the selected detachments determine which dispositions are available. Compare the chosen disposition with the opponent’s choice to identify the relevant primary mission.\nThis detachment has no faction-specific stratagems in the referenced release."
                   }
                 ]
               }
@@ -46016,7 +46290,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "ADEPTA SORORITAS model only. When the bearer is destroyed, you gain an additional D3 Miracle dice.",
+                    "$text": "ADEPTA SORORITAS model only. When the bearer is destroyed, you gain an additional D3 Miracle dice.\n\nFAQ reference: if the character is destroyed within 12\" of a friendly Imagifier, its Litany of Deeds may re-roll the results of these additional D3 Miracle dice before adding them to the pool.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -46813,7 +47087,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "PENITENT model only. Once per battle, at the start of the battle round, select one Vow of Atonement. Until the start of the next battle round, that Vow of Atonement is active for the bearer's unit in addition to any that is active for your army, even if you have already selected that Vow of Atonement this battle.",
+                    "$text": "PENITENT model only. Once per battle, at the start of the battle round, select one Vow of Atonement. Until the start of the next battle round, that Vow of Atonement is active for the bearer's unit in addition to any that is active for your army, even if you have already selected that Vow of Atonement this battle.\n\nFAQ reference: if the bearer is destroyed before the round ends after activating this Vow, the rest of its unit retains the benefit until the next battle round begins.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
