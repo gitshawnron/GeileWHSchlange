@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1122,6 +1122,36 @@
             "id": "232d-0c9e-4511-cc0f"
           }
         ]
+      },
+      {
+        "name": "Stratagems",
+        "id": "939b-5b68-5e2e-5cc2",
+        "characteristicTypes": [
+          {
+            "name": "CP",
+            "id": "dc95-574c-67c1-5a23"
+          },
+          {
+            "name": "Type",
+            "id": "8253-e9c5-e300-51f5"
+          },
+          {
+            "name": "When",
+            "id": "d022-198b-77c8-5b10"
+          },
+          {
+            "name": "Target",
+            "id": "8635-b9c9-ab02-5bf3"
+          },
+          {
+            "name": "Effect",
+            "id": "727d-573c-7782-552d"
+          },
+          {
+            "name": "Restrictions / FAQ",
+            "id": "3f67-ffc9-1e42-5297"
+          }
+        ]
       }
     ],
     "rules": [
@@ -2163,7 +2193,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 170
           },
           {
             "name": "Crusade Points",
@@ -7770,7 +7800,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This model can be attached to the following units:\n- **BOYZ**\n- **MEK GUNZ**\n- **NOBZ**\n- **TANKBUSTAS**",
+                "$text": "This model can join the following units:\n- **BOYZ**\n- **LOOTAS**\n- **MEK GUNZ**\n- **NOBZ**\n- **TANKBUSTAS**",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -18325,7 +18355,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 325
+            "value": 305
           },
           {
             "name": "Crusade Points",
@@ -19726,7 +19756,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 80,
+            "value": 90,
             "conditions": [
               {
                 "childId": "model",
@@ -20914,6 +20944,24 @@
                 "$text": "ANTI-MONSTER/VEHICLE 4+",
                 "typeId": "893f-9000-ccf7-648e"
               }
+            ],
+            "modifiers": [
+              {
+                "field": "893f-9000-ccf7-648e",
+                "type": "set",
+                "value": "ANTI-MONSTER/VEHICLE 4+, EXTRA ATTACKS",
+                "conditions": [
+                  {
+                    "childId": "eb21-c97f-2d9a-b363",
+                    "childName": "Kill Rig",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
             ]
           }
         ]
@@ -21595,7 +21643,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 185
           },
           {
             "name": "Crusade Points",
@@ -22890,7 +22938,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 275,
+            "value": 285,
             "conditions": [
               {
                 "childId": "model",
@@ -23470,7 +23518,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 115
           },
           {
             "name": "Crusade Points",
@@ -27506,7 +27554,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -27939,7 +27987,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This model can be attached to the following units:\n- **BOYZ**\n- **FLASH GITZ**\n- **MEK GUNZ**\n- **NOBZ**\n- **TANKBUSTAS**",
+                "$text": "This model can join the following units:\n- **BOYZ**\n- **FLASH GITZ**\n- **LOOTAS**\n- **MEK GUNZ**\n- **NOBZ**\n- **TANKBUSTAS**",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -29667,7 +29715,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 345
+            "value": 325
           },
           {
             "name": "Crusade Points",
@@ -31074,7 +31122,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 30
+            "value": 25
           },
           {
             "name": "Crusade Points",
@@ -31454,7 +31502,7 @@
               },
               {
                 "name": "InSv",
-                "$text": "\n",
+                "$text": "5+",
                 "typeId": "55a7-5b54-c60d-11dc"
               },
               {
@@ -31731,7 +31779,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -32108,7 +32156,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 230,
+            "value": 220,
             "conditions": [
               {
                 "childId": "model",
@@ -32123,7 +32171,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 30,
+            "value": 20,
             "conditionGroups": [
               {
                 "type": "and",
@@ -34384,7 +34432,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This model can be attached to the following units:\n- **BOYZ**\n- **BREAKA BOYZ**\n- **FLASH GITZ**\n- **NOBZ**\n- **TANKBUSTAS**",
+                "$text": "This model can join the following units:\n- **BOYZ**\n- **BREAKA BOYZ**\n- **BURNA BOYZ**\n- **FLASH GITZ**\n- **LOOTAS**\n- **NOBZ**\n- **TANKBUSTAS**",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -35594,7 +35642,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -35880,7 +35928,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 260,
+            "value": 240,
             "conditions": [
               {
                 "childId": "model",
@@ -37659,7 +37707,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -38114,7 +38162,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 130,
             "conditions": [
               {
                 "childId": "model",
@@ -38814,7 +38862,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 170
           },
           {
             "name": "Crusade Points",
@@ -39852,7 +39900,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 60
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -41594,10 +41642,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Grenades",
+            "name": "Explosives",
             "id": "f9bb-3b12-338a-c2eb",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Faction: Orks",
@@ -56405,7 +56453,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This model can be attached to the following units:\n- **BOYZ**\n- **BREAKA BOYZ**\n- **FLASH GITZ**\n- **MEK GUNZ**\n- **NOBZ**\n- **TANKBUSTAS**",
+                "$text": "This model can join the following units:\n- **BOYZ**\n- **BREAKA BOYZ**\n- **FLASH GITZ**\n- **LOOTAS**\n- **MEK GUNZ**\n- **NOBZ**\n- **TANKBUSTAS**",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -57651,7 +57699,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -65196,7 +65244,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Movement phase, when this unit is **selected to move**, if this unit is **unengaged**, this unit can make a **pulse jet move**.",
+                "$text": "In your Movement phase, when this unit is **selected to move**, if this unit is **unengaged**, this unit can make a **pulse jet move**.\nPulse jet move: Roll D6 before moving; maximum distance is 18\" plus the result. Ignore vertical distance and move through any model or terrain feature (horizontally or vertically). Finish unengaged. Until turn end, the unit cannot charge or start an action; incoming attacks suffer -1 to hit until your next turn begins.",
                 "typeId": "5b8c-0fc0-bf7b-a96f"
               }
             ]
@@ -66530,7 +66578,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 165
           },
           {
             "name": "Crusade Points",
@@ -66852,7 +66900,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 20,
+            "value": 25,
             "conditionGroups": [
               {
                 "type": "and",
@@ -67631,7 +67679,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -72448,7 +72496,7 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -75847,7 +75895,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**ORKS INFANTRY** model only (excluding **WEIRDBOY** models). This model’s ranged attacks have:\n- **[ANTI-INFANTRY 4+}**\n\n- **[DEVASTATING WOUNDS]**.\n- **[SUPA-HAZARDOUS]**.",
+                        "$text": "ORKS INFANTRY model only, excluding WEIRDBOY. Its ranged attacks gain [ANTI-INFANTRY 4+], [DEVASTATING WOUNDS] and [SUPA-HAZARDOUS]. For every selected SUPA-HAZARDOUS weapon, make two hazard rolls after the unit finishes resolving its shooting attacks.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -76125,7 +76173,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 25
+                    "value": 35
                   },
                   {
                     "name": "Crusade Points",
@@ -77852,10 +77900,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — War Horde",
+                "id": "27f1-4191-8797-5c2a",
+                "hidden": false,
+                "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Take and Hold, Purge the Foe."
+              },
+              {
                 "name": "Get Stuck In",
                 "id": "7d88-fb67-ac56-ec9",
                 "description": "Friendly **ORKS** units' melee attacks have **[SUSTAINED HITS 1]**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Close-Range Dakka (1 CP)",
+                "id": "4718-d9d5-d40c-5de1",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Shooting phase, as a friendly ORKS unit is chosen to shoot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Ranged attacks gain [RAPID FIRE 1], or increase an existing RAPID FIRE value by 1."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Hit 'Em Harder (1 CP)",
+                "id": "d004-e9e5-f6bb-590e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Fight phase, as friendly ORKS are chosen to fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Melee attacks gain [LETHAL HITS]."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Orks Is Never Beaten (1 CP)",
+                "id": "59b9-290c-cdae-5aa2",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Fight phase, on enemy target selection."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly non-TITANIC ORKS targeted by enemy attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "When a model dies before its unit has been selected to fight, roll D6 (+1 if riled up). On 4+, keep it until the unit fights or phase ends, then remove it."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Mow 'Em Down (1 CP)",
+                "id": "764f-c3a6-2311-52ee",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Fight phase, as a friendly ORKS VEHICLE other than a WALKER that charged this turn is chosen to fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That VEHICLE."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Melee attacks gain [CLEAVE 1], or increase existing CLEAVE by 1."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Fungus-Fuel Injection (1 CP)",
+                "id": "fc28-3ccc-b2e1-564e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Movement phase, as friendly ORKS MOUNTED or VEHICLE are chosen to move."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Increase M by 2\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Breakin' Heads (1 CP)",
+                "id": "3a77-5d45-fd9e-58b2",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Any phase, as a friendly Attached ORKS INFANTRY unit becomes Battle-shocked."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That unit despite Battle-shock."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Inflict D3 mortal wounds on the unit, then clear its Battle-shocked condition."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -77947,10 +78237,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Da Big Hunt",
+                "id": "b2c5-ec3e-2780-5215",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Purge the Foe."
+              },
+              {
                 "name": "Da Hunt Is On",
                 "id": "b82f-6b0d-7564-87df",
                 "description": "Friendly **BEAST SNAGGA** units' attacks that targets a **MONSTER/VEHICLE** unit have +1 **AP**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Where D'Ya Fink You'Re Going? (1 CP)",
+                "id": "32bb-6ec4-1d3e-5c91",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Enemy Movement phase, when an engaged enemy chooses to Fall Back."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly BEAST SNAGGA unit engaged with it."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Enemy units Falling Back from this unit must use desperate escape mode. MONSTER/VEHICLE units make three extra hazard rolls per BEAST SNAGGA unit they are engaged with, at -1 if Battle-shocked."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Goaded Into Action (1 CP)",
+                "id": "8b7f-783c-c737-5d0d",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Enemy Shooting phase, after enemy shooting."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly unengaged BEAST SNAGGA unit that lost a wound from those attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Surge up to D6\"; re-roll this distance die if riled up."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Instinctive Hunters (1 CP)",
+                "id": "e20b-eda8-d9be-5a7c",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "End of enemy Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly unengaged BEAST SNAGGA unit within 6\" of a battlefield edge."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Move the unit into Strategic Reserves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -78082,9 +78497,132 @@
                     "typeId": "dcd0-b896-8ccf-ea83"
                   }
                 ]
+              },
+              {
+                "name": "Stomping Juggernaut (1 CP)",
+                "id": "9050-d69c-976e-501e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Movement or Charge phase, when a friendly ORKS WALKER is chosen to move or declares a charge."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That WALKER."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Gain MOBILE."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Dread Power (1 CP)",
+                "id": "52ee-94f4-86e1-52c0",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly ORKS WALKER unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "It becomes riled up through the start of your next turn."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Crazed Rampage (1 CP)",
+                "id": "4445-bcd4-3333-5bbf",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Fight phase, as the enemy targets a friendly non-TITANIC ORKS WALKER."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That WALKER."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "For each destroyed model, if its unit has not been chosen to fight, roll D6 (+3 for DEFF DREAD). On 4+, keep it in play until the unit fights or the phase ends, then remove it."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
               }
             ],
             "rules": [
+              {
+                "name": "Force Disposition — Dread Mob",
+                "id": "cde8-eb17-17f0-5469",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Purge the Foe."
+              },
               {
                 "name": "Try Dat Button!",
                 "id": "3664-2bb3-64e4-e684",
@@ -78181,10 +78719,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Green Tide",
+                "id": "3c1c-b0a4-38d1-5ced",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Take and Hold."
+              },
+              {
                 "name": "Mob-handed Brutality",
                 "id": "4e1-4598-e547-e79c",
                 "description": "- Friendly **BOYZ** units' melee attacks have **[SUSTAINED HITS 1]**.\n- If a friendly **ORKS INFANTRY** unit made a **charge move** this turn, that unit's melee attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Unbridled Carnage (1 CP)",
+                "id": "ebb0-f199-2d94-503d",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Fight phase, as friendly BOYZ that charged this turn are chosen to fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That BOYZ unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Increase melee A by 1."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "'Ere We Go (1 CP)",
+                "id": "2a5e-b321-a3e6-53c6",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Movement phase, as friendly BEAST SNAGGA BOYZ or BOYZ are selected to move."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Add 2 to Advance rolls."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Mob Mentality (1 CP)",
+                "id": "3ae4-1da3-5aca-5ccc",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Start of Battle-shock step in your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly ORKS INFANTRY with at least 13 models."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Select a visible friendly ORKS unit within 12\"; its Battle-shock rolls automatically pass."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -78276,10 +78939,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Bully Boyz",
+                "id": "883a-e565-4212-5d17",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Purge the Foe."
+              },
+              {
                 "name": "Displays of Savagery",
                 "id": "2195-4d6e-a1f1-1b63",
                 "description": "Friendly **MEGANOBZ/NOBZ** units' melee attacks have **[SUSTAINED HITS 1]**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Too Arrogant To Die (1 CP)",
+                "id": "2866-f527-4b20-537f",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Fight phase, on enemy attack target selection."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly MEGANOBZ or NOBZ targeted by the enemy."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "For each destroyed model, if the unit has not yet been chosen to fight, roll D6 (+1 if riled up). A 4+ keeps the model in play until its unit fights or the phase ends, then remove it."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Armed To Da Teef (1 CP)",
+                "id": "7eb2-69f3-4408-56cc",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Shooting phase or Fight phase, as a friendly MEGANOBZ or NOBZ unit is chosen to attack."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Re-roll hit rolls of 1, or all hit rolls if riled up."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Hulking Brutes (1 CP)",
+                "id": "dac4-699d-f3fc-5d7e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Enemy Shooting phase, on enemy attack target selection."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly MEGANOBZ or NOBZ targeted by the enemy."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Incoming ranged attacks with S exceeding the unit's T suffer -1 to wound. For 1 additional CP, all incoming ranged attacks instead suffer -1 to wound."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "1 CP normally; 2 CP for the stronger effect."
+                  }
+                ]
               }
             ]
           },
@@ -78371,10 +79159,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Kult of Speed",
+                "id": "6ee1-aa47-9767-591a",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+              },
+              {
                 "name": "Adrenaline Junkies",
                 "id": "800f-b674-d975-c458",
                 "description": "- Friendly **WARBIKERS** units have **BATTLELINE**.\n- When a friendly **SPEED FREEKS** unit is selected to make an **advance/fall-back move**:\n    - That unit's ranged attacks have **[ASSAULT]** until the end of the turn.\n    - That move does not prevent that unit from being **eligible to declare a charge**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Speediest Freeks (1 CP)",
+                "id": "d503-0e26-db90-50f1",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Enemy Shooting phase, on enemy attack target selection."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly SPEED FREEKS targeted by the enemy."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Unmodified ranged hit rolls of 1, 2 or 3 targeting it fail."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Dakkastorm (1 CP)",
+                "id": "9f16-ec5c-ad7a-50b4",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Shooting phase, as friendly SPEED FREEKS are chosen to shoot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Its ranged attacks gain [SUSTAINED HITS 1]."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Delicious Eating Squigs (1 CP)",
+                "id": "6800-daac-f8c4-5ee6",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly RUKKATRUKK SQUIGBUGGIES unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Pick any number of friendly ORKS INFANTRY units within 3\"; each heals 3 wounds."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -78466,10 +79379,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Taktikal Brigade",
+                "id": "e6bd-bc30-65c2-5cde",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Take and Hold."
+              },
+              {
                 "name": "Suspiciously Well Organised",
                 "id": "8e19-56b8-b90a-ae8d",
                 "description": "Friendly **STORMBOYZ** units have **BATTLELINE**.\n- When a friendly **BOYZ/KOMMANDOS/STORMBOYZ** unit is selected to make an **fall‑back move**, that **fall-back move** does not prevent that unit from being **eligible to declare a charge**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Mind Mostly On The Mission (1 CP)",
+                "id": "0722-197e-9c52-5735",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Movement phase, when friendly BOYZ, KOMMANDOS or STORMBOYZ are chosen to Advance or Fall Back."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "That move does not block the unit from starting an action."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "While Their Backs Are Turned (1 CP)",
+                "id": "f722-be29-fb07-5ddd",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "End of enemy Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly BOYZ, KOMMANDOS or STORMBOYZ now unengaged, but engaged at the start of that phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Normal move up to 6\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Dubious Restraint (1 CP)",
+                "id": "c065-f8ab-79de-5df1",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Start or end of your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly BOYZ, KOMMANDOS or STORMBOYZ."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Choose an objective held by that unit; secure the objective."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -78699,10 +79737,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Blitz Brigade",
+                "id": "eaba-5a8d-0b35-51d3",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Take and Hold."
+              },
+              {
                 "name": "Unstoppable Momentum",
                 "id": "5742-4494-1463-2670",
                 "description": "- Friendly **WAGON** units can re-roll **charge rolls**.\n- When a friendly **WAGON** unit is selected to make an **advance move**, that unit can change **advance rolls** to a 6.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Keep It Runnin' (1 CP)",
+                "id": "3384-fa81-e55e-512c",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "End of Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly unengaged ORKS INFANTRY that could fight this phase, wholly within 6\" of a friendly TRANSPORT it can embark in."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Embark the infantry in that transport."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Impending Krunch (1 CP)",
+                "id": "8fde-ce6c-16e6-53fd",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Charge phase, after a friendly WAGON finishes its charge."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That WAGON."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Every enemy unit engaged with it takes a Battle-shock roll at -1."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Readied Brawlers (1 CP)",
+                "id": "d85b-729e-975b-561c",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Movement phase, when a friendly WAGON finishes a Normal move."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That WAGON."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Its passengers may perform assault disembark moves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -78794,10 +79957,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Runt Swarm",
+                "id": "906d-ab9a-4679-5a76",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Priority Assets."
+              },
+              {
                 "name": "Sneaky Little Gitz",
                 "id": "d8aa-3b47-7b76-54e0",
                 "description": "- Friendly **GRETCHIN** units have **BATTLELINE**.\n- When a friendly **GRETCHIN** unit is selected to make an **advance/fall-back move**, that move does not prevent this unit from being **eligible to start an action**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Infested War Zone (2 CP)",
+                "id": "b653-a9e7-9522-53fd",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Any phase after an enemy unit has attacked."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly GRETCHIN unit just destroyed."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Add an identical new GRETCHIN unit at Starting Strength and full wounds to Strategic Reserves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "The destroyed unit remains an eligible target."
+                  }
+                ]
+              },
+              {
+                "name": "Grot Shields (1 CP)",
+                "id": "7312-fb52-ab80-57a4",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Enemy Shooting phase, as an enemy targets friendly ORKS INFANTRY other than GRETCHIN."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly GRETCHIN within 3\" of the targeted infantry."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "At the end of the enemy's Hit Rolls step for those attacks, the opponent resolves hits one by one: cancel a hit and deal 1 mortal wound to the selected GRETCHIN. Repeat until no hits remain or the GRETCHIN are destroyed. In the latter case resolve any remaining hits normally."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "December errata: includes critical hits from LETHAL HITS and extra hits from SUSTAINED HITS; cancelled lethal hits do not auto-wound, while extra hits are handled individually. Subsequent weapons are unaffected once the GRETCHIN unit is gone."
+                  }
+                ]
+              },
+              {
+                "name": "Scarper! (1 CP)",
+                "id": "496f-3a6d-4f50-5d0e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Enemy Movement phase, after an enemy finishes a move no farther than 8\" from friendly unengaged GRETCHIN."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That GRETCHIN unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Normal move up to D6\", or up to 6\" if an Attached unit."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -78889,10 +80177,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Shoota Boyz",
+                "id": "759a-17e4-1259-55de",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Purge the Foe."
+              },
+              {
                 "name": "Dakka! Dakka! Dakka!",
                 "id": "c7d1-e5c7-5a19-ce4c",
                 "description": "Friendly **ORKS INFANTRY** units’ ranged attacks have **[ASSAULT]**.\n- While this unit is **riled up**, +3\" **R**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Kustom Dakka (1 CP)",
+                "id": "353a-08c1-2c44-59e4",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Shooting phase, as friendly ORKS INFANTRY are chosen to shoot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Add 1 to ranged wound rolls against non-MONSTER/non-VEHICLE targets."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Never Enough Dakka (1 CP)",
+                "id": "17e3-7255-b9a5-58c0",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Shooting phase, as friendly ORKS INFANTRY are chosen to shoot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Ranged attacks gain [SUSTAINED HITS 1]."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Glowin' Dakka (1 CP)",
+                "id": "25e1-a1d0-17c5-509c",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Shooting phase, as friendly ORKS INFANTRY are chosen to shoot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Improve the AP of ranged attacks against targets within 9\" by 1."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -78984,10 +80397,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Wreckas",
+                "id": "bf62-5928-998c-58b0",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Priority Assets."
+              },
+              {
                 "name": "Wreckin' and Lootin'",
                 "id": "7528-5be2-2f37-a809",
                 "description": "In your Shooting phase, when a friendly **BREAKA BOYZ/FLASH GITZ/TANKBUSTAS** unit is **selected to shoot**, if any of the following apply, that unit's attacks can re-roll **hit rolls** of 1:\n- That unit is within range of an **objective**.\n- The target of that attack is within range of an **objective**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Drive-By Bustin' (1 CP)",
+                "id": "09a7-28f5-7269-5c6a",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Shooting phase, as friendly ORKS TRANSPORT is chosen to shoot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That transport."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Add 1 to hit rolls for ranged attacks using Firing Deck weapons."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Gun-Crazy Show-Offs (1 CP)",
+                "id": "ea2d-4a0e-55b9-5bd6",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Enemy Shooting phase, after enemy shooting."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly FLASH GITZ or TANKBUSTAS hit by those attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Shoot normally, exclusively targeting the enemy unit that just shot."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Grab It (1 CP)",
+                "id": "32b9-1340-790d-5ed1",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Shooting phase, after friendly unengaged BREAKA BOYZ, FLASH GITZ or TANKBUSTAS finish shooting."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Make a Normal move up to 6\", finishing in range of an objective."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "December errata: no charging or embarking in a TRANSPORT through end of turn."
+                  }
+                ]
               }
             ]
           },
@@ -79147,13 +80685,58 @@
                     "typeId": "232d-0c9e-4511-cc0f"
                   }
                 ]
+              },
+              {
+                "name": "Vindictive Artillerists (1 CP)",
+                "id": "8689-becb-e494-5a39",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Shooting phase, as friendly MEK GUNZ are selected to shoot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That MEK GUNZ unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Choose ranged [LETHAL HITS], [SUSTAINED HITS 1], or both plus [HAZARDOUS]."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
               }
             ],
             "rules": [
               {
+                "name": "Force Disposition — Madcap Meks",
+                "id": "2ca1-0b38-a700-5bfb",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Disruption."
+              },
+              {
                 "name": "Unpredictable Genius",
                 "id": "4afb-6846-8095-5107",
-                "description": "In your Shooting phase, when all of a friendly **BIG MEK/MEK GUNS/MORKANAUT/WAZBOM BLASTAJET** unit's ranged attacks target a single enemy unit: roll one D6:\n\n",
+                "description": "In your Shooting phase, when all of a friendly **BIG MEK/MEK GUNZ/MORKANAUT/WAZBOM BLASTAJET** unit's ranged attacks target a single enemy unit: roll one D6:\n\n",
                 "hidden": false
               }
             ]
@@ -79246,10 +80829,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Flyboyz",
+                "id": "d6a4-4882-db8e-5e97",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+              },
+              {
                 "name": "Skyborne Loons",
                 "id": "7974-f931-6a81-8b1f",
                 "description": "- Friendly **ORKS AIRCRAFT** do not count towards the combined points value of your **strategic reserves** units.\n- While a friendly **ORKS AIRCRAFT/DEFFKOPTAS** unit is **riled up**, this unit's ranged attacks have +1 to **hit rolls**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Whirligig Evasion (1 CP)",
+                "id": "bfb9-a162-e5a0-5430",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Enemy Movement phase, after an enemy completes a move."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "Friendly unengaged DEFFKOPTAS unit within 8\" of that enemy."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Make a Normal move up to D6\", or up to 6\" if riled up."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Long, Uncontrolled Bursts (1 CP)",
+                "id": "0cc7-7068-9b59-5a6a",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Your Shooting phase, as friendly ORKS AIRCRAFT or DEFFKOPTAS are chosen to shoot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Its ranged attacks against FLY units may re-roll hits."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Flyin' Headbutt (1 CP)",
+                "id": "0fce-95d3-f6ea-5103",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "939b-5b68-5e2e-5cc2",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "dc95-574c-67c1-5a23",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "8253-e9c5-e300-51f5",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "d022-198b-77c8-5b10",
+                    "$text": "Any phase, when friendly ORKS AIRCRAFT is destroyed, before Deadly Demise is rolled."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "8635-b9c9-ab02-5bf3",
+                    "$text": "That destroyed aircraft."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "727d-573c-7782-552d",
+                    "$text": "Suppress Deadly Demise; select an enemy unit within 12\" and roll 8D6. Inflict one mortal wound per 4+, then remove your aircraft."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3f67-ffc9-1e42-5297",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -79340,6 +81048,12 @@
               }
             ],
             "rules": [
+              {
+                "name": "Force Disposition — Brute Bosses",
+                "id": "5dc0-4ff7-62f1-50e3",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Purge the Foe."
+              },
               {
                 "name": "'Ard As Nails",
                 "id": "8188-c0fb-b9dc-14c5",
@@ -79451,6 +81165,12 @@
               }
             ],
             "rules": [
+              {
+                "name": "Force Disposition — Wurrband",
+                "id": "6050-670c-8d1d-5f2a",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Disruption."
+              },
               {
                 "name": "Powers of Da Waaagh!",
                 "id": "340c-eebd-4abd-7d46",
@@ -88634,7 +90354,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 25
+                    "value": 35
                   },
                   {
                     "name": "Crusade Points",
