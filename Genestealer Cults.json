@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 6,
+    "revision": 7,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -47806,48 +47806,6 @@
                 "id": "5bc0-d80a-e0aa-5404",
                 "hidden": false,
                 "description": "Friendly Aberrants, Biophagus and Purestrain Genestealers have +1 to Charge rolls. When chosen to fight following a charge that turn, these units gain **[SUSTAINED HITS 1]** on their melee attacks until the phase ends."
-              },
-              {
-                "name": "Stratagem: Evasive Vanguard (1 CP)",
-                "id": "faf1-d811-75a9-5b46",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Any phase, after an enemy finishes a move within 8\" of a Cult Ambush marker, before removal.\nTarget: One affected friendly Cult Ambush marker.\nEffect: Relocate it more than 8\" horizontally from all enemy units."
-              },
-              {
-                "name": "Stratagem: Saintly Paroxysm (1 CP)",
-                "id": "c877-b668-5208-5bf9",
-                "hidden": false,
-                "description": "Type: Epic Deed Stratagem\nCP: 1\nWhen: Fight phase, immediately after an enemy destroys a friendly GSC CHARACTER.\nTarget: The destroyed CHARACTER model; usable even after destruction.\nEffect: Roll D6. On 2+, inflict D3 mortal wounds on the enemy responsible; use 2D3 instead if the character was an Abominant or Patriarch."
-              },
-              {
-                "name": "Stratagem: Gene-Twisted Muscle (1 CP)",
-                "id": "b443-2a22-1bd8-5d85",
-                "hidden": false,
-                "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase\nTarget: One friendly Aberrants, Biophagus or Purestrain Genestealers unit not yet chosen to fight.\nEffect: For this phase, its attacks against a MONSTER or VEHICLE gain +1 to wound."
-              },
-              {
-                "name": "Stratagem: Hyper-Metabolic Vigour (1 CP)",
-                "id": "7592-6eed-97be-5b6e",
-                "hidden": false,
-                "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase\nTarget: One friendly Aberrants, Biophagus or Purestrain Genestealers unit not yet chosen to fight.\nEffect: Its models can Pile In and Consolidate up to 6\" rather than 3\" for this phase. They can disregard the closest-model condition if they finish as close as possible to the nearest enemy unit."
-              },
-              {
-                "name": "Stratagem: Stimulated Bio-Surge (1 CP)",
-                "id": "b370-a8b9-3018-50dc",
-                "hidden": false,
-                "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Your Charge phase\nTarget: One friendly Aberrants, Biophagus or Purestrain Genestealers unit that has not declared a charge.\nEffect: Grant +2 to Charge rolls."
-              },
-              {
-                "name": "Stratagem: Bio-Horror Revelation (1 CP)",
-                "id": "4c48-0e48-8fe5-5fab",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Beginning of the opponent’s Shooting phase\nTarget: One friendly Aberrants, Biophagus or Purestrain Genestealers unit.\nEffect: Each enemy within 9\" chosen to shoot this phase takes a Leadership test at -1 to the result. If it fails, its attacks against your chosen unit have -1 to hit for the phase."
-              },
-              {
-                "name": "Enhancements — Biosanctic Broodsurge",
-                "id": "8a73-a671-169b-5601",
-                "hidden": false,
-                "description": "Predatory Instincts: 20 pts\nBiomorph Adaptation: 25 pts\nMutagenic Regeneration: 10 pts\nAlien Majesty: 15 pts"
               }
             ],
             "profiles": [
@@ -48148,48 +48106,6 @@
                 "id": "d60b-aca4-302d-5910",
                 "hidden": false,
                 "description": "ASTRA MILITARUM allies may account for up to 500/1000/1500 pts in Incursion/Strike Force/Onslaught respectively. Your Warlord must be GENESTEALER CULTS. Allied models lose Voice of Command. Excluded keywords: AIRCRAFT, COMMISSAR, EPIC HERO, MILITARUM TEMPESTUS, OGRYN, RATLING, TECH-PRIEST ENGINSEER and MINISTORUM PRIEST. FAQ: Kasrkin can still select an Order using Warrior Elite."
-              },
-              {
-                "name": "Stratagem: In The Shadow Of Iron (1 CP)",
-                "id": "3586-2c94-88bb-53b7",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Any phase, just after an enemy finishes a move within 8\" of a friendly Cult Ambush marker.\nTarget: One friendly ASTRA MILITARUM VEHICLE.\nEffect: Choose an affected marker; move it wholly within 6\" of your vehicle and more than 8\" horizontally from every enemy unit."
-              },
-              {
-                "name": "Stratagem: Regimental Reinforcements (1 CP)",
-                "id": "043c-b8f5-a0e9-5120",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Opponent’s Shooting or either Fight phase, when a friendly ASTRA MILITARUM INFANTRY REGIMENT unit is destroyed.\nTarget: The destroyed unit, excluding ARTILLERY and CHARACTER.\nEffect: On D6 roll 3+, add an identical full-strength, unwounded unit to Cult Ambush and reset its One Shot weapons. Place a marker more than 8\" horizontally from all enemies if possible.\nRestrictions / FAQ: Once per battle."
-              },
-              {
-                "name": "Stratagem: Suppress And Overwhelm (1 CP)",
-                "id": "08d2-901e-8aa8-52a1",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Your Shooting phase after a friendly ASTRA MILITARUM unit shoots.\nTarget: That shooting unit.\nEffect: Designate an enemy hit by its attacks. Until turn end, that enemy cannot be targeted by Fire Overwatch; friendly GSC units selecting it as a charge target may re-roll their Charge roll."
-              },
-              {
-                "name": "Stratagem: Acceptable Losses (2 CP)",
-                "id": "e23a-5c50-a83c-5aea",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 2\nWhen: Your Shooting phase\nTarget: One friendly ASTRA MILITARUM unit.\nEffect: Choose an enemy engaged with friendly GSC units. Your Guard unit can shoot that enemy this phase. After resolving those shots, roll D6 for each of the engaged cult units: each 5+ inflicts D3+1 mortal wounds on the friendly unit rolled for."
-              },
-              {
-                "name": "Stratagem: Symbiotic Destruction (1 CP)",
-                "id": "d225-a3bc-fc4f-5dad",
-                "hidden": false,
-                "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Your Shooting phase\nTarget: One friendly ASTRA MILITARUM unit and one friendly GSC unit, neither chosen to shoot yet.\nEffect: Designate an enemy visible to both and within at least one ranged weapon’s range from each. Both units may only attack that enemy for the phase, if eligible; re-roll their Wound rolls of 1."
-              },
-              {
-                "name": "Stratagem: A Dark Network (1 CP)",
-                "id": "ed01-3179-ca4a-5703",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Opponent’s Movement phase, immediately after enemy Reinforcements arrive.\nTarget: One friendly ASTRA MILITARUM or GSC unit within 12\" of the arriving enemy, excluding MONSTER/VEHICLE.\nEffect: Make a Normal move up to 6\"."
-              },
-              {
-                "name": "Enhancements — Brood Brothers Auxilia",
-                "id": "5df9-5009-799f-5b31",
-                "hidden": false,
-                "description": "Martial Espionage: 25 pts\nAdaptive Reprisal: 15 pts\nThe Hero Returned: 20 pts\nFire-point Commander: 10 pts"
               }
             ],
             "profiles": [
@@ -48496,48 +48412,6 @@
                 "id": "763f-98df-305c-59e5",
                 "hidden": false,
                 "description": "TYRANIDS VANGUARD INVADER allies are allowed, except AIRCRAFT, BROODLORD and GENESTEALERS. Allied points cap: 500 in Incursion, 1000 in Strike Force, 1500 in Onslaught. A TYRANIDS model cannot be your Warlord."
-              },
-              {
-                "name": "Stratagem: Hyperferocity (1 CP)",
-                "id": "290d-e340-e882-5e0b",
-                "hidden": false,
-                "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase\nTarget: One friendly GSC unit not yet chosen to fight.\nEffect: Re-roll Wound rolls of 1 for its attacks this phase. If the victim is within 6\" of a friendly TYRANIDS unit, re-roll the entire Wound roll instead."
-              },
-              {
-                "name": "Stratagem: Psi Surge (1 CP)",
-                "id": "c065-6b77-c332-571a",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Start of any phase\nTarget: One friendly TYRANIDS unit.\nEffect: Extend its Catalyst aura by 3\" until your next Command phase starts.\nRestrictions / FAQ: Cannot be used again until the end of your next Command phase."
-              },
-              {
-                "name": "Stratagem: Avenge The Star Children (1 CP)",
-                "id": "c18f-82f0-8365-5a94",
-                "hidden": false,
-                "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Opponent’s Shooting phase or Fight phase, after an enemy has shot or fought.\nTarget: A friendly TYRANIDS CHARACTER unit destroyed by that enemy this phase; still eligible after destruction.\nEffect: For the remainder of the battle, friendly GSC attacks against that enemy get +1 to hit and +1 to wound."
-              },
-              {
-                "name": "Stratagem: Divine Imperative (1 CP)",
-                "id": "190d-39aa-6615-54dc",
-                "hidden": false,
-                "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Your Charge phase, when a GSC unit within 12\" of an engaged friendly TYRANIDS unit declares a charge.\nTarget: That charging GSC unit.\nEffect: Add 1 to its Charge rolls. You may also re-roll charges; if you use that option, the move must finish engaged with an enemy that is engaged with the specified friendly TYRANIDS unit."
-              },
-              {
-                "name": "Stratagem: Darting Attacks (1 CP)",
-                "id": "51ac-013b-fc10-5a05",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Your Shooting phase or Charge phase\nTarget: One friendly TYRANIDS unit.\nEffect: For the rest of the phase, it remains eligible to shoot or charge despite Falling Back this turn."
-              },
-              {
-                "name": "Stratagem: Resistance Tunnels (1 CP)",
-                "id": "7568-a795-fc24-505a",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: End of the opponent’s Fight phase\nTarget: One friendly unengaged GSC or TYRANIDS unit.\nEffect: Take the unit off the battlefield and put it into Strategic Reserves."
-              },
-              {
-                "name": "Enhancements — Final Day",
-                "id": "446c-9387-391c-5d1c",
-                "hidden": false,
-                "description": "Synaptic Auger: 15 pts\nEnraptured Damnation: 10 pts\nVanguard Tyrant: 25 pts\nInhuman Integration: 20 pts"
               }
             ],
             "profiles": [
@@ -48832,30 +48706,6 @@
                 "id": "46ba-051b-7552-578e",
                 "hidden": false,
                 "description": "Your Kelermorph, Locus, Reductus Saboteur and Sanctus models gain KILLER. KILLER models may re-roll 1s on Hit and Wound rolls."
-              },
-              {
-                "name": "Stratagem: Living Up To Legend (1 CP)",
-                "id": "4188-fde0-866a-58cf",
-                "hidden": false,
-                "description": "Type: Stratagem\nCP: 1\nWhen: Your Shooting phase or Fight phase, after a friendly KILLER unit attacks and destroys an enemy unit or CHARACTER model.\nTarget: The KILLER unit that attacked.\nEffect: Remove Battle-shock from all visible friendly GSC units within 12\" of it."
-              },
-              {
-                "name": "Stratagem: Surging Broodworship (1 CP)",
-                "id": "ea4a-8fb6-2424-5572",
-                "hidden": false,
-                "description": "Type: Stratagem\nCP: 1\nWhen: Your Shooting phase or Fight phase, when a friendly KILLER unit is chosen to attack.\nTarget: That KILLER unit.\nEffect: Its KILLER models’ attacks gain **[DEVASTATING WOUNDS]**."
-              },
-              {
-                "name": "Stratagem: Loyal To The End (1 CP)",
-                "id": "53f9-c488-418c-5f2c",
-                "hidden": false,
-                "description": "Type: Stratagem\nCP: 1\nWhen: Fight phase, when an enemy targets a friendly KILLER unit.\nTarget: That KILLER unit.\nEffect: When a KILLER model in the unit is destroyed before the unit was chosen to fight, roll D6. A 1 inflicts 1 mortal wound on the enemy; on 2+, keep the destroyed model in play until its unit completes fighting or the phase ends, whichever happens first."
-              },
-              {
-                "name": "Enhancements — Heroes of the Uprising",
-                "id": "f504-a6fb-15d8-5c74",
-                "hidden": false,
-                "description": "Gene-tailored Toxins: 35 pts\nContraband Munitions: 20 pts"
               }
             ],
             "profiles": [
@@ -49054,48 +48904,6 @@
                 "id": "a1a2-fd29-f310-5149",
                 "hidden": false,
                 "description": "When a friendly GENESTEALER CULTS unit arrives as Reinforcements, its weapons gain **[SUSTAINED HITS 1]** and **[IGNORES COVER]** through the end of your next Fight phase."
-              },
-              {
-                "name": "Stratagem: Coordinated Trap (2 CP)",
-                "id": "f0bf-7f83-8b85-5f28",
-                "hidden": false,
-                "description": "Type: Battle Tactic Stratagem\nCP: 2\nWhen: Start of your Shooting phase or the Fight phase\nTarget: Two friendly GSC units, neither chosen to shoot/fight this phase.\nEffect: Designate one enemy (in the Fight phase it must be engaged with both). For the rest of the phase, both units may only attack that enemy if eligible; their attacks gain +1 to wound."
-              },
-              {
-                "name": "Stratagem: Primed And Readied (1 CP)",
-                "id": "df46-9005-1d46-544f",
-                "hidden": false,
-                "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Your Shooting phase or Fight phase, when a friendly GSC unit is chosen to attack.\nTarget: That GSC unit.\nEffect: Its attacks receive +1 Strength."
-              },
-              {
-                "name": "Stratagem: Tunnel Crawlers (1 CP)",
-                "id": "86f3-6747-1631-504a",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Your Movement phase\nTarget: One friendly GSC unit arriving via Deep Strike this phase.\nEffect: May be placed more than 6\" horizontally from enemy units.\nRestrictions / FAQ: The unit cannot charge this turn. FAQ: also eligible when returning through Cult Ambush without a marker."
-              },
-              {
-                "name": "Stratagem: Lying In Wait (1 CP)",
-                "id": "6411-bf96-e083-5225",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Opponent’s Movement phase\nTarget: One friendly GSC BATTLELINE unit in Cult Ambush.\nEffect: When returning via a Cult Ambush marker this phase, the entire unit may be placed within 6\" of the marker, outside Engagement Range of every enemy."
-              },
-              {
-                "name": "Stratagem: Return To The Shadows (1 CP)",
-                "id": "334a-ace4-8875-5815",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: End of the opponent’s Fight phase\nTarget: One friendly unengaged GSC INFANTRY unit.\nEffect: Remove the unit and put it into Strategic Reserves."
-              },
-              {
-                "name": "Stratagem: A Deadly Snare (1 CP)",
-                "id": "0b95-f838-9926-5592",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Opponent’s Charge phase, immediately after an enemy declares a charge.\nTarget: A friendly GSC INFANTRY unit targeted by that charge.\nEffect: Roll D6: 2–4 inflicts D3 mortal wounds on the charging enemy; 5+ inflicts 3 mortal wounds."
-              },
-              {
-                "name": "Enhancements — Host of Ascension",
-                "id": "a817-4953-e4e1-5b78",
-                "hidden": false,
-                "description": "Prowling Agitant: 15 pts\nA Chink In Their Armour: 20 pts\nOur Time is Nigh: 20 pts\nAssassination Edict: 15 pts"
               }
             ],
             "profiles": [
@@ -49390,48 +49198,6 @@
                 "id": "1fa7-2adc-91e4-5371",
                 "hidden": false,
                 "description": "GENESTEALER CULTS MOUNTED and VEHICLE models that are not Battle-shocked have +1 OC. At the end of your Command phase, objectives you control within range of friendly Atalan Jackals stay yours until the opponent has higher control at the end of a phase."
-              },
-              {
-                "name": "Stratagem: Along Shadowed Trails (1 CP)",
-                "id": "294b-d15e-4f31-5d04",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Any phase, after an enemy finishes a move within 8\" of one or more of your Cult Ambush markers.\nTarget: One affected marker.\nEffect: Relocate the marker more than 8\" horizontally from all enemies."
-              },
-              {
-                "name": "Stratagem: Devoted Crew (1 CP)",
-                "id": "648e-1333-7ba4-50f5",
-                "hidden": false,
-                "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Opponent’s Shooting phase or Fight phase, after an enemy chooses attack targets.\nTarget: One friendly Goliath Rockgrinder or Goliath Truck targeted by those attacks.\nEffect: Reduce Damage of incoming attacks by 1 for the rest of the phase."
-              },
-              {
-                "name": "Stratagem: Close-Range Shoot-Out (1 CP)",
-                "id": "3378-060e-9416-5a5b",
-                "hidden": false,
-                "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Your Shooting phase, when a friendly GSC MOUNTED or VEHICLE unit is chosen to shoot.\nTarget: That GSC MOUNTED/VEHICLE unit.\nEffect: Its ranged attacks against enemies within 18\" gain **[LETHAL HITS]** and **[SUSTAINED HITS 1]**."
-              },
-              {
-                "name": "Stratagem: Rapid Feint (1 CP)",
-                "id": "3da8-5ec9-cb79-54ab",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Opponent’s Movement phase, after an enemy completes a Normal, Advance or Fall Back move.\nTarget: One friendly Achilles Ridgerunners or Atalan Jackals unit within 8\" of that enemy.\nEffect: Make a Normal move of up to 6\"."
-              },
-              {
-                "name": "Stratagem: Deft Manoeuvring (1 CP)",
-                "id": "71cc-d2b5-2e66-5323",
-                "hidden": false,
-                "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Opponent’s Shooting phase, after an enemy selects its targets.\nTarget: One friendly Achilles Ridgerunners or Atalan Jackals unit targeted by those attacks.\nEffect: Grant its models a 4+ invulnerable save for the rest of the phase."
-              },
-              {
-                "name": "Stratagem: Encircling The Prey (1 CP)",
-                "id": "3978-f44c-9232-5af1",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: End of the opponent’s Fight phase\nTarget: One friendly unengaged GSC MOUNTED or VEHICLE unit wholly within 9\" of one or more board edges.\nEffect: Remove it from the battlefield into Strategic Reserves."
-              },
-              {
-                "name": "Enhancements — Outlander Claw",
-                "id": "a738-32cd-d128-5a75",
-                "hidden": false,
-                "description": "Serpentine Tactics: 10 pts\nCartographic Data-leech: 10 pts\nStarfall Shells: 10 pts\nAssault Commando: 15 pts"
               }
             ],
             "profiles": [
@@ -49733,30 +49499,6 @@
                 "id": "3bab-bf5a-1875-5690",
                 "hidden": false,
                 "description": "At the end of the opponent’s Fight phase, friendly unengaged PURESTRAIN GENESTEALERS units may enter Strategic Reserves. Unique tag: PURESTRAIN."
-              },
-              {
-                "name": "Stratagem: Lurk And Strike (1 CP)",
-                "id": "c8fa-f2c3-1d39-5e19",
-                "hidden": false,
-                "description": "Type: Stratagem\nCP: 1\nWhen: Your Movement phase, when a friendly PURESTRAIN GENESTEALERS unit is chosen to Fall Back.\nTarget: That Purestrain unit.\nEffect: The Fall Back move does not stop that unit from charging."
-              },
-              {
-                "name": "Stratagem: Crawling Horror (1 CP)",
-                "id": "baf0-9e20-866b-5fde",
-                "hidden": false,
-                "description": "Type: Stratagem\nCP: 1\nWhen: Beginning of the opponent’s Movement phase\nTarget: One friendly PURESTRAIN GENESTEALERS unit.\nEffect: Reduce the unit’s detection range by 6\" until turn end."
-              },
-              {
-                "name": "Stratagem: Inhuman Reactions (1 CP)",
-                "id": "6bba-8df7-3ebd-5a66",
-                "hidden": false,
-                "description": "Type: Stratagem\nCP: 1\nWhen: Opponent’s Movement phase, after an enemy finishes a move within 8\" of a friendly unengaged PURESTRAIN GENESTEALERS unit.\nTarget: That Purestrain unit.\nEffect: It can make a Normal move up to D3+3\"."
-              },
-              {
-                "name": "Enhancements — Purestrain Broodswarm",
-                "id": "c9d3-384e-4693-5720",
-                "hidden": false,
-                "description": "Mark of the Star Children (Upgrade): 30 pts\nTalons of the Sire: 15 pts"
               }
             ],
             "profiles": [
@@ -49934,48 +49676,6 @@
                 "id": "6f85-c28e-49f3-5c30",
                 "hidden": false,
                 "description": "Friendly Acolyte Hybrids, Hybrid Metamorphs and Neophyte Hybrids with a CHARACTER leading them may re-roll Advance and Charge rolls. A leading Magus, Primus or Acolyte Iconward has Feel No Pain 3+."
-              },
-              {
-                "name": "Stratagem: Vengeance For The Martyr! (1 CP)",
-                "id": "9325-6c73-116d-5a1d",
-                "hidden": false,
-                "description": "Type: Epic Deed Stratagem\nCP: 1\nWhen: Opponent’s Shooting phase or Fight phase, immediately after an enemy destroys a friendly GSC CHARACTER.\nTarget: One other friendly GSC CHARACTER (on the battlefield or in Reserves).\nEffect: For the rest of the battle, friendly Acolyte Hybrids, Hybrid Metamorphs and Neophyte Hybrids re-roll Hit rolls of 1 against that enemy. If the deceased character was Magus, Primus or Acolyte Iconward, they may re-roll all Hit rolls.\nRestrictions / FAQ: FAQ: another eligible CHARACTER must exist to use the Stratagem."
-              },
-              {
-                "name": "Stratagem: Frenzied Devotion (1 CP)",
-                "id": "5841-c756-d1a1-5fe0",
-                "hidden": false,
-                "description": "Type: Battle Tactic Stratagem\nCP: 1\nWhen: Fight phase\nTarget: One friendly Acolyte Hybrids, Hybrid Metamorphs or Neophyte Hybrids unit not chosen to fight yet.\nEffect: Until phase end, non-CHARACTER models in the unit improve melee Attacks and WS by 1; these melee weapons gain **[HAZARDOUS]**."
-              },
-              {
-                "name": "Stratagem: Tireless Fervour (1 CP)",
-                "id": "d5ba-3ecb-7ed6-5b7c",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Your Charge phase\nTarget: One friendly Acolyte Hybrids, Hybrid Metamorphs or Neophyte Hybrids unit that has not declared a charge.\nEffect: The unit can charge after Advancing or Falling Back. It may also re-roll its Charge rolls; if using those re-rolls, the move must finish engaged with an enemy that is engaged with a friendly CHARACTER unit."
-              },
-              {
-                "name": "Stratagem: Transcendent Celerity (1 CP)",
-                "id": "fbd2-e61d-b6d4-59f3",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Your Shooting phase\nTarget: One friendly Acolyte Hybrids, Hybrid Metamorphs or Neophyte Hybrids unit not yet chosen to shoot.\nEffect: Grant **[ASSAULT]** to its ranged weapons for this phase."
-              },
-              {
-                "name": "Stratagem: The Downtrodden Rise (2 CP)",
-                "id": "e035-b99f-c296-54a9",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 2\nWhen: End of the opponent’s Movement phase\nTarget: One friendly Acolyte Hybrids, Hybrid Metamorphs or Neophyte Hybrids unit in Cult Ambush.\nEffect: It can return this phase without a marker, placed more than 6\" horizontally from all enemy units."
-              },
-              {
-                "name": "Stratagem: The Path Of Anguish (1 CP)",
-                "id": "356b-e25f-ce3d-546c",
-                "hidden": false,
-                "description": "Type: Strategic Ploy Stratagem\nCP: 1\nWhen: Opponent’s Shooting phase, just after an enemy shoots.\nTarget: One friendly Acolyte Hybrids or Neophyte Hybrids unit that lost at least one model to those shots.\nEffect: Move up to D6\", ending as close as possible to the nearest enemy unit other than AIRCRAFT. Models may enter that enemy’s Engagement Range."
-              },
-              {
-                "name": "Enhancements — Xenocreed Congregation",
-                "id": "7149-69c8-a965-5161",
-                "hidden": false,
-                "description": "Gene-sire’s Reliquant: 5 pts\nDenunciator of Tyrants: 25 pts\nDeeds that Speak to the Masses: 25 pts\nIncendiary Inspiration: 15 pts"
               }
             ],
             "profiles": [
@@ -50277,30 +49977,6 @@
                 "id": "7f1c-1210-924e-54aa",
                 "hidden": false,
                 "description": "During your Command phase, each friendly NEOPHYTE HYBRIDS unit within a terrain area heals 3 wounds. Unique tag: HOSTS."
-              },
-              {
-                "name": "Stratagem: Eyes Of The Cult (1 CP)",
-                "id": "fd74-f78d-8815-504b",
-                "hidden": false,
-                "description": "Type: Stratagem\nCP: 1\nWhen: Start of your Shooting phase\nTarget: One friendly NEOPHYTE HYBRIDS unit within a terrain area.\nEffect: Increase detection range of enemy units inside that terrain area by 6\"."
-              },
-              {
-                "name": "Stratagem: Fanatical Hail (1 CP)",
-                "id": "2110-f239-44fc-566a",
-                "hidden": false,
-                "description": "Type: Stratagem\nCP: 1\nWhen: Your Shooting phase, when a friendly NEOPHYTE HYBRIDS unit is selected to shoot.\nTarget: That Neophyte unit.\nEffect: Designate an enemy unit; the Neophytes may re-roll their ranged Hit rolls against it."
-              },
-              {
-                "name": "Stratagem: Slunk From The Underbelly (1 CP)",
-                "id": "f4c7-1def-f080-59fc",
-                "hidden": false,
-                "description": "Type: Stratagem\nCP: 1\nWhen: Opponent’s Shooting phase, when an enemy targets a friendly NEOPHYTE HYBRIDS unit entirely within a terrain area.\nTarget: That Neophyte unit.\nEffect: Worsen the AP of ranged attacks against the unit by 1 until the attacking unit finishes its attacks."
-              },
-              {
-                "name": "Enhancements — Xenocult Masses",
-                "id": "1d64-3818-d41a-5e39",
-                "hidden": false,
-                "description": "Inspired to Greatness: 15 pts\nDevious Disguises (Upgrade): 15 pts"
               }
             ],
             "profiles": [
