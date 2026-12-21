@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 6,
+    "revision": 7,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -905,6 +905,36 @@
             "id": "8c8a-dbca-6a03-6124"
           }
         ]
+      },
+      {
+        "name": "Stratagems",
+        "id": "e09c-5c0b-47f0-57e8",
+        "characteristicTypes": [
+          {
+            "name": "CP",
+            "id": "4bd4-f269-74bb-53e4"
+          },
+          {
+            "name": "Type",
+            "id": "4a70-5596-f789-5cef"
+          },
+          {
+            "name": "When",
+            "id": "5cd7-959d-9510-5272"
+          },
+          {
+            "name": "Target",
+            "id": "b07d-c92c-f2f8-50a8"
+          },
+          {
+            "name": "Effect",
+            "id": "192c-a5da-5e01-5d81"
+          },
+          {
+            "name": "Restrictions / FAQ",
+            "id": "3e84-acb9-bbe1-516b"
+          }
+        ]
       }
     ],
     "sharedProfiles": [
@@ -1687,7 +1717,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "*This unit can have up to two Leader units attached to it, provided no more than one of those units is a **^^Command Squad^^** unit. If it does, and this Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths.*",
+            "$text": "Up to two Leader units may join this unit, but only one may be a COMMAND SQUAD.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -2352,7 +2382,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "In your Shooting phase, this unit can select one **visible** enemy unit within 12\". That enemy unit is **designated**:\n▪ While a unit is **designated**, that unit has +3\" **detection range**.",
+            "$text": "In your Shooting phase, this unit can select one **visible** enemy unit within 24\". That enemy unit is **designated**:\n▪ While a unit is **designated**, that unit has +3\" **detection range**.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -2362,8 +2392,33 @@
       {
         "name": "Voice Of Command",
         "id": "53c9-34f6-2443-a95e",
-        "description": "If your Army Faction is **^^Astra Militarum^^**, **^^Officer^^** models with this ability can issue Orders. Each **^^Officer^^**'s datasheet will specify how many Orders it can issue and which units are eligible to receive those Orders. Each time an **^^Officer^^** model issues an Order, select one of the Orders below, then select one eligible friendly unit within 6\" of that **^^Officer^^** model to issue it to. **^^Officer^^** models can issue Orders in your Command phase and at the end of a phase in which they disembarked from a **^^Transport^^** or were set up on the battlefield.\n\nUntil the start of your next Command phase, the unit you selected is affected by that Order. Unless otherwise stated, a unit can only be affected by one Order at a time (any Order subsequently issued to that unit replaces the current one). Orders cannot be issued to Battle-shocked units, and if a unit being affected by an Order becomes Battle-shocked, that Order ceases to affect that unit.\n\n\nOnly **^^Astra Militarum^^** models gain the benefit of an Order issued to their unit.\n\n**MOVE! MOVE! MOVE!**\nAdd 3\" to the Move characteristic of models in this unit.\n\n**FIX BAYONETS!**\nImprove the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n\n**TAKE AIM!**\nImprove the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n\n**FIRST RANK, FIRE! SECOND RANK, FIRE!**\nImprove the Attacks characteristic of Rapid Fire weapons equipped by models in this unit by 1.\n\n**TAKE COVER!**\nImprove the Save characteristic of models in this unit by 1 (this cannot improve a model’s Save to better than 3+).\n\n**DUTY AND HONOUR!**\nImprove the Leadership and Objective Control characteristics of models in this unit by 1.",
+        "description": "If your Army Faction is **^^Astra Militarum^^**, **^^Officer^^** models with this ability can issue Orders. Each **^^Officer^^**'s datasheet will specify how many Orders it can issue and which units are eligible to receive those Orders. Each time an **^^Officer^^** model issues an Order, select one of the Orders below, then select one eligible friendly unit within 6\" of that **^^Officer^^** model to issue it to. **^^Officer^^** models can issue Orders in your Command phase and at the end of a phase in which they disembarked from a **^^Transport^^** or were set up on the battlefield.\n\nUntil the start of your next Command phase, the unit you selected is affected by that Order. Unless otherwise stated, a unit can only be affected by one Order at a time (any Order subsequently issued to that unit replaces the current one). Orders cannot be issued to Battle-shocked units.\n\n\nOnly **^^Astra Militarum^^** models gain the benefit of an Order issued to their unit.\n\n**MOVE! MOVE! MOVE!**\nAdd 3\" to the Move characteristic of models in this unit.\n\n**FIX BAYONETS!**\nImprove the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n\n**TAKE AIM!**\nImprove the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n\n**FIRST RANK, FIRE! SECOND RANK, FIRE!**\nImprove the Attacks characteristic of Rapid Fire weapons equipped by models in this unit by 1.\n\n**TAKE COVER!**\nImprove the Save characteristic of models in this unit by 1 (this cannot improve a model’s Save to better than 3+).\n\n**DUTY AND HONOUR!**\nImprove the Leadership and Objective Control characteristics of models in this unit by 1.\n\nFAQ: Repeated instances of the same Order do not stack. Kasrkin may select an Order through Warrior Elite while Battle-shocked.",
         "hidden": false,
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "b0ae-12a5-c84-ea45",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "cebd-93ed-4cb4-5f2b",
+        "hidden": false,
+        "description": "At the beginning of each battle round, gain 1 CP if a model with this ability is your WARLORD.",
         "modifiers": [
           {
             "field": "hidden",
@@ -9272,6 +9327,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "2458-5c8c-53b8-5ba8",
+            "hidden": false,
+            "targetId": "cebd-93ed-4cb4-5f2b",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -12197,7 +12259,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -12599,7 +12661,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 145,
+            "value": 130,
             "conditions": [
               {
                 "childId": "model",
@@ -12656,7 +12718,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.",
+                "$text": "At the end of your Command phase, an objective you control within range of this unit remains yours until the opponent has a higher Level of Control at phase end.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
@@ -13141,7 +13203,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -13557,7 +13619,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 135,
+            "value": 120,
             "conditions": [
               {
                 "childId": "model",
@@ -16640,7 +16702,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -17042,7 +17104,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 135,
+            "value": 130,
             "conditions": [
               {
                 "childId": "model",
@@ -25779,7 +25841,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -28622,7 +28684,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, at the start of any phase, you can select one Order to affect this unit until the start of your next Command phase, in addition to any other Orders issued to this unit by an **^^Officer^^** model this turn.",
+                "$text": "Once per battle round, at the start of any phase, you can select one Order to affect this unit until the start of your next Command phase, in addition to any other Orders issued to this unit by an **^^Officer^^** model this turn.\nFAQ: This ability may be used while this unit is Battle-shocked.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -34225,6 +34287,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "64ef-2dab-33ba-5197",
+            "hidden": false,
+            "targetId": "cebd-93ed-4cb4-5f2b",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -34309,7 +34378,7 @@
             ]
           },
           {
-            "name": "The Lord Solar",
+            "name": "Tactical Leader",
             "id": "ea84-ea61-c0c8-2dd6",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -34317,7 +34386,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your Command phase, If this model is on the battlefield, you gain 1CP.",
+                "$text": "Once per battle round, per army: when this unit is targeted by a core Stratagem, reduce its CP cost by 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -35467,7 +35536,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -35907,7 +35976,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 20,
             "conditionGroups": [
               {
                 "type": "and",
@@ -39326,7 +39395,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of the Declare Battle Formations step, this model must join one **^^Command Squad^^** unit from your army (a **^^Command Squad^^** cannot have more than one **^^Loyal Protector^^** model joined to it). This model then counts as part of that **^^Command Squad^^** for the rest of the battle, and its Starting Strength is increased accordingly. If it is not possible to join this model to a **^^Command Squad^^**, it does not take part in the battle and counts as having been destroyed. \n\nWhile this model is joined to a unit, it can embark within any **^^Transport^^** that unit can embark within, and takes up the space of 3 models.\n\nThis model cannot be selected as your **WARLORD** and cannot be given Enhancements",
+                "$text": "At the start of the Declare Battle Formations step, this model must join one **^^Command Squad^^** unit from your army (a **^^Command Squad^^** cannot have more than one **^^Loyal Protector^^** model joined to it). This model then counts as part of that **^^Command Squad^^** for the rest of the battle, and its Starting Strength is increased accordingly. If it is not possible to join this model to a **^^Command Squad^^**, it does not take part in the battle and counts as having been destroyed. \n\nWhile this model is joined to a unit, it can embark within any **^^Transport^^** that unit can embark within, and takes up the space of 3 models.\n\nThis model cannot be selected as your **WARLORD** and cannot be given Enhancements\nFAQ: Adding this model to a Militarum Tempestus Command Squad prevents that unit from using Deep Strike.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -43357,7 +43426,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 260
+            "value": 245
           },
           {
             "name": "Crusade Points",
@@ -49418,7 +49487,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 195
+            "value": 180
           },
           {
             "name": "Crusade Points",
@@ -49523,6 +49592,13 @@
             "hidden": false,
             "targetId": "a626-b90a-cf43-68b4",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "e079-ff56-1b72-5217",
+            "hidden": false,
+            "targetId": "cebd-93ed-4cb4-5f2b",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -51041,7 +51117,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Units can disembark from this **^^Transport^^** after it has Advanced. Units that do so count as having made a Normal move that phase, and cannot declare a charge in the same turn, but can otherwise act normally.",
+                "$text": "Units may exit this TRANSPORT after it Advances; they make a shock disembark move (Core Rules 18.07).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -52546,7 +52622,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -53158,46 +53234,6 @@
                 "shared": true,
                 "type": "notInstanceOf",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 2,
-                    "conditions": [
-                      {
-                        "childId": "any",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "before",
-                        "value": 1
-                      },
-                      {
-                        "childId": "679b-f37f-2388-748",
-                        "childName": "Tempestus Scions",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           },
@@ -54371,7 +54407,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -54455,6 +54491,13 @@
             "id": "fe0b-b38b-cfaa-bace",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "38f2-c640-ee19-5ffc",
+            "hidden": false,
+            "targetId": "cebd-93ed-4cb4-5f2b",
             "type": "rule"
           }
         ],
@@ -54635,7 +54678,7 @@
             ]
           },
           {
-            "name": "Tactical Genius",
+            "name": "Tactical Leader",
             "id": "bb4d-65d3-bef6-db21",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -54643,7 +54686,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, one unit from your army with this ability can use it when a friendly **^^Regiment^^** unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1 CP.",
+                "$text": "Once per battle round, per army: when this unit is targeted by a core Stratagem, reduce its CP cost by 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
@@ -57930,6 +57973,24 @@
                 "$text": "",
                 "typeId": "893f-9000-ccf7-648e"
               }
+            ],
+            "modifiers": [
+              {
+                "field": "2337-daa1-6682-b110",
+                "type": "set",
+                "value": "4",
+                "conditions": [
+                  {
+                    "childId": "fbcd-274b-0196-b4f6",
+                    "childName": "Krieg Command Squad",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
             ]
           }
         ]
@@ -58116,6 +58177,24 @@
                 "name": "Keywords",
                 "$text": "One Shot",
                 "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "94d-8a98-cf90-183e",
+                "type": "set",
+                "value": "3+",
+                "conditions": [
+                  {
+                    "childId": "e19f-b9b8-75d5-8520",
+                    "childName": "Deathstrike",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -60381,7 +60460,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time you target the bearer’s unit with a Stratagem, roll one D6, adding 1 to the result if there are one or more friendly **^^Officer^^** models within 6\": on a 5+, you gain 1CP",
+                "$text": "Each time you target the bearer’s unit with a Stratagem, roll one D6, adding 1 to the result if there are one or more friendly **^^Officer^^** models within 6\": on a 5+, you gain 1CP\nFAQ: Roll only once per unit, even with multiple vox-casters. Reinforcements! cannot trigger this ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -60678,6 +60757,24 @@
                 "name": "Keywords",
                 "$text": "",
                 "typeId": "893f-9000-ccf7-648e"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "2337-daa1-6682-b110",
+                "type": "set",
+                "value": "5",
+                "conditions": [
+                  {
+                    "childId": "a7c2-1534-93b0-c0eb",
+                    "childName": "Ogryn Bodyguard",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -111173,6 +111270,24 @@
                 "$text": "Pistol",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
+            ],
+            "modifiers": [
+              {
+                "field": "94d-8a98-cf90-183e",
+                "type": "set",
+                "value": "4+",
+                "conditions": [
+                  {
+                    "childId": "abe4-ca71-d5a7-3883",
+                    "childName": "Kasrkin",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
             ]
           }
         ]
@@ -113545,6 +113660,13 @@
             "id": "e9b7-476f-01b8-e7a3",
             "hidden": false,
             "targetId": "be1e-ac8e-1e2c-3528",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "4ecb-8694-9fae-52ff",
+            "hidden": false,
+            "targetId": "cebd-93ed-4cb4-5f2b",
             "type": "rule"
           }
         ],
@@ -116454,7 +116576,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 290
+            "value": 275
           },
           {
             "name": "Crusade Points",
@@ -116548,6 +116670,13 @@
             "id": "c253-a4cf-7699-a072",
             "hidden": false,
             "targetId": "53c9-34f6-2443-a95e",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "08bf-5f3f-f159-5420",
+            "hidden": false,
+            "targetId": "cebd-93ed-4cb4-5f2b",
             "type": "rule"
           }
         ],
@@ -118131,7 +118260,7 @@
                     ],
                     "profiles": [
                       {
-                        "name": "Zealot's vindicator",
+                        "name": "Zealot's vindictor",
                         "id": "4eb4-8c21-f679-6168",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
@@ -118175,7 +118304,7 @@
                         ]
                       },
                       {
-                        "name": "Zealot's vindicator",
+                        "name": "Zealot's vindictor",
                         "id": "793f-2dc2-35bc-74ef",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
@@ -120226,7 +120355,7 @@
         "type": "upgrade",
         "profiles": [
           {
-            "name": "Close combat weapon",
+            "name": "Weapons team close combat weapons",
             "id": "5bc1-61a3-5271-208b",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
@@ -124041,6 +124170,24 @@
                 "$text": "",
                 "typeId": "893f-9000-ccf7-648e"
               }
+            ],
+            "modifiers": [
+              {
+                "field": "2337-daa1-6682-b110",
+                "type": "set",
+                "value": "2",
+                "conditions": [
+                  {
+                    "childId": "4424-a6ec-6d9e-a936",
+                    "childName": "Scout Sentinels",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
             ]
           }
         ]
@@ -127658,6 +127805,24 @@
                 "$text": "",
                 "typeId": "893f-9000-ccf7-648e"
               }
+            ],
+            "modifiers": [
+              {
+                "field": "95d1-95f-45b4-11d6",
+                "type": "set",
+                "value": "4+",
+                "conditions": [
+                  {
+                    "childId": "2b49-4d03-aaf5-3532",
+                    "childName": "Cadian Castellan",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
             ]
           }
         ]
@@ -129428,6 +129593,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "1556-9b56-fba6-4370"
+          },
+          {
+            "id": "b9b7-e794-8828-5556",
+            "name": "Commissar",
+            "hidden": false,
+            "primary": false,
+            "targetId": "cf38-2338-aa71-ed56"
           }
         ],
         "constraints": [
@@ -129446,7 +129618,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 130
           },
           {
             "name": "Crusade Points",
@@ -129518,6 +129690,13 @@
             "id": "e6be-159b-8a3f-aac8",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "5b88-75a1-4fe2-54df",
+            "hidden": false,
+            "targetId": "cebd-93ed-4cb4-5f2b",
             "type": "rule"
           }
         ],
@@ -129658,26 +129837,12 @@
             "name": "Inspiring Hero (Aura)",
             "id": "6fce-0499-96be-a4f9",
             "hidden": false,
-            "typeId": "aecc-a2a4-54d6-841b",
-            "typeName": "Hero of Hades Hive",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "While a friendly **^^Astra Militarum^^** unit is within 6\" of this model, you can re‑roll Battle‑shock and Leadership tests taken for that unit.",
-                "typeId": "8c8a-dbca-6a03-6124"
-              }
-            ]
-          },
-          {
-            "name": "Hero of Hades Hive",
-            "id": "1f34-424e-d574-12f6",
-            "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Command phase, you can select one of the abilities in the Hero of Hades Hive section. Until the start of your next Command phase, this model has that ability.",
+                "$text": "Friendly ASTRA MILITARUM units within 6\" of this model may re-roll Leadership rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -129686,13 +129851,13 @@
             "name": "Counterstrategist",
             "id": "6cdd-cc41-84bf-2873",
             "hidden": false,
-            "typeId": "aecc-a2a4-54d6-841b",
-            "typeName": "Hero of Hades Hive",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up or ended a move within 8\" of this model, and one friendly **^^Regiment^^** unit within 6\" of and visible to this model that has not made a Normal move or been targeted with the Fire Overwatch Stratagem this phase. That **^^Regiment^^**unit can then either:\n- Make a Normal move of up to D6\".\n- Shoot at that enemy unit, but only if it is an eligible target. Until the end of the phase, each time a model in that unit makes a ranged attack, an unmodified Hit roll of 6 is required to score a hit, irrespective of the attacking weapon’s Ballistic Skill or any modifiers.\n- Make a Surge move. To do so, roll one D6: models in that unit move a number of inches up to the result, but that unit must end that move as close as possible to the closest enemy unit (excluding **^^Aircraft^^**). When doing so, those models can be moved within Engagement Range of that enemy unit. That unit cannot make a Surge move while it is Battle‑shocked or within Engagement Range of one or more enemy units, and can only make one Surge move per phase.",
-                "typeId": "8c8a-dbca-6a03-6124"
+                "$text": "During your opponent's Movement phase, if this unit is unengaged and an enemy ends a move within 8\", you may choose one response: Normal move up to D3+3\", surge move up to D6\", or snap shooting against that enemy.",
+                "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           },
@@ -129700,13 +129865,13 @@
             "name": "Decisive Command",
             "id": "198f-5dab-db07-14e3",
             "hidden": false,
-            "typeId": "aecc-a2a4-54d6-841b",
-            "typeName": "Hero of Hades Hive",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "The next Order issued by this model can be issued to one eligible friendly unit within 12\" of this model; if this is the first Order issued by a unit from your army this Command phase, that Order affects not only that eligible unit, but every other eligible friendly unit within 6\" of that eligible unit.",
-                "typeId": "8c8a-dbca-6a03-6124"
+                "$text": "Once per battle round, per army: when this model gives a friendly unit an Order, every eligible unit within 6\" of that friendly unit also receives it.",
+                "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           }
@@ -130179,6 +130344,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "id": "e359-2528-0e98-513c",
+            "name": "Commissar",
+            "hidden": false,
+            "primary": false,
+            "targetId": "cf38-2338-aa71-ed56"
           }
         ],
         "constraints": [
@@ -130431,7 +130603,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Movement phase, each time a friendly **^^Astra Militarum Regiment^^** unit disembarks from a **^^Transport^^** that is within 6\" of this model, after that unit has been set up, this model can issue 1 Order to that **^^Regiment^^** unit, regardless of how many Orders this model has already issued this turn.",
+                "$text": "In your Movement phase, each time a friendly **^^Astra Militarum Regiment^^** unit disembarks from a **^^Transport^^** that is within 12\" of this model, after that unit has been set up, this model can issue 1 Order to that **^^Regiment^^** unit, regardless of how many Orders this model has already issued this turn.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -130447,6 +130619,34 @@
                 "name": "Description",
                 "$text": "Each time this unit ends a Charge move, you can select one enemy unit within Engagement Range of it, then roll one D6: on a 2‑3, that enemy unit suffers D3 mortal wounds; on a 4‑5, that enemy unit suffers 3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Rush Them!",
+            "id": "4dc9-d62d-ccbf-58a4",
+            "hidden": false,
+            "typeName": "Abilities",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "During your Movement phase, choose up to one visible friendly REGIMENT unit within 9\" of this model. It gains +1 to Advance and Charge rolls until turn end."
+              }
+            ]
+          },
+          {
+            "name": "Vox-net",
+            "id": "51d8-01b7-fb72-5c0d",
+            "hidden": false,
+            "typeName": "Abilities",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model may issue Orders to eligible units as far as 12\" away."
               }
             ]
           }
@@ -131006,6 +131206,20 @@
             "hidden": false,
             "primary": false,
             "targetId": "e4d8-c6a1-7c23-ae25"
+          },
+          {
+            "id": "a1d8-a3be-7f9d-5767",
+            "name": "Commissar",
+            "hidden": false,
+            "primary": false,
+            "targetId": "cf38-2338-aa71-ed56"
+          },
+          {
+            "id": "e201-6ed6-83ca-5487",
+            "name": "Commissar Graves on Foot",
+            "hidden": false,
+            "primary": false,
+            "targetId": "7313-5061-65c3-7330"
           }
         ],
         "constraints": [
@@ -131289,6 +131503,20 @@
                 "name": "Description",
                 "$text": "Your army can only include one **^^Commissar Graves^^** or **^^Commissar Graves on Foot^^** unit.",
                 "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Rush Them!",
+            "id": "4d87-0665-d6a1-5dae",
+            "hidden": false,
+            "typeName": "Abilities",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "During your Movement phase, choose up to one visible friendly REGIMENT unit within 9\" of this model. It gains +1 to Advance and Charge rolls until turn end."
               }
             ]
           }
@@ -131591,6 +131819,11 @@
             "name": "Commendation Points",
             "typeId": "e969-59de-fdb7-7c4e",
             "value": 0
+          },
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 70
           }
         ],
         "entryLinks": [
@@ -131886,6 +132119,22 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 130,
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "b566-8903-3a36-62f1",
+                "shared": true,
+                "type": "greaterThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "profiles": [
@@ -131942,7 +132191,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 70
+                    "value": 0
                   },
                   {
                     "name": "Crusade Points",
@@ -134481,7 +134730,7 @@
                         "characteristics": [
                           {
                             "name": "Description",
-                            "$text": "Each time you target the bearer’s unit with a Stratagem, roll one D6, adding 1 to the result if there are one or more friendly **^^Officer^^** models within 6\": on a 5+, you gain 1CP.",
+                            "$text": "Each time you target the bearer’s unit with a Stratagem, roll one D6, adding 1 to the result if there are one or more friendly **^^Officer^^** models within 6\": on a 5+, you gain 1CP.\nFAQ: Roll only once per unit, even with multiple vox-casters. Reinforcements! cannot trigger this ability.",
                             "typeId": "9b8f-694b-e5e-b573"
                           }
                         ]
@@ -136079,10 +136328,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Combined Arms",
+                "id": "c700-4125-a578-5d81",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Take and Hold."
+              },
+              {
                 "name": "Born Soldiers",
                 "id": "b65e-c54b-b8fe-e8e2",
                 "description": "Each time a model in a **^^Regiment^^** unit from your army makes a ranged attack that targets a visible unit (excluding **^^Monsters^^** and **^^Vehicles^^**) that attack has the **[LETHAL HITS]** ability.\n\nEach time a model in a **^^Squadron^^** unit from your army makes a ranged attack that targets a visible **^^Monster^^** or **^^Vehicle^^** unit, that attack has the **[LETHAL HITS]** ability.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Coordinated Action (1 CP)",
+                "id": "61af-2c5b-0aba-59fa",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Beginning of any phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly REGIMENT unit and a friendly SQUADRON unit visible to it within 6\"."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "For the phase each unit also benefits from Orders affecting the other."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Stalwart Protector (1 CP)",
+                "id": "da06-451c-3726-524d",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Opponent's Shooting phase, immediately after enemy target selection."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM VEHICLE."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "For the phase, friendly INFANTRY models allocated ranged attacks gain cover if your selected vehicle prevents them from being fully visible to every model in the attacking unit."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Fields Of Fire (1 CP)",
+                "id": "088b-1ae4-95ff-568d",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly REGIMENT and one friendly SQUADRON, neither chosen to shoot."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Select one enemy unit; improve AP by 1 for both your units' attacks against it until phase end."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Inspired Command (1 CP)",
+                "id": "3995-ab8d-9a27-582b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Opponent's Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM OFFICER unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "The OFFICER may give one Order as in your Command phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Flexible Command (2 CP)",
+                "id": "65d5-f28c-05ff-5b76",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "Any number of friendly ASTRA MILITARUM OFFICER units."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "For this phase they may issue Orders to REGIMENT and SQUADRON units."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Reinforcements! (2 CP)",
+                "id": "f707-ae74-b653-5c4a",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Any phase, directly after destruction."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One just-destroyed friendly INFANTRY REGIMENT unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Add an identical new unit at full Starting Strength and full wounds in Strategic Reserves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "Once per battle. Cannot restore destroyed CHARACTER units to Attached units. FAQ: Battle-shocked units are ineligible; no CP generation via vox-casters."
+                  }
+                ]
               }
             ]
           },
@@ -136184,10 +136675,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Bridgehead Strike",
+                "id": "2cd2-1a32-5752-5087",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Priority Assets."
+              },
+              {
                 "name": "Fire Zone Purge",
                 "id": "c0cb-43e7-e7e6-11ea",
-                "description": "- If a friendly **MILITARUM TEMPESTUS OFFICER** model is your **WARLORD**, friendly **TEMPESTUS SCIONS** units have:\n-- **BATTLELINE**.\n-- +1 **OC**.\n- When a friendly **MILITARUM TEMPESTUS** unit is **selected to shoot**, if that unit was set up this turn, that unit’s ranged attacks have +1 to **hit rolls**.",
+                "description": "- If a friendly **MILITARUM TEMPESTUS OFFICER** model is your **WARLORD**, friendly **TEMPESTUS SCIONS** units have:\n-- **BATTLELINE**.\n-- +1 **OC**.\n- When a friendly **MILITARUM TEMPESTUS** unit is **selected to shoot**, if that unit was set up this turn, that unit’s ranged attacks have +1 to **hit rolls**.\n\nFriendly MILITARUM TEMPESTUS COMMAND SQUAD units gain Enemy Position Identified (once per phase, per army): In your Shooting phase, choose a visible enemy unit within 18\" of this unit. Friendly ASTRA MILITARUM ranged attacks against it gain [IGNORES COVER].",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "On My Position (1 CP)",
+                "id": "87a3-9371-0a62-56d6",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "End of opponent's Charge phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly engaged REGIMENT unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Roll D6 for each enemy engaged with it; on 2+, that enemy takes D6 mortal wounds. Your unit then takes 3D3 mortal wounds."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Firing Hot (2 CP)",
+                "id": "b38e-7907-f445-535c",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase, when friendly MILITARUM TEMPESTUS or KASRKIN are selected to shoot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "That MILITARUM TEMPESTUS or KASRKIN unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Hot-shot lascarbines, lasguns, laspistols, marksman rifles, volley guns and sentry hot-shot volley guns gain +1 S and improve AP by 1 against enemies within 12\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Servo‑Designators (1 CP)",
+                "id": "3513-2b30-dee4-5796",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase, after friendly MILITARUM TEMPESTUS shoot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "That MILITARUM TEMPESTUS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Pick an enemy hit by those shots. Friendly MILITARUM TEMPESTUS ranged attacks against it gain [IGNORES COVER]."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -136298,10 +136914,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Siege Regiment",
+                "id": "0dea-1840-8bce-5f64",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Disruption."
+              },
+              {
                 "name": "Artillery Support",
                 "id": "faf3-6fc0-6682-dfa9",
-                "description": "At the start of the battle round, select one of the following types of artillery support.\n\n- **Creeping Barrage:** Roll one D6 for each enemy unit that is more than 12\" from every model from your army that is on the battlefield: On a 5+, until the end of the battle round, that unit is shaken. While a unit is shaken, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it. The maximum number of units that can be shaken by this rule in each battle round depends on the battle size, as shown below.\n\n- **Incendiary Bombardment:** Select a number of enemy units more than 12\" from every model from your army that is on the battlefield. Until the end of the battle round, those enemy units are scattered. While a unit is scattered, it cannot have the Benefit of Cover. The maximum number of units you can select this way depends on the battle size, as shown below.\n\n- **Smoke Shells:** Select a number of units from your army. Until the end of the battle round, those units have the Stealth ability. The maximum number of units you can select in this way depends on the battle size, as shown below.\n\n**Battle Size - Maximum Number of Units**\nIncursion - 2\nStrike Force - 3\nOnslaught - 4",
+                "description": "At the start of the battle round, select one of the following types of artillery support.\n\n- **Creeping Barrage:** Roll one D6 for each enemy unit that is more than 12\" from every model from your army that is on the battlefield: On a 5+, until the end of the battle round, that unit is shaken. While a unit is shaken, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it. The maximum number of units that can be shaken by this rule in each battle round depends on the battle size, as shown below.\n\n- **Incendiary Bombardment:** Select a number of enemy units more than 12\" from every model from your army that is on the battlefield. Until the end of the battle round, those enemy units are scattered. While a unit is scattered, it cannot have the Benefit of Cover. The maximum number of units you can select this way depends on the battle size, as shown below.\n\n- **Smoke Shells:** Select a number of units from your army. Until the end of the battle round, those units have the Stealth ability. The maximum number of units you can select in this way depends on the battle size, as shown below.\n\n**Battle Size - Maximum Number of Units**\nIncursion - 2\nStrike Force - 3\nOnslaught - 4\n\nFAQ: For Creeping Barrage, select the order of enemy units to roll for and roll separately. Stop when the maximum number of shaken units is reached.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Callous Sacrifice (1 CP)",
+                "id": "3c50-c62c-aca6-5c2b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly engaged PLATOON unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "For the phase enemies engaged with that unit are treated as not engaged with it for ranged target selection. Roll D6 whenever a model in such an enemy unit loses a wound; on 4+, destroy one of your models after the attacking unit completes its attacks."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Trench Fighters (1 CP)",
+                "id": "cabf-aea6-42f5-514f",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Fight phase, immediately after enemy target selection."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One targeted friendly ASTRA MILITARUM INFANTRY unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "For the phase, roll D6 when a model that hasn't fought is destroyed (+2 for REGIMENT models); on 4+, it may fight after the attacker finishes, then is removed."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Over The Top (2 CP)",
+                "id": "4075-1743-e2dd-560d",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Beginning of your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly INFANTRY OFFICER model."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "For this phase, it may issue Move! Move! Move! to any number of eligible friendly INFANTRY REGIMENT units, regardless of range."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Furious Fusillade (1 CP)",
+                "id": "5182-df44-be75-578f",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly PLATOON unit not yet chosen to shoot."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "For the phase add 1 A to its ranged weapons against enemies within half range."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Minefield (1 CP)",
+                "id": "9d4c-ca5d-57e1-588a",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Beginning of opponent's Charge phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly PLATOON unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "For the phase, when an enemy finishes a charge engaged with it, roll D6 per enemy model; each 5+ deals 1 mortal wound to that enemy unit, max 6."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Flare Burst (1 CP)",
+                "id": "7554-069c-4b74-500c",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM CHARACTER unit not yet chosen to shoot."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Re-roll hit rolls against visible enemies within 12\" until phase end."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -136403,10 +137261,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Mechanised Assault",
+                "id": "3442-ebb1-99af-5dfc",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Reconnaissance."
+              },
+              {
                 "name": "Armoured Fist",
                 "id": "5e37-69a6-b478-2cd5",
                 "description": "Each time an **^^Astra Militarum^^** model from your army makes a ranged attack in a turn in which it disembarked from a **^^Transport^^**, add 1 to the Wound roll.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Swift Interception (1 CP)",
+                "id": "f153-9b4f-8ab6-529d",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Opponent's Movement phase, immediately after enemy Normal, Advance or Fall Back move."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly unengaged TRANSPORT within 8\" of that enemy, excluding AIRCRAFT and TITANIC."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "May make a Normal move up to 6\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Hasty Extraction (1 CP)",
+                "id": "21b2-6a99-db73-54ca",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Opponent's Charge phase, after enemy declares targets but before moving."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One targeted friendly ASTRA MILITARUM INFANTRY unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "If unengaged and every model is within 3\" of a friendly ASTRA MILITARUM TRANSPORT, it may embark in it."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Clear And Secure (1 CP)",
+                "id": "f7fc-d4e4-a7d2-559a",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM unit which disembarked this turn and has not been selected to shoot."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "For the phase re-roll hit and wound rolls against units within objective range."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Move Out (1 CP)",
+                "id": "d590-4d0c-ec3a-54d2",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "End of opponent's turn."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "If unengaged and every model is within 3\" of a friendly ASTRA MILITARUM TRANSPORT, it may embark in it."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Rapid Dispersal (1 CP)",
+                "id": "7574-4e48-6dab-5ce4",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM INFANTRY unit which disembarked this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Make a Normal move up to D6\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Vox-Relay (1 CP)",
+                "id": "9ce3-f95f-90fd-5f05",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly INFANTRY OFFICER unit embarked in a TRANSPORT."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "May issue Orders while embarked this phase, and may give Orders to friendly ASTRA MILITARUM TRANSPORT units other than TITANIC, irrespective of distance from its transport."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -136508,10 +137608,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Hammer of the Emperor",
+                "id": "348d-0c5e-6632-58a4",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+              },
+              {
                 "name": "Iron Tread",
                 "id": "4f39-4662-ab91-2be4",
                 "description": "Each time a **^^Squadron^^** unit from your army Advances, do not make an Advance roll for it; until the end of the phase, add 6\" to the Move characteristics of models in that unit, and when making that Advance move, that unit can move within Engagement Range of enemy models but cannot end that move within Engagement Range of enemy models.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Blazing Advance (1 CP)",
+                "id": "0623-0106-33cc-5955",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Movement phase, after friendly SQUADRON Advances."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "That SQUADRON unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "May shoot despite Advancing this turn."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Furious Cannonade (1 CP)",
+                "id": "f2b3-cece-ed43-5210",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly SQUADRON unit not yet selected to shoot."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Improve its AP by 1 against targets within 12\" until phase end."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Final Hour (1 CP)",
+                "id": "2de2-59f2-5061-57d9",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly SQUADRON below Half-strength, excluding OFFICER units."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "For this battle round, ranged weapons other than [ONE SHOT] gain [HAZARDOUS]; the unit may disregard any or all BS and hit-roll modifiers to ranged attacks."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Crash Through (1 CP)",
+                "id": "14d5-e7c4-1179-582d",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Movement or Charge phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM VEHICLE not yet selected to move or charge in this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Its Normal, Advance or Charge moves may cross terrain horizontally until phase end."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Tactical Withdrawal (1 CP)",
+                "id": "eeaf-94c1-911e-5572",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Movement phase, immediately after friendly SQUADRON Falls Back."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "That SQUADRON unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "May shoot despite Falling Back this turn."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Ablative Plating (2 CP)",
+                "id": "1694-66d1-69aa-5ed2",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Opponent's Shooting phase, after enemy target selection."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One targeted friendly ASTRA MILITARUM VEHICLE."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "For the phase subtract 1 D from incoming attacks when allocated."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -136620,10 +137962,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Recon Element",
+                "id": "d11f-9e0c-7b84-51af",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Reconnaissance."
+              },
+              {
                 "name": "Masters of Camouflage",
                 "id": "9878-8c91-dee3-c0a1",
-                "description": "Friendly **ASTRA MILITARUM** units (excluding **TITANIC** units) have **Stealth**.",
+                "description": "In your opponent's Shooting phase, when an enemy unit is chosen to shoot, friendly ASTRA MILITARUM units other than TITANIC that are more than 12\" from that enemy gain Stealth until it finishes shooting.\n\nUnique: RECON detachment; cannot be combined with another RECON detachment.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Crack Shots (1 CP)",
+                "id": "2911-db3f-44fe-57fd",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly PLATOON unit not yet chosen to shoot."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Its ranged weapons gain [PRECISION] for the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Scouting Outriders (1 CP)",
+                "id": "ab26-eb02-4c9b-5610",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "End of opponent's turn."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM MOUNTED or WALKER unit wholly within 10\" of a battlefield edge and unengaged."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Put the unit into Strategic Reserves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Courageous Diversion (1 CP)",
+                "id": "4fd5-ebf4-47a3-599e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Beginning of opponent's Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM INFANTRY or MOUNTED unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "For the phase it gains Feel No Pain 6+; enemy models suffer -1 to hit when your unit is their closest eligible target."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Draw Them Out (1 CP)",
+                "id": "1780-6716-916e-5465",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Opponent's Movement phase, directly after enemy Normal, Advance or Fall Back move."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly unengaged PLATOON unit within 8\" of that enemy."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Normal move up to 6\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Scramble Field (1 CP)",
+                "id": "9fbc-0190-9e5d-5df5",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Beginning of opponent's Reinforcements step."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM INFANTRY unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Enemies arriving as Reinforcements cannot be set up within 12\" of it for the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Tanglefoot Grenades (1 CP)",
+                "id": "9818-5574-1b76-513b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Beginning of opponent's Charge phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM GRENADES unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Pick one visible enemy within 12\"; that enemy's charge rolls are at -1 when it declares a charge."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -136642,11 +138226,11 @@
                 "targetId": "7873-27c9-fb42-f020"
               },
               {
-                "name": "Priority Assets",
+                "name": "Take and Hold",
                 "id": "d729-3786-9b50-ac0e",
                 "hidden": false,
                 "primary": false,
-                "targetId": "0936-9767-1cc7-52ae"
+                "targetId": "1cc1-f11a-4e8f-1bcc"
               },
               {
                 "name": "3DP Detachment",
@@ -136746,10 +138330,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Grizzled Company",
+                "id": "c08d-7f19-30a0-5a2a",
+                "hidden": false,
+                "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Purge the Foe, Take and Hold."
+              },
+              {
                 "name": "Ruthless Discipline",
                 "id": "875a-bbfc-8184-0f73",
-                "description": "Add 1 to the number of Orders each **^^Astra Militarum Officer^^** model from your army can issue, as stated on their datasheet.\n\nWhile an **^^Astra Militarum^^** unit from your army is affected by an Order, each time a model in that unit makes an attack, re‑roll a Hit roll of 1.",
+                "description": "Add 1 to the number of Orders each **^^Astra Militarum Officer^^** model from your army can issue, as stated on their datasheet.\n\nWhile an **^^Astra Militarum^^** unit from your army is affected by an Order, each time a model in that unit makes an attack, re‑roll a Hit roll of 1.\n\nUnique: ABHUMAN detachment; cannot be combined with another ABHUMAN detachment.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Snap To It (1 CP)",
+                "id": "2857-d2c8-0231-5a4e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Beginning of any phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM OFFICER unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "The OFFICER model may give an Order as in your Command phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Veteran Sharpshooters (1 CP)",
+                "id": "f0ad-0308-3398-5186",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM unit not yet chosen to shoot."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Its ranged weapons gain [IGNORES COVER] for the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Purging Fire (1 CP)",
+                "id": "fcce-de5a-cc60-5db3",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM unit affected by an Order, not yet chosen to shoot."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "If within objective range, its ranged weapons gain [LETHAL HITS] for the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Mordian Minute (1 CP)",
+                "id": "053f-616e-c7cc-519f",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "Friendly ASTRA MILITARUM INFANTRY affected by First Rank, Fire! Second Rank, Fire!"
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Its attacks gain +1 S for the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Additional Armour (1 CP)",
+                "id": "1ced-a344-7b2c-5891",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Opponent's Shooting phase, after enemy target selection."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One targeted friendly ASTRA MILITARUM unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Worsen incoming AP by 1 until that attacking unit finishes."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "No Retreat! (1 CP)",
+                "id": "86a1-1abb-8f2e-5414",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM unit affected by Duty and Honour!"
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "If within range of an objective you control, retain control even with no models in range until the opponent controls it at the beginning or end of a phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -136989,6 +138815,12 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Steel Hammer",
+                "id": "2f36-75d0-2300-5432",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+              },
+              {
                 "name": "Ceaseless Cannonade",
                 "id": "c324-bc40-8caa-5e2d",
                 "description": "Each time an **^^Astra Militarum Titanic^^** or **^^Astra Militarum Squadron^^** unit from your army is selected to shoot, models in that unit can target enemy units within Engagement Range of that unit (including with Blast weapons), provided no other friendly units are also within Engagement Range of that enemy unit. When doing so, such models do not suffer the penalty to their Hit rolls for being within Engagement Range of one or more enemy units (excluding attacks made with Indirect Fire weapons).",
@@ -136999,6 +138831,242 @@
                 "id": "044a-2663-701b-5b44",
                 "description": "In the Muster Armies step, you can select one or more **^^Astra Militarum Titanic^^** units from your army to gain the **^^Character^^** keyword.\n\n**Designer’s Note:** *This means that the selected units can be given Enhancements, and one of them can be selected as your **^^Warlord^^**.*",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Accuracy Under Pressure (2 CP)",
+                "id": "d741-30d1-af92-5d5e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM unit not yet chosen to shoot."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Re-roll its hit rolls until phase end."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Engine Of Wrath (1 CP)",
+                "id": "15c7-95f2-a0ad-5a5b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM TITANIC unit not yet selected to fight."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Choose one enemy engaged with it. For the phase its melee weapons gain +6 A and improve AP by 2, and it can attack only the selected enemy unit in melee."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Withering Firepower (1 CP)",
+                "id": "89d5-38bc-2876-595f",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase, immediately after a friendly ASTRA MILITARUM VEHICLE shoots."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "That VEHICLE unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Choose one enemy hit by those attacks; it takes a Battle-shock test at -1."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Adamantine Behemoth (1 CP)",
+                "id": "00cf-efc5-f94c-5e13",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Movement or Charge phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM VEHICLE unit not yet chosen to move or charge this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Normal, Advance and Charge moves may cross terrain horizontally for the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Imposing Arrival (1 CP)",
+                "id": "71d6-f4ee-a61f-5d4d",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Reinforcements step of your Movement phase, from battle round 2 onward."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM TITANIC in Reserves."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Set it up wholly within 8\" of the battlefield edge and more than 6\" horizontally from enemies."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Shattering Salvo (1 CP)",
+                "id": "8516-7043-714c-5b76",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase, immediately after friendly ASTRA MILITARUM TITANIC shoots."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "That TITANIC unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Choose an enemy hit by the attacks. It loses the Benefit of Cover until phase end."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -137112,9 +139180,249 @@
                     "typeId": "36b-c3c9-245f-e97d"
                   }
                 ]
+              },
+              {
+                "name": "Order The Advance (1 CP)",
+                "id": "7887-a8a6-c8b6-5957",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Beginning of your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM OFFICER unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Choose any number of friendly ASTRA MILITARUM units within 6\"; re-roll their Advance rolls this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Opening Salvo (1 CP)",
+                "id": "51a8-ccdd-f2ff-5f32",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM unit that disembarked this turn and has not been chosen to shoot."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Its attacks gain +1 to wound for the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Supporting Ordnance (1 CP)",
+                "id": "fde1-167f-2684-5c72",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ARMOURED SKIRMISHER unit not yet chosen to shoot."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Re-roll its hit rolls against visible MONSTER or VEHICLE units for the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Combined Fire (1 CP)",
+                "id": "463f-e11a-98e5-55fc",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase, immediately after a friendly ARMOURED SKIRMISHER shoots."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "That ARMOURED SKIRMISHER unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Choose an enemy hit by those attacks. Until phase end it loses the Benefit of Cover, and friendly ARMOURED SKIRMISHER attacks against it gain +2 S."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Burst Of Speed (1 CP)",
+                "id": "160a-2910-db6a-5a62",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "End of your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM unit that neither Remained Stationary nor arrived from Reserves this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Make a Normal move up to D6\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Mobile Firebase (1 CP)",
+                "id": "4a66-380b-32ef-5101",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Movement phase, directly after a friendly ARMOURED SKIRMISHER Advances or Falls Back."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "That ARMOURED SKIRMISHER unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "It remains eligible to shoot this turn despite Advancing or Falling Back."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
               }
             ],
             "rules": [
+              {
+                "name": "Force Disposition — Armoured Infantry",
+                "id": "9456-2585-20fd-5a65",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Take and Hold."
+              },
               {
                 "name": "Squadron Command",
                 "id": "6ed3-5540-0f8d-a27c",
@@ -137234,10 +139542,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Abhuman Auxiliaries",
+                "id": "a469-c159-16be-5092",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Take and Hold."
+              },
+              {
                 "name": "Absolutist Principles",
                 "id": "6abe-1ad7-db07-37df",
-                "description": "Friendly **BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS** units have **ABHUMAN**.\n- Friendly **COMMISSAR** models can:\n-- Issue the Take Aim! Order.\n-- Issue 1 Order to a friendly **ABHUMAN** unit.\nThis **detachment** has the **ABHUMAN** tag and cannot be taken with another **ABHUMAN detachment**.",
+                "description": "Friendly **BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS** units have **ABHUMAN**.\n- Friendly **COMMISSAR** models can:\n-- Issue the Take Aim! Order.\n-- Issue 1 Order to a friendly **ABHUMAN** unit.\nThis **detachment** has the **ABHUMAN** tag and cannot be taken with another **ABHUMAN detachment**.\n\nFriendly COMMISSAR and RATLINGS units gain Enemy Position Identified (once per phase, per army): In your Shooting phase, choose a visible enemy unit within 18\" of this unit. Friendly ASTRA MILITARUM ranged attacks against it gain [IGNORES COVER].",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Low Profile (1 CP)",
+                "id": "ff88-6024-37ae-5368",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Your Shooting phase, after friendly RATLINGS shoot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "That RATLINGS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Those shots do not prevent it from being hidden."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Stirred To Action (1 CP)",
+                "id": "331c-d4ee-6427-5b40",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Opponent's Shooting phase, after an enemy shoots at friendly unengaged BULLGRYN or OGRYNS."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "That BULLGRYN SQUAD or OGRYN SQUAD."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Surge up to D6\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Thick-Skulled Obdurance (1 CP)",
+                "id": "b18b-98e5-64e5-5a93",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Opponent's Shooting phase or Fight phase, when an enemy targets friendly BULLGRYN or OGRYNS within objective range."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "That BULLGRYN SQUAD or OGRYN SQUAD."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Worsen incoming AP by 1 until the attacker finishes its attacks."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -137355,10 +139788,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Designation Force",
+                "id": "f8bc-43f5-9c9f-5dae",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+              },
+              {
                 "name": "Designated Targets",
                 "id": "0887-d27e-6238-e2b7",
-                "description": "Friendly **SCOUT SENTINEL/ASTRA MILITARUM INFANTRY SMOKE** units have the Signal Flares ability.\n\nThis **detachment** has the **RECON** tag and cannot be taken with another **RECON detachment**.",
+                "description": "Friendly SCOUT SENTINEL units and ASTRA MILITARUM INFANTRY SMOKE units gain two abilities:\n- Signal Flares: In your Shooting phase, select a visible enemy unit within 24\". While designated, that enemy has +3\" detection range.\n- Enemy Position Identified (once per phase, per army): In your Shooting phase, choose a visible enemy unit within 18\" of this unit. Friendly ASTRA MILITARUM ranged attacks against it gain [IGNORES COVER].\n\nThis detachment has the RECON tag and cannot be combined with another RECON detachment.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Triggered Alerts (1 CP)",
+                "id": "aeac-3e6a-c8d8-500f",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Opponent's Movement phase, when an enemy finishes a move within 8\" of friendly unengaged ASTRA MILITARUM INFANTRY."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "That INFANTRY unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "It may move normally up to D3+3\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Sump-Smog Screen (1 CP)",
+                "id": "4ee8-f297-8df2-53ec",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Beginning of opponent's Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly ASTRA MILITARUM INFANTRY SMOKE unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Attacks against your selected unit or a unit that is not fully visible to the attacker due to its models grant the target the Benefit of Cover."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Close-Range Detection (1 CP)",
+                "id": "5c96-5636-dd69-52a4",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "e09c-5c0b-47f0-57e8",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "4bd4-f269-74bb-53e4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "4a70-5596-f789-5cef",
+                    "$text": "Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5cd7-959d-9510-5272",
+                    "$text": "Beginning of your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "b07d-c92c-f2f8-50a8",
+                    "$text": "One friendly SCOUT SENTINEL or ASTRA MILITARUM INFANTRY unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "192c-a5da-5e01-5d81",
+                    "$text": "Visible enemies within 6\" of it have +3\" detection range."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3e84-acb9-bbe1-516b",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           }
@@ -137667,7 +140225,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Officer^^** model only. While the bearer is leading a unit, each time a model in that unit makes a ranged attack, if that unit Remained Stationary this turn, a Critical Hit is scored on a successful unmodified Hit roll of 5+.",
+                        "$text": "OFFICER model only. Increase the number of Orders this OFFICER can issue by 1; they can issue Orders to REGIMENT, SQUADRON and TITANIC units.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -139225,7 +141783,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Infantry Officer^^** model only. The bearer's unit can disembark from a **^^Transport^^** after it has Advanced. If it does, it counts as having made a Normal move that phase, and cannot declare a charge in the same turn, but can otherwise act normally in the remainder of the turn.",
+                        "$text": "INFANTRY OFFICER model only. The bearer’s unit may exit a TRANSPORT after it Advances; it makes a shock disembark move (Core Rules 18.07).",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -142087,7 +144645,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Astra Militarum Titanic Character Transport^^** model only. Each time a unit disembarks from the bearer after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                        "$text": "ASTRA MILITARUM TITANIC CHARACTER TRANSPORT model only. When a unit exits the bearer after its Normal move, it makes an assault disembark move (Core Rules 18.06).",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -153543,7 +156101,7 @@
             ],
             "selectionEntries": [
               {
-                "name": "Sharp Eyes, Light Fingers",
+                "name": "Sharp Eyes",
                 "id": "b1a5-e69f-d3f2-3714",
                 "hidden": false,
                 "import": true,
@@ -153631,7 +156189,7 @@
                         "conditions": [
                           {
                             "childId": "b1a5-e69f-d3f2-3714",
-                            "childName": "Deepening Madness",
+                            "childName": "Sharp Eyes",
                             "field": "selections",
                             "includeChildSelections": true,
                             "scope": "roster",
@@ -153648,7 +156206,7 @@
                         "conditions": [
                           {
                             "childId": "b1a5-e69f-d3f2-3714",
-                            "childName": "Deepening Madness",
+                            "childName": "Sharp Eyes",
                             "field": "selections",
                             "includeChildSelections": true,
                             "scope": "roster",
@@ -153681,7 +156239,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Sharp Eyes, Light Fingers",
+                    "name": "Sharp Eyes",
                     "id": "6d60-4864-ba92-b1be",
                     "hidden": false,
                     "typeId": "9cc3-6d83-4dd3-9b64",
