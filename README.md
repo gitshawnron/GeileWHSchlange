@@ -1,4 +1,4 @@
-Warhammer 40,000: Kartoffel Edition
+Warhammer 40,000: Schlangen Edition
 ==============================
 
 ## Overview ##
