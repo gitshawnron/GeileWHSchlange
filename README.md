@@ -1,4 +1,4 @@
-Warhammer 40,000: 11th Edition
+Warhammer 40,000: Kartoffel Edition
 ==============================
 
 ## Overview ##
