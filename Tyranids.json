@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 3,
+    "revision": 4,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1269,6 +1269,13 @@
             "hidden": false,
             "targetId": "384f-e5ff-31a2-1295",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "6da2-89a3-d448-4b32",
+            "hidden": false,
+            "targetId": "170d-ccea-30b3-5bbb",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -2138,6 +2145,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "7c5e-ae1c-7562-4c70",
+            "hidden": false,
+            "targetId": "170d-ccea-30b3-5bbb",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -2215,7 +2229,7 @@
             ]
           },
           {
-            "name": "Hive Commander",
+            "name": "Tactical Leader",
             "id": "ba65-9542-51dd-8200",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -2223,7 +2237,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP",
+                "$text": "Once per battle round, per army: reduce the CP cost by 1 when a Core Stratagem targets this unit.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -2628,7 +2642,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 85
           }
         ],
         "entryLinks": [
@@ -3201,7 +3215,7 @@
                       },
                       {
                         "name": "D",
-                        "$text": "2",
+                        "$text": "3",
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
@@ -3322,7 +3336,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 140
           },
           {
             "name": "Crusade Points",
@@ -3577,7 +3591,7 @@
                   },
                   {
                     "name": "WS",
-                    "$text": "3+",
+                    "$text": "2+",
                     "typeId": "95d1-95f-45b4-11d6"
                   },
                   {
@@ -3621,7 +3635,7 @@
                   },
                   {
                     "name": "WS",
-                    "$text": "3+",
+                    "$text": "2+",
                     "typeId": "95d1-95f-45b4-11d6"
                   },
                   {
@@ -3636,7 +3650,7 @@
                   },
                   {
                     "name": "D",
-                    "$text": "1",
+                    "$text": "2",
                     "typeId": "3254-9fe6-d824-513e"
                   },
                   {
@@ -8912,6 +8926,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "d1d8-6ae0-1be7-e9e"
+          },
+          {
+            "name": "Frame",
+            "id": "124f-ffa8-dbc4-468b",
+            "hidden": false,
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           }
         ],
         "constraints": [
@@ -10840,7 +10861,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Command phase, you can select up to two friendly **^^Tyranids^^** units within 18\" of this model’s unit. Until the start of your next Command phase, the selected units are always considered to be within Synapse Range of your army.\n\n**Designer's Note:** *Place a Neuroloid token next to each select unit to remind you.*",
+                "$text": "In your Command phase, you can select up to two friendly **^^Tyranids^^** units within 18\" of this model’s unit. Until the start of your next Command phase, the selected units are always considered to be within Synapse Range of your army.\n\n**Designer's Note:** *Place a Neuroloid token next to each select unit to remind you.*\n\n**FAQ:** Selecting a Neurogaunts unit not led by a Synapse unit does not confer the SYNAPSE keyword on that unit.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -11515,7 +11536,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While an enemy unit is within 6\" of this model, each time a model in that unit makes an attack, subtract 1 from the Hit roll, and, if that enemy unit is Below Half-strength, subtract 1 from the Wound roll as well.",
+                "$text": "While an enemy unit is within 6\" of this model, each time a model in that unit makes an attack, subtract 1 from the Hit roll, and, if that enemy unit is Below Half-strength, subtract 1 from the Wound roll as well.\n\n**FAQ:** If an attacking unit within 6\" destroys the Maleceptor before resolving its remaining attacks against a different target, its remaining attacks are not affected by Encephalic Diffusion.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -13242,7 +13263,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -13528,7 +13549,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 110,
+            "value": 140,
             "conditions": [
               {
                 "childId": "model",
@@ -13569,7 +13590,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Friendly **TYRANIDS** units within 6\" of this unit have **Stealth**.",
+                "$text": "Friendly TYRANIDS units within 6\" of this unit are shrouded. When an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy gain Stealth until the enemy finishes shooting.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -15749,7 +15770,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 145
           },
           {
             "name": "Crusade Points",
@@ -16253,7 +16274,7 @@
                       },
                       {
                         "name": "S",
-                        "$text": "9",
+                        "$text": "10",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
@@ -16788,7 +16809,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per turn, in your Shooting Phase, when selected to shoot, one unit with this ability can use it instead of making any attacks with its ranged weapons. If it does, you can add one new **SPORE MINES** unit to your army and set it up anywhere on the battlefield that is wholly within 48\" of this unit and more than 8\" horizontally away from all enemy units. That **SPORE MINES** unit contains 1 model for each model in this unit.",
+                "$text": "Once per turn, in your Shooting Phase, when selected to shoot, one unit with this ability can use it instead of making any attacks with its ranged weapons. If it does, you can add one new **SPORE MINES** unit to your army and set it up anywhere on the battlefield that is wholly within 48\" of this unit and more than 8\" horizontally away from all enemy units. That **SPORE MINES** unit contains 1 model for each model in this unit.\n\n**FAQ:** Using this ability does not make the Biovore unit lose hidden. Newly added Spore Mines are not subject to abilities restricting enemy Reserves placement.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17195,6 +17216,15 @@
             "sortIndex": 1,
             "targetId": "2fa5-0a8d-013e-fc12",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Enhancements - Upgrades",
+            "id": "7919-7d46-71e4-42d1",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "9208-f62b-e38e-721e",
+            "type": "selectionEntryGroup"
           }
         ],
         "infoLinks": [
@@ -17454,6 +17484,24 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "affects": "self.entries.recursive.profiles.Ranged Weapons",
+            "field": "94d-8a98-cf90-183e",
+            "type": "decrement",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "a871-eedb-51f1-d830",
+                "childName": "Enhanced Senses",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           }
         ],
         "profiles": [
@@ -17466,7 +17514,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit lost a wound as a result of those attacks, this unit can make a **surge move** of up to D6+2\".",
+                "$text": "In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit lost a wound as a result of those attacks, this unit can make a **surge move** of up to D6+2\".\n\n**FAQ:** The unit may move any legal distance up to the result, including zero; a zero-distance move counts as having made the move.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17994,7 +18042,7 @@
                                   },
                                   {
                                     "name": "WS",
-                                    "$text": "4+",
+                                    "$text": "3+",
                                     "typeId": "95d1-95f-45b4-11d6"
                                   },
                                   {
@@ -18113,15 +18161,6 @@
                             "hidden": false,
                             "import": true,
                             "type": "upgrade",
-                            "categoryLinks": [
-                              {
-                                "name": "Attacks Dx Weapon",
-                                "id": "5339-f060-f0f0-103f",
-                                "hidden": false,
-                                "primary": false,
-                                "targetId": "e993-e086-6de1-12af"
-                              }
-                            ],
                             "entryLinks": [
                               {
                                 "name": "Weapon Modifications",
@@ -18130,15 +18169,6 @@
                                 "import": true,
                                 "targetId": "f9da-852a-d7f0-92e9",
                                 "type": "selectionEntryGroup"
-                              }
-                            ],
-                            "infoLinks": [
-                              {
-                                "name": "Blast",
-                                "id": "544b-9be8-872d-d9ab",
-                                "hidden": false,
-                                "targetId": "6c1f-1cf7-ff25-c99e",
-                                "type": "rule"
                               }
                             ],
                             "profiles": [
@@ -18156,7 +18186,7 @@
                                   },
                                   {
                                     "name": "A",
-                                    "$text": "D3",
+                                    "$text": "2",
                                     "typeId": "3bb-c35f-f54-fb08"
                                   },
                                   {
@@ -18166,25 +18196,32 @@
                                   },
                                   {
                                     "name": "S",
-                                    "$text": "9",
+                                    "$text": "12",
                                     "typeId": "2229-f494-25db-c5d3"
                                   },
                                   {
                                     "name": "AP",
-                                    "$text": "-2",
+                                    "$text": "-3",
                                     "typeId": "9ead-8a10-520-de15"
                                   },
                                   {
                                     "name": "D",
-                                    "$text": "3",
+                                    "$text": "D3+3",
                                     "typeId": "a354-c1c8-a745-f9e3"
                                   },
                                   {
                                     "name": "Keywords",
-                                    "$text": "Blast",
+                                    "$text": "",
                                     "typeId": "7f1b-8591-2fcf-d01c"
                                   }
                                 ]
+                              }
+                            ],
+                            "costs": [
+                              {
+                                "name": "pts",
+                                "typeId": "51b2-306e-1021-d207",
+                                "value": 5
                               }
                             ]
                           },
@@ -18228,7 +18265,7 @@
                                   },
                                   {
                                     "name": "A",
-                                    "$text": "D6+1",
+                                    "$text": "4",
                                     "typeId": "3bb-c35f-f54-fb08"
                                   },
                                   {
@@ -18238,12 +18275,12 @@
                                   },
                                   {
                                     "name": "S",
-                                    "$text": "7",
+                                    "$text": "8",
                                     "typeId": "2229-f494-25db-c5d3"
                                   },
                                   {
                                     "name": "AP",
-                                    "$text": "-1",
+                                    "$text": "-2",
                                     "typeId": "9ead-8a10-520-de15"
                                   },
                                   {
@@ -18253,7 +18290,7 @@
                                   },
                                   {
                                     "name": "Keywords",
-                                    "$text": "Blast",
+                                    "$text": "Blast 2",
                                     "typeId": "7f1b-8591-2fcf-d01c"
                                   }
                                 ]
@@ -18305,7 +18342,7 @@
                                   },
                                   {
                                     "name": "WS",
-                                    "$text": "4+",
+                                    "$text": "3+",
                                     "typeId": "95d1-95f-45b4-11d6"
                                   },
                                   {
@@ -18474,7 +18511,7 @@
               },
               {
                 "name": "WS",
-                "$text": "4+",
+                "$text": "3+",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
@@ -20081,6 +20118,13 @@
             "id": "dd07-acf2-fd40-36e6",
             "primary": false,
             "targetId": "a97-e5ad-de9a-d5c6"
+          },
+          {
+            "name": "Frame",
+            "id": "0fde-0536-3412-4d35",
+            "hidden": false,
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           }
         ],
         "constraints": [
@@ -21842,7 +21886,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 185
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -22385,22 +22429,22 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6+1",
+                            "$text": "4",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
                             "name": "BS",
-                            "$text": "2+",
+                            "$text": "4+",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
                             "name": "S",
-                            "$text": "7",
+                            "$text": "8",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-1",
+                            "$text": "-2",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -22410,7 +22454,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Blast, Twin-linked",
+                            "$text": "Blast 2, Twin-linked",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -22423,15 +22467,6 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "categoryLinks": [
-                      {
-                        "name": "Attacks Dx Weapon",
-                        "id": "d62b-0fcd-6d99-6cca",
-                        "hidden": false,
-                        "primary": false,
-                        "targetId": "e993-e086-6de1-12af"
-                      }
-                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -22448,13 +22483,6 @@
                         "id": "9906-9f24-19d1-da0d",
                         "hidden": false,
                         "targetId": "cf93-ad4d-2f08-a79d",
-                        "type": "rule"
-                      },
-                      {
-                        "name": "Blast",
-                        "id": "8546-d3cc-1457-9c60",
-                        "hidden": false,
-                        "targetId": "6c1f-1cf7-ff25-c99e",
                         "type": "rule"
                       }
                     ],
@@ -22473,32 +22501,32 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D3",
+                            "$text": "2",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
                             "name": "BS",
-                            "$text": "3+",
+                            "$text": "4+",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
                             "name": "S",
-                            "$text": "9",
+                            "$text": "12",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-2",
+                            "$text": "-3",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
                             "name": "D",
-                            "$text": "3",
+                            "$text": "D3+3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Blast, Twin-linked",
+                            "$text": "Twin-linked",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -27489,7 +27517,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 80
           }
         ],
         "entryLinks": [
@@ -27850,7 +27878,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 150,
             "conditions": [
               {
                 "id": "52ff-9693-18ed-8ce1",
@@ -28086,7 +28114,7 @@
                               },
                               {
                                 "name": "S",
-                                "$text": "4",
+                                "$text": "6",
                                 "typeId": "ab33-d393-96ce-ccba"
                               },
                               {
@@ -30295,7 +30323,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 20,
+            "value": 40,
             "conditionGroups": [
               {
                 "type": "and",
@@ -31116,7 +31144,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 20,
+            "value": 30,
             "conditionGroups": [
               {
                 "type": "and",
@@ -32694,7 +32722,7 @@
             "type": "rule"
           },
           {
-            "name": "Will of the Hive Mind",
+            "name": "Tactical Leader",
             "id": "66ae-5330-e14a-6f07",
             "hidden": false,
             "targetId": "13-98c1-d481-eb95",
@@ -32705,6 +32733,13 @@
             "id": "ca22-f570-1167-42b4",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "61e9-3e00-0c26-4d83",
+            "hidden": false,
+            "targetId": "170d-ccea-30b3-5bbb",
             "type": "rule"
           }
         ],
@@ -33163,6 +33198,13 @@
                           }
                         ]
                       }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 10
+                      }
                     ]
                   },
                   {
@@ -33431,6 +33473,13 @@
                             "value": 1
                           }
                         ]
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 10
                       }
                     ]
                   }

@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 77,
     "library": true,
-    "revision": 5,
+    "revision": 6,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -338,7 +338,7 @@
         ]
       },
       {
-        "name": "Will of the Hive Mind",
+        "name": "Tactical Leader",
         "id": "13-98c1-d481-eb95",
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
@@ -346,7 +346,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Once per battle round, one model from your army with this ability can use it when a friendly **TYRANIDS** unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+            "$text": "Once per battle round, per army: reduce the CP cost by 1 when a Core Stratagem targets this unit.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -486,7 +486,7 @@
       {
         "name": "Shadow in the Warp",
         "id": "395b-a159-b293-27aa",
-        "description": "If your Army Faction is **TYRANIDS**, once per battle, in either player’s Command phase, if one or more units from your army with this ability are on the battlefield, you can unleash the Shadow in the Warp. When you do, each enemy unit on the battlefield must take a Battle‑shock test. Each time an enemy unit takes such a Battle‑shock test, if it is within 6\" of one or more **SYNAPSE** units from your army, subtract 1 from that test.",
+        "description": "If your Army Faction is **TYRANIDS**, once per battle, in either player’s Command phase, if one or more units from your army with this ability are on the battlefield, you can unleash the Shadow in the Warp. When you do, each enemy unit on the battlefield must take a Battle‑shock test. Each time an enemy unit takes such a Battle‑shock test, if it is within 6\" of one or more **SYNAPSE** units from your army, subtract 1 from that test.\n\nFAQ: Insane Bravery cannot be used in response to these tests; it is restricted to the user’s Command phase.",
         "hidden": false,
         "modifiers": [
           {
@@ -517,6 +517,29 @@
         "id": "4c34-1bd0-8565-fd5a",
         "description": "Units from your army with the Cult Ambush ability lose that ability and **^^Genestealer Cults^^** units from your army gain this one.\n\n\nIn the Deploy Armies step, your opponent must set up their entire army before you set up any of your units. If both players have a rule that allows them to do this, both players set up their units normally.",
         "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "170d-ccea-30b3-5bbb",
+        "hidden": false,
+        "description": "At the beginning of each battle round, gain 1 CP if a model with this ability is your WARLORD.",
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "b984-7317-81cc-20f",
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntries": [
@@ -743,11 +766,18 @@
             "type": "rule"
           },
           {
-            "name": "Will of the Hive Mind",
+            "name": "Tactical Leader",
             "id": "edb4-b975-82dc-c551",
             "hidden": false,
             "targetId": "13-98c1-d481-eb95",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "7e5f-98e7-03ae-57e8",
+            "hidden": false,
+            "type": "rule",
+            "targetId": "170d-ccea-30b3-5bbb"
           }
         ],
         "modifierGroups": [
@@ -5730,7 +5760,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this unit is set up on the battlefield using the Deep Strike ability, roll one D6 for each enemy unit within 12\" of this model: on a 2-4, that unit suffers D3 mortal wounds; on a 5+, that unit suffers 3 mortal wounds and must take a Battle-shock test.",
+                "$text": "Each time this unit is set up on the battlefield using the Deep Strike ability, roll one D6 for each enemy unit within 12\" of this model: on a 2-4, that unit suffers D3 mortal wounds; on a 5+, that unit suffers 3 mortal wounds and must take a Battle-shock test.\n\nFAQs: Only enemies for which a 5+ was rolled take the Battle-shock test. Arrival through a Tunnel Marker does not trigger this ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -9432,6 +9462,13 @@
             "id": "c8f2-e34f-dfae-991e",
             "primary": false,
             "targetId": "5ff0-d52d-e2b8-9de"
+          },
+          {
+            "name": "Frame",
+            "id": "c24a-dc6f-85a5-56df",
+            "hidden": false,
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           }
         ],
         "constraints": [
@@ -11798,7 +11835,7 @@
               },
               {
                 "name": "A",
-                "$text": "D6+1",
+                "$text": "4",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -11808,12 +11845,12 @@
               },
               {
                 "name": "S",
-                "$text": "7",
+                "$text": "8",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "-1",
+                "$text": "-2",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -11823,7 +11860,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Blast",
+                "$text": "Blast 2",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -11844,13 +11881,6 @@
             "hidden": false,
             "primary": false,
             "targetId": "eeda-8544-a2f3-3fab"
-          },
-          {
-            "name": "Attacks Dx Weapon",
-            "id": "4747-258b-7b16-7dac",
-            "hidden": false,
-            "primary": false,
-            "targetId": "e993-e086-6de1-12af"
           }
         ],
         "costs": [
@@ -11860,15 +11890,7 @@
             "value": 0
           }
         ],
-        "infoLinks": [
-          {
-            "name": "Blast",
-            "id": "a401-8242-8687-ef8f",
-            "hidden": false,
-            "targetId": "6c1f-1cf7-ff25-c99e",
-            "type": "rule"
-          }
-        ],
+        "infoLinks": [],
         "profiles": [
           {
             "name": "Heavy venom cannon",
@@ -11884,7 +11906,7 @@
               },
               {
                 "name": "A",
-                "$text": "D3",
+                "$text": "2",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -11894,22 +11916,22 @@
               },
               {
                 "name": "S",
-                "$text": "9",
+                "$text": "12",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "-2",
+                "$text": "-3",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
                 "name": "D",
-                "$text": "3",
+                "$text": "D3+3",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
                 "name": "Keywords",
-                "$text": "Blast",
+                "$text": "",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -16673,7 +16695,7 @@
             ],
             "selectionEntries": [
               {
-                "name": "Instinctive Defense",
+                "name": "Instinctive Defence",
                 "id": "1173-a18c-18fb-fac9",
                 "collective": false,
                 "hidden": false,
@@ -16756,7 +16778,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Instinctive Defense",
+                    "name": "Instinctive Defence",
                     "id": "c664-fd7d-1b66-2780",
                     "hidden": false,
                     "typeId": "9cc3-6d83-4dd3-9b64",
@@ -17296,121 +17318,6 @@
                 ]
               },
               {
-                "name": "Null Nodules",
-                "id": "a871-eedb-51f1-d830",
-                "collective": false,
-                "hidden": false,
-                "import": true,
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "aa15-16fb-2417-ba7",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "percentValue": false,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  },
-                  {
-                    "name": "Crusade Points",
-                    "typeId": "b03b-c239-15a5-da55",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Battle Honours",
-                    "typeId": "75bb-ded1-c86d-bdf0",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Experience",
-                    "typeId": "a623-fe74-1d33-cddf",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Weapon Modifications",
-                    "typeId": "716d-91b7-d55a-1022",
-                    "value": 0
-                  },
-                  {
-                    "name": "Blackstone Fragments",
-                    "typeId": "ac6b-ced3-9b5e-9a6e",
-                    "value": 0
-                  },
-                  {
-                    "name": "Detachment Points",
-                    "typeId": "82ae-1066-5107-6ae0",
-                    "value": 0
-                  },
-                  {
-                    "name": "Enhancements",
-                    "typeId": "f759-1bc4-cb3a-f0d2",
-                    "value": 1
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": true,
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "childId": "9693-cf84-fe69-37a9",
-                            "field": "selections",
-                            "includeChildForces": true,
-                            "includeChildSelections": true,
-                            "percentValue": false,
-                            "scope": "ancestor",
-                            "shared": true,
-                            "type": "notInstanceOf",
-                            "value": 1
-                          },
-                          {
-                            "childId": "d1d8-6ae0-1be7-e9e",
-                            "field": "selections",
-                            "includeChildForces": true,
-                            "includeChildSelections": true,
-                            "percentValue": false,
-                            "scope": "ancestor",
-                            "shared": true,
-                            "type": "notInstanceOf",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Null Nodules",
-                    "id": "9ea8-c4dd-d536-1929",
-                    "hidden": false,
-                    "typeId": "9cc3-6d83-4dd3-9b64",
-                    "typeName": "Abilities",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "$text": "**^^Tyranids Monster^^** only. Once per battle, when a Psychic Attack is allocated to the bearer, it can use this ability. If it does, until the end of the phase, the bearer has the Feel No Pain 5+ ability against Psychic Attacks.",
-                        "typeId": "9b8f-694b-e5e-b573"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
                 "name": "Ominous Presence",
                 "id": "7a14-6c3f-a0e8-a8c7",
                 "collective": false,
@@ -17633,7 +17540,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Tyranids Monster^^** only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 3+, do not remove it from play. It can fight after the attacking model's unit has finished making its attacks, and is then removed from play.",
+                        "$text": "TYRANIDS MONSTER model only. If destroyed by a melee attack before fighting this phase, roll D6. On 2+, the bearer stays in play, fights once the attacking unit has finished its attacks, and is then removed.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -17821,7 +17728,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Tyranids Synapse^^** model only. Enemy units that arrive on the battlefield from Reserves cannot be set up with 12\" of the bearer. In addition, once per battle, during the first or second battle round, when your opponent declares that a unit will arrive on the battlefield from Strategic Reserves, the bearer can use this enhancement. If it does, roll one D6: on a 4+, that enemy cannot arrive on the battlefield this turn.",
+                        "$text": "**^^Tyranids Synapse^^** model only. Enemy units that arrive on the battlefield from Reserves cannot be set up within 12\" of the bearer. In addition, once per battle, during the first or second battle round, when your opponent declares that a unit will arrive on the battlefield from Strategic Reserves, the bearer can use this enhancement. If it does, roll one D6: on a 4+, that enemy cannot arrive on the battlefield this turn.\n\nFAQs: The affected unit need not arrive in the next Movement phase. If it would otherwise be required to arrive, the prohibition takes precedence on 4+.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -18221,7 +18128,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Tyranids Psyker^^** model only. Improve the Strength and Armour Penetration characteristic of psychic weapons equipped by the wearer of 1.",
+                        "$text": "TYRANIDS PSYKER model only. Psychic weapons carried by the bearer gain +1 Strength and improve AP by 1.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -18303,7 +18210,7 @@
             ],
             "selectionEntries": [
               {
-                "name": "Naturalised Camoflage",
+                "name": "Naturalised Camouflage",
                 "id": "ab34-ffd7-199d-5b79",
                 "collective": false,
                 "hidden": false,
@@ -18397,7 +18304,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Naturalised Camoflage",
+                    "name": "Naturalised Camouflage",
                     "id": "d687-22aa-c30e-ca79",
                     "hidden": false,
                     "typeId": "9cc3-6d83-4dd3-9b64",
@@ -18941,7 +18848,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Tyranids^^** model only. While the bearer is on the battlefield, each time your opponent sets up a Reserves unit on the battlefield, roll one D6: on a 2+ that unit must make a Battle-shock test.",
+                        "$text": "**^^Tyranids^^** model only. While the bearer is on the battlefield, each time your opponent sets up a Reserves unit on the battlefield, roll one D6: on a 2+ that unit must make a Battle-shock test.\n\nFAQ: Also triggers when an enemy unit is repositioned and set back up, even if it was not explicitly placed into Reserves.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -25619,10 +25526,252 @@
             ],
             "rules": [
               {
-                "name": "Hyper Adaptions",
+                "name": "Force Disposition — Invasion Fleet",
+                "id": "0825-52af-40d7-5b66",
+                "hidden": false,
+                "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Take and Hold, Priority Assets."
+              },
+              {
+                "name": "Hyper-adaptations",
                 "id": "9faa-bec0-9a4e-901e",
                 "description": "At the start of the first battle round, select one of the following Hyper-adaptations to be active for **^^Tyranids^^** units from your army until the end of the battle:\n\n**SWARMING INSTINCTS**\nEach time a **^^Tyranids^^** model with this Hyper-adaptation makes an attack that targets an enemy **^^Infantry^^** or **^^Swarm^^** unit, that attack has the **[SUSTAINED HITS 1]** ability.\n\n**HYPER-AGGRESSION**\nEach time a **^^Tyranids^^** model with this Hyper-adaptation makes an attack that targets an enemy **^^Monster^^** or **^^Vehicle^^** unit, that attack has the **[LETHAL HITS]** ability.\n\n**HIVE PREDATORS**\nEach time a **^^Tyranids^^** model with this Hyper-adaptation makes an attack that targets an enemy **^^Character^^** unit, if a Critical Hit is scored, that attack has the **[PRECISION]** ability.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Rapid Regeneration (1 CP)",
+                "id": "b1fc-15ec-7570-5aa4",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Enemy Shooting or either Fight phase, immediately after enemy target selection."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly TYRANIDS unit selected as an attack target."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Models gain Feel No Pain 6+ for the phase, improved to 5+ if the unit is within your Synapse Range."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "FAQ: Cannot be used against ability-inflicted mortal wounds such as Doombolt."
+                  }
+                ]
+              },
+              {
+                "name": "Adrenal Surge (2 CP)",
+                "id": "8852-b07c-bd24-509d",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "Up to two eligible-to-fight TYRANIDS units within your Synapse Range, or one eligible TYRANIDS unit outside it."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Until phase end, unmodified hit rolls of 5+ are Critical Hits for the selected units."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Predatory Imperative (1 CP)",
+                "id": "460c-7f61-c53b-579b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "Up to two TYRANIDS units in Synapse Range, or one other friendly TYRANIDS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Choose an additional Hyper-adaptation for those units through the start of your next Command phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "Not the adaptation chosen at the start of round 1."
+                  }
+                ]
+              },
+              {
+                "name": "Endless Swarm (1 CP)",
+                "id": "7892-64cb-5063-5554",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly ENDLESS MULTITUDE unit outside Synapse Range or up to two within it."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Restore up to D3+3 destroyed models per chosen unit."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Death Frenzy (1 CP)",
+                "id": "6551-7dc1-d6cd-556e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Fight phase, immediately after an enemy chooses attack targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "A friendly TYRANIDS unit targeted by those attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "For the phase, whenever an unfought model is destroyed, roll D6: on 4+, it fights after the attacking unit finishes its attacks, then is removed."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Overrun (1 CP)",
+                "id": "64ce-f60c-38d3-5733",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Fight phase, immediately before a friendly TYRANIDS unit consolidates."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "For this phase, its Consolidation moves may be 3\" longer if ending engaged with an enemy. Alternatively, if the unit is in Synapse Range and unengaged, it can replace its Consolidation with a Normal move up to 6\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -25714,10 +25863,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Assimilation Swarm",
+                "id": "067c-c4d7-b332-5d16",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Priority Assets."
+              },
+              {
                 "name": "Feed the Swarm",
                 "id": "0442-1dce-2f22-5bbc",
                 "description": "In your Command phase, each **HARVESTER** unit from your army can Regenerate one friendly **TYRANIDS** unit that is within 6\" of it. A unit can only be regenerated once per phase. Each time a unit regenerates, do one of the following:\n▪ One model in that unit regains up to D3+1 lost wounds.\n▪ One destroyed **INFANTRY** model (excluding **CHARACTERS**) is returned to that unit with its full wounds remaining. If that unit is an **ENDLESS MULTITUDE** unit, up to 3 destroyed models are returned instead.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Rapacious Hunger (1 CP)",
+                "id": "a70e-53eb-f711-5ad8",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Your Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly TYRANIDS unit that has just destroyed an enemy unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Regenerate immediately under Feed the Swarm. If it is a HARVESTER and you choose to restore wounds, the stratagem specifies up to 3 wounds rather than D3 (see current Feed the Swarm rule for its D3+1 wording)."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Ablative Carapace (2 CP)",
+                "id": "23f6-892f-a0c1-5a5b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Opponent's Shooting phase or Fight phase, immediately after enemy target selection."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly HARVESTER unit targeted by those attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Gain Feel No Pain 5+ until phase end; if the unit is in range of an objective you control, use FNP 4+ instead."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Broodguard Impulse (1 CP)",
+                "id": "fe2a-b40c-b23e-5924",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Any phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One just-destroyed friendly HARVESTER unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Until battle end, friendly TYRANIDS attacks against the enemy unit that destroyed it gain +1 to wound."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "May target the destroyed unit."
+                  }
+                ]
+              },
+              {
+                "name": "Tyrannoformed (1 CP)",
+                "id": "d782-8f81-e4b1-59ad",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly HARVESTER in range of an objective you control."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "You retain that objective until your opponent has greater Level of Control at a phase's end."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Secure Biomass (1 CP)",
+                "id": "bff9-8c9c-a531-5e5e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly TYRANIDS unit not yet chosen to fight."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Its melee weapons gain [LETHAL HITS] for the phase. If it is a HARVESTER, successful unmodified melee hit rolls of 5+ also become Critical Hits."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Reclaim Biomass (1 CP)",
+                "id": "72ed-8982-fcfa-54ad",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Any phase, as a friendly TYRANIDS unit is destroyed, before removing the final model."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly HARVESTER unit within 6\" of the destroyed unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Regenerate a friendly TYRANIDS unit within 6\" of the HARVESTER following Feed the Swarm."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "FAQ: The destroyed unit itself cannot be regenerated this way."
+                  }
+                ]
               }
             ]
           },
@@ -25809,10 +26200,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Crusher Stampede",
+                "id": "8aeb-9a71-14de-5f1f",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+              },
+              {
                 "name": "Enraged Behemoths",
                 "id": "9e9a-b09f-1a55-1d27",
                 "description": "Each time a **TYRANIDS MONSTER** model from your army makes an attack, add 1 to the Hit roll if that model’s unit is below its Starting Strength, and add 1 to the Wound roll as well if that model’s unit is Below Half‑strength. In addition, while a **TYRANIDS MONSTER** unit from your army (excluding Battle‑shocked units) is at its Starting Strength, add 2 to the Objective Control characteristic of models in that unit.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Swarm-guided Salvoes (1 CP)",
+                "id": "c367-0206-5cd3-5972",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly TYRANIDS MONSTER unit not yet chosen to shoot."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "For this phase, ranged weapons gain [IGNORES COVER]; ignore any or all BS and hit-roll modifiers on its attacks."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Savage Roar (1 CP)",
+                "id": "402d-4e43-16db-5f18",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Fight phase, immediately after enemy target selection."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly TYRANIDS MONSTER unit targeted by those attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Enemy attacker takes a Battle-shock test. For the phase its attacks against your unit suffer -1 to hit, and also -1 to wound if that test fails."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Rampaging Monstrosities (1 CP)",
+                "id": "c1c7-f099-b224-5ba3",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly TYRANIDS MONSTER unit not yet selected to fight."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Re-roll hit rolls for its attacks for the rest of the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Subdermal Cysts (2 CP)",
+                "id": "375e-c20d-236d-57eb",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Opponent's Shooting phase or Fight phase, as an enemy selects a friendly TYRANIDS MONSTER as a target."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "That MONSTER unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Damage characteristic of attacks against it is reduced by 1 through completion of that enemy's attacks."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Untrammelled Ferocity (1 CP)",
+                "id": "46a2-5f1f-b874-50d7",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Your Movement or Charge phase, when a friendly TYRANIDS MONSTER unit is chosen to move or declares a charge."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "That MONSTER unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "The unit gains MOBILE."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Corrosive Viscera (1 CP)",
+                "id": "720f-baff-ff7a-524b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Opponent's Shooting phase or Fight phase, immediately after a friendly non-FLY TYRANIDS MONSTER with Deadly Demise is destroyed."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "That destroyed model."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Deadly Demise automatically inflicts its mortal wounds; skip the activation roll."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "Usable on the model even though destroyed."
+                  }
+                ]
               }
             ]
           },
@@ -25904,10 +26537,252 @@
             ],
             "rules": [
               {
-                "name": "Synaptic Imperitives",
+                "name": "Force Disposition — Synaptic Nexus",
+                "id": "81bd-a9d5-d529-50a2",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Disruption."
+              },
+              {
+                "name": "Synaptic Imperatives",
                 "id": "443e-6ef5-6bdd-e418",
                 "description": "At the start of the battle round, you can select one of the Synaptic Imperatives shown below. Until the end of the battle round, that Synaptic Imperative is active for your army and while a **^^Tyranids^^** unit from your army is within Synapse Range of your army, it will benefit from it. Each Synaptic Imperative can only be selected once per battle.\n\n- **Synaptic Augmentation:** While this unit is within Synapse Range of your army, models in this unit have a 5+ invulnerable save.\n- **Surging Vitality:** While this unit is within Synapse Range of your army, add 1 to Advance and Charge rolls made for this unit.\n- **Goaded to Slaughter:** While this unit is within Synapse Range of your army, each time a model in this unit makes a melee attack, add 1 to the Hit roll",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Irresistible Will (1 CP)",
+                "id": "4f76-8a93-4078-5623",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Your Shooting phase or Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly SYNAPSE unit not yet chosen to shoot or fight, plus a visible enemy unit within 24\" of it."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "For this phase, friendly TYRANIDS units within 6\" of the chosen SYNAPSE unit re-roll hit and wound rolls of 1 against that enemy."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Synaptic Channelling (1 CP)",
+                "id": "3a76-0c46-0ed4-5848",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly SYNAPSE unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Friendly TYRANIDS within 9\" of the chosen unit count as within your Synapse Range until the turn ends."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Reinforced Hive Node (1 CP)",
+                "id": "0ea8-367b-bafa-531c",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Opponent's Shooting phase or Fight phase, immediately after enemy target selection."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly SYNAPSE unit targeted by those attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Worsen the AP of attacks against your unit by 1 until that enemy finishes its attacks."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "The Smothering Shadow (1 CP)",
+                "id": "7a33-6313-500f-5368",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Any phase, immediately following a failed enemy Battle-shock test."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly SYNAPSE unit within 12\" of that enemy."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Roll 6D6; each 3+ causes one mortal wound to that enemy."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Imperative Dominance (1 CP)",
+                "id": "fd75-235e-c1c9-5cf7",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly TYRANIDS unit within Synapse Range."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Choose any Synaptic Imperative, including one previously used; it replaces the currently active army Imperative for that unit until your next Command phase begins."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Override Instincts (1 CP)",
+                "id": "ab65-694b-764e-5091",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly TYRANIDS unit in Synapse Range that Fell Back this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Unit may shoot and charge this turn."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -25971,7 +26846,7 @@
               {
                 "name": "Detachment Points",
                 "typeId": "82ae-1066-5107-6ae0",
-                "value": 2
+                "value": 1
               },
               {
                 "name": "Enhancements",
@@ -25999,10 +26874,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Unending Swarm",
+                "id": "74ae-c2ff-a67e-5ced",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Take and Hold."
+              },
+              {
                 "name": "Insurmountable Odds",
                 "id": "fe2d-b32d-6e15-8523",
-                "description": "In your opponent’s Shooting phase, when an enemy unit has shot, if a model from a friendly **ENDLESS MULTITUDE** unit was **destroyed** as a result of those attacks, that friendly unit can make a **surge move** of up to D6\".",
+                "description": "In your opponent’s Shooting phase, when an enemy unit has shot, if a model from a friendly **ENDLESS MULTITUDE** unit was **destroyed** as a result of those attacks, that friendly unit can make a **surge move** of up to D6\".\n\nFAQ: The unit may move any legal distance up to the rolled amount, including zero.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Teeming Masses (1 CP)",
+                "id": "62c5-888f-7ad9-591e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Opponent's Shooting phase or Fight phase, immediately after enemy target selection."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly ENDLESS MULTITUDE unit targeted by those attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Attacks against that unit suffer -1 to hit for the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Swarming Masses (1 CP)",
+                "id": "e48e-c0e3-6760-5568",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Your Shooting phase or Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly ENDLESS MULTITUDE unit not yet chosen to shoot or fight."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "For the remainder of the phase, weapons gain [SUSTAINED HITS 1]. If the unit contains at least 15 models, unmodified hit rolls of 5+ also count as Critical Hits."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Bounding Advance (1 CP)",
+                "id": "5578-7397-5cdb-53a4",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly ENDLESS MULTITUDE unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Every Advance this phase uses +6\" M rather than rolling for Advance distance."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Synaptic Goading (1 CP)",
+                "id": "55dc-b755-b85a-5aae",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Any phase, before a friendly ENDLESS MULTITUDE unit in Synapse Range makes a Surge move."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "May re-roll the Surge D6 and finish as near as possible to the nearest objective rather than the nearest enemy; all other Surge requirements stay in effect."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "FAQ: May leave Engagement Range to move toward that objective."
+                  }
+                ]
+              },
+              {
+                "name": "Unending Waves (2 CP)",
+                "id": "e15b-94b2-2a71-5a0b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Any phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One just-destroyed friendly ENDLESS MULTITUDE unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Create an identical unit at Starting Strength in Strategic Reserves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "Once per battle. Attached destroyed CHARACTER units are not restored."
+                  }
+                ]
+              },
+              {
+                "name": "Preservation Imperative (1 CP)",
+                "id": "eab7-d85f-2207-57dc",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Opponent's Shooting phase, immediately after enemy target selection."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly ENDLESS MULTITUDE unit targeted by those attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Treat the unit as having under five models for [BLAST] calculations until the phase ends."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -26094,6 +27211,12 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Vanguard Onslaught",
+                "id": "a38d-605a-1adc-51c2",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Reconnaissance."
+              },
+              {
                 "name": "Vanguard Prime",
                 "id": "299e-060b-6c02-ebb2",
                 "description": "**^^Deathleaper^^** loses Hunter Organism rule and can be your **^^Warlord^^**.",
@@ -26104,6 +27227,242 @@
                 "id": "8b66-9cf9-abae-c14c",
                 "description": "**^^Tyranids^^** units with this ability are eligible to charge in a turn in which they Fell Back. Vanguard Invader units with this ability are eligible to charge in a turn in which they Advanced.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Assassin Beasts (1 CP)",
+                "id": "a536-7aa1-9ba9-5150",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly VANGUARD INVADER INFANTRY unit not yet chosen to fight."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Melee weapons gain [PRECISION] until phase end."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Surprise Assault (1 CP)",
+                "id": "bea6-97f1-c7ac-5324",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Your Shooting phase or Fight phase, immediately after a friendly VANGUARD INVADER selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "That VANGUARD INVADER unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Pick an enemy it targeted; that enemy takes a Battle-shock test. For the phase, your unit gains +1 to hit against it, plus +1 to wound if it fails."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Unseen Lurkers (1 CP)",
+                "id": "b770-6858-4ae3-5224",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Opponent's Shooting phase, immediately after enemy target selection."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly VANGUARD INVADER unit chosen as an attack target."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "For the phase, only ranged attackers within 18\" may target the unit (6\" if it has Lone Operative). Opponent may redirect attacks."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Seeded Broods (1 CP)",
+                "id": "d596-86f0-de8c-57e3",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly TYRANIDS unit in Reserves, or up to two friendly VANGUARD INVADER units in Reserves."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Treat the battle round as one higher for purposes of setting up the selected units this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Hypersensory Scillia (2 CP)",
+                "id": "0f53-0451-998c-54c8",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Opponent's Movement phase, immediately after an enemy Normal, Advance or Fall Back move ends."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "Up to two friendly VANGUARD INVADER units or one other friendly TYRANIDS INFANTRY unit within 8\" of that enemy."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Each chosen unit may make a Normal move up to 6\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "Cannot target units engaged with enemies."
+                  }
+                ]
+              },
+              {
+                "name": "Invisible Hunter (1 CP)",
+                "id": "e00d-e8fd-baaa-5fb7",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "End of opponent's Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "Up to two friendly VANGUARD INVADER units, or one friendly TYRANIDS INFANTRY unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Remove chosen units and place them in Strategic Reserves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "Each must be over 3\" from all enemies."
+                  }
+                ]
               }
             ]
           },
@@ -26195,10 +27554,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Warrior Bioform Onslaught",
+                "id": "f42e-d717-6aef-5ed5",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Take and Hold."
+              },
+              {
                 "name": "Leader-beasts",
                 "id": "372a-a870-cbf9-05e4",
                 "description": "- Friendly **TYRANID WARRIORS WITH RANGED BIO‑WEAPONS/TYRANID WARRIORS WITH MELEE BIO‑WEAPONS** units have:\n-- **TYRANID WARRIORS**.\n-- **BATTLELINE**.\n- **TYRANID WARRIORS/TYRANID PRIME WITH LASH WHIP/WINGED TYRANID PRIME** models from your army have 5+ **InSv**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Synaptic Micronodes (1 CP)",
+                "id": "1e86-da20-7377-50e9",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Warrior Bioform Onslaught Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "End of your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly TYRANID WARRIORS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Secure an objective it currently controls."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Parasitic Payload (1 CP)",
+                "id": "f6fb-9d1b-a91e-5a89",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Warrior Bioform Onslaught Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Your Shooting phase, when a friendly TYRANID WARRIORS unit is chosen to shoot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Its ranged attacks gain [IGNORES COVER]."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Alien Physiology (1 CP)",
+                "id": "e6f6-ab88-8461-5ba1",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Warrior Bioform Onslaught Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Opponent's Shooting phase or Fight phase, when an enemy targets a friendly TYRANID WARRIORS unit."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Attacks targeting it with S greater than its T have -1 to wound."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -26304,6 +27788,12 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Subterranean Assault",
+                "id": "268c-f509-e603-5c29",
+                "hidden": false,
+                "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Disruption, Reconnaissance."
+              },
+              {
                 "name": "Keywords",
                 "id": "bdb0-bcca-2c70-32f3",
                 "description": "**^^Mawloc^^** and **^^Trygon^^** units from your army have the Burrower keyword.\n\nIn the Muster Armies step, you can select up to 2 **^^Trygon^^** models from your army. The selected units gain the **^^Character^^** keyword.\n\n**Designer’s Note:** *This means that the selected models can be given Enhancements and one of them can be selected as your **^^Warlord^^**.*",
@@ -26314,6 +27804,242 @@
                 "id": "e55b-01c2-96c1-8435",
                 "description": "Each time a **^^Tyranids^^** model from your army makes an attack, re-roll a Hit roll of 1.\n\nEach time a **^^Burrower^^** unit from your army is set up on the battlefield from Reserves, place a circular 40mm Tunnel Marker anywhere on the battlefield within 1\" of that unit and more than 3\" horizontally away from all enemy units.\n\nIn the Reinforcements step of your Movement phase, when you set up a unit on the battlefield from Reserves, you can set that unit up wholly within 9\" of one of your Tunnel Markers and more than 6\" horizontally away from any enemy units.\n\nIf an enemy model (excluding **^^Aircraft^^**) ends any kind of move within 3\" of one of your Tunnel Markers, that Tunnel Marker is removed from the battlefield.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Retreat Below (1 CP)",
+                "id": "57a1-f61a-6d9a-517c",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "End of opponent's Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly TYRANIDS unit or up to two friendly BURROWER units, all unengaged."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Remove chosen units and place them in Strategic Reserves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Swarming Assault (1 CP)",
+                "id": "728e-fa79-5004-590f",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Your Charge phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly TYRANIDS MONSTER unit deployed as Reinforcements this turn."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "For the phase, friendly TYRANIDS units within 6\" of it may re-roll charge rolls."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Tunnel Network (1 CP)",
+                "id": "0f6e-dcae-869c-54cd",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "End of your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One unengaged friendly TYRANIDS unit wholly within 9\" of at least one of your Tunnel Markers."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Reposition the unit wholly within 9\" of a different friendly Tunnel Marker, over 6\" horizontally from all enemy units."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Enfilading Emergence (1 CP)",
+                "id": "0c1d-0965-0d6d-5713",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "End of your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly TYRANIDS unit deployed as Reinforcements this turn."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Its weapons gain [SUSTAINED HITS 1] and [IGNORES COVER] until the end of your next Fight phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Adaptive Optimisation (1 CP)",
+                "id": "b5b8-ebb9-fdb6-504a",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly MAWLOC or TRYGON unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Gains SYNAPSE until the start of your next Command phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Replenishing Swarms (1 CP)",
+                "id": "bdd6-8eee-2257-5432",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly TYRANIDS unit entirely within 9\" of any of your Tunnel Markers."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Heal D3+1 lost wounds on one model, or restore up to D3+1 destroyed 1-Wound models at full health."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -26646,10 +28372,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Ambush Predators",
+                "id": "6a42-6486-577c-5cb0",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Disruption."
+              },
+              {
                 "name": "Mindhunger",
                 "id": "0ff3-f29e-1e9b-5ad1",
                 "description": "- Friendly **DEATHLEAPER/LICTOR/NEUROLICTOR** units have Deep Strike.\n- Friendly **LICTOR/NEUROLICTOR** units’ attacks that target a **CHARACTER** unit can re‑roll **hit rolls** of 1.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Scanner Gheist (1 CP)",
+                "id": "012c-a836-afbf-58c1",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Ambush Predators Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "End of opponent's Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly unengaged DEATHLEAPER, LICTOR or NEUROLICTOR unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Put that unit in Strategic Reserves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Hypersensory Adaptations (1 CP)",
+                "id": "44a5-85ad-c39a-5566",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Ambush Predators Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Start of your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "One friendly DEATHLEAPER, LICTOR, NEUROLICTOR or VON RYAN'S LEAPERS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Choose a visible enemy within 12\"; increase its detection range by 6\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Counterpredation (1 CP)",
+                "id": "64eb-b142-0110-51a3",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Ambush Predators Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Fight phase, when a friendly DEATHLEAPER, LICTOR, NEUROLICTOR or VON RYAN'S LEAPERS unit is chosen to fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Its attacks against a hidden unit gain +1 S and improve AP by 1."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -26750,10 +28601,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Talons of the Norn Queen",
+                "id": "22fb-341b-f52c-5515",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Take and Hold."
+              },
+              {
                 "name": "Higher Imperatives",
                 "id": "a994-e5b4-fca3-88dc",
                 "description": "Friendly **NORN EMISSARY/NORN ASSIMILATOR** units have the **Protean Purpose** ability.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Lesser Prey (1 CP)",
+                "id": "12e6-7343-ec5d-5128",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Talons of the Norn Queen Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Fight phase, when a friendly NORN ASSIMILATOR or NORN EMISSARY is selected to fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Its melee attacks gain +2 S."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Tanglestrike Rounds (1 CP)",
+                "id": "a11a-7d48-8042-5d80",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Talons of the Norn Queen Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Your Shooting phase, after a friendly NORN ASSIMILATOR shoots."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "Choose an enemy hit by its attacks; that enemy is tethered and has -2\" M until your next Command phase begins."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Catalytic Biofortification (1 CP)",
+                "id": "8031-6e31-5809-5b68",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "3882-6c8c-eb90-5bcf",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "c546-b7ec-455e-582c",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "c753-64a3-6e9b-5a2d",
+                    "$text": "Talons of the Norn Queen Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "3cb1-a6f6-4a83-5c6e",
+                    "$text": "Any phase, when a friendly NORN ASSIMILATOR suffers a mortal wound."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "68cc-b25b-a1f9-588f",
+                    "$text": "That unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "be61-a5d3-fe69-5aa2",
+                    "$text": "It has Feel No Pain 4+ versus mortal wounds."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "328b-7712-a767-5942",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           }
@@ -36658,6 +38634,238 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Crusher Stampede Enhancements",
+            "id": "5e44-a5b0-a9b9-50f0",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "8fb6-19e6-6779-53ae",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "id": "21eb-e62b-045d-5f3e",
+                        "childId": "cac3-71d1-ea4b-795d",
+                        "field": "forces",
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      },
+                      {
+                        "id": "8213-b8e2-2d48-5d5b",
+                        "childId": "850e-bee1-4845-820d",
+                        "childName": "Crusher Stampede",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Enhanced Senses",
+                "id": "a871-eedb-51f1-d830",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "aa15-16fb-2417-ba7",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "percentValue": false,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "max",
+                    "value": 3
+                  },
+                  {
+                    "id": "c1ff-53da-c8b9-5431",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 10
+                  },
+                  {
+                    "name": "Crusade Points",
+                    "typeId": "b03b-c239-15a5-da55",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Battle Honours",
+                    "typeId": "75bb-ded1-c86d-bdf0",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Experience",
+                    "typeId": "a623-fe74-1d33-cddf",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Weapon Modifications",
+                    "typeId": "716d-91b7-d55a-1022",
+                    "value": 0
+                  },
+                  {
+                    "name": "Blackstone Fragments",
+                    "typeId": "ac6b-ced3-9b5e-9a6e",
+                    "value": 0
+                  },
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 0
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 1
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "2070-d263-505a-48cc",
+                        "childName": "Carnifexes",
+                        "field": "selections",
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Enhanced Senses",
+                    "id": "9ea8-c4dd-d536-1929",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "CARNIFEXES unit only (Upgrade). The unit gains +1 BS.",
+                        "typeId": "9b8f-694b-e5e-b573"
+                      }
+                    ]
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "modifiers": [
+                      {
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "type": "divide",
+                        "value": 2,
+                        "conditions": [
+                          {
+                            "childId": "a871-eedb-51f1-d830",
+                            "childName": "Enhanced Senses",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "equalTo",
+                            "value": 2
+                          }
+                        ]
+                      },
+                      {
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "type": "divide",
+                        "value": 3,
+                        "conditions": [
+                          {
+                            "childId": "a871-eedb-51f1-d830",
+                            "childName": "Enhanced Senses",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "greaterThan",
+                            "value": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "profileTypes": [
+      {
+        "name": "Stratagems",
+        "id": "3882-6c8c-eb90-5bcf",
+        "characteristicTypes": [
+          {
+            "name": "CP",
+            "id": "c546-b7ec-455e-582c"
+          },
+          {
+            "name": "Type",
+            "id": "c753-64a3-6e9b-5a2d"
+          },
+          {
+            "name": "When",
+            "id": "3cb1-a6f6-4a83-5c6e"
+          },
+          {
+            "name": "Target",
+            "id": "68cc-b25b-a1f9-588f"
+          },
+          {
+            "name": "Effect",
+            "id": "be61-a5d3-fe69-5aa2"
+          },
+          {
+            "name": "Restrictions / FAQ",
+            "id": "328b-7712-a767-5942"
           }
         ]
       }
