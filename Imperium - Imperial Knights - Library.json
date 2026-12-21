@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 5,
+    "revision": 6,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -346,13 +346,72 @@
             "id": "abc7-ec7f-1f21-d074"
           }
         ]
+      },
+      {
+        "name": "Stratagems",
+        "id": "bedc-2245-a653-5855",
+        "characteristicTypes": [
+          {
+            "name": "CP",
+            "id": "cd10-4368-08a1-5b32"
+          },
+          {
+            "name": "Type",
+            "id": "7215-9027-833f-50c7"
+          },
+          {
+            "name": "When",
+            "id": "15c3-2e92-010d-56ff"
+          },
+          {
+            "name": "Target",
+            "id": "d1bd-07cf-52a0-57ab"
+          },
+          {
+            "name": "Effect",
+            "id": "c86b-7f4f-b3e9-586e"
+          },
+          {
+            "name": "Restrictions / FAQ",
+            "id": "3dc7-ab8c-748f-5522"
+          }
+        ]
       }
     ],
     "rules": [
       {
         "name": "Code Chivalric",
         "id": "cbd-943-bc7b-20ec",
-        "description": "If your Army Faction is **^^Imperial Knights^^**, at the end of the Read Mission Objectives step, you must determine your army's Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part.\n\nTo determine your army's Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table. The selected Deed will describe what needs to be achieved in order to complete that Deed.\n\nTo determine your army's Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant table. Until the end of the battle, the ability described in the Quality selected applies to all models in your army with this ability.\n\nThe first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 2CP, or 3CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).",
+        "description": "If your Army Faction is **^^Imperial Knights^^**, at the end of the Read Mission Objectives step, you must determine your army's Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part.\n\nTo determine your army's Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table. The selected Deed will describe what needs to be achieved in order to complete that Deed.\n\nTo determine your army's Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant table. Until the end of the battle, the ability described in the Quality selected applies to all models in your army with this ability.\n\nThe first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 1CP, or 2CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).",
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "25dd-7aa0-6bf4-f2d5",
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Freeblades",
+        "id": "4fb7-ee48-8da5-5329",
+        "hidden": false,
+        "description": "If all models in the army are IMPERIUM, you may bring one TITANIC IMPERIAL KNIGHTS model or up to three ARMIGER models as allies regardless of your chosen army faction. These allied Knights cannot be your WARLORD or receive Enhancements."
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "bbcb-fc1e-e932-5bf0",
+        "hidden": false,
+        "description": "At the beginning of each battle round, gain 1 CP if a model with this ability is your WARLORD.",
         "modifiers": [
           {
             "field": "hidden",
@@ -424,7 +483,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "While a friendly **^^Armiger^^** model is within 6\" of this model, each time a ranged attack targets that model, it has the Benefit of Cover against that attack.",
+            "$text": "Friendly ARMIGER units within 6\" of this unit gain Feel No Pain 6+.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -435,6 +494,12 @@
         "name": "Bondsman",
         "id": "f5a5-d4cf-3b72-ed02",
         "description": "Some **^^Imperial Knights^^** models have a Bondsman ability, tagged with the word ‘Bondsman’. In your Command phase, one or more models from your army with a Bondsman ability can use that ability. For each one that does, select one friendly **^^Armiger^^** model within 12\" of that model (you cannot select an **^^Armiger^^** model that is already being affected by a Bondsman ability). Until the start of your next Command phase, that **^^Armiger^^** model is affected by that Bondsman ability."
+      },
+      {
+        "name": "Super-Heavy Walker",
+        "id": "ea00-bf86-5934-58f9",
+        "hidden": false,
+        "description": "When making a Normal, Advance or Fall Back move, this unit may move through enemy models (including MONSTER/VEHICLE but not TITANIC) and horizontally through terrain sections up to 4\" high. Before moving, you may grant every model in the unit MOBILE for the duration of the move; if you do, at its end roll D6. On 1, the unit suffers D3 mortal wounds."
       }
     ],
     "sharedSelectionEntries": [
@@ -662,7 +727,7 @@
               {
                 "name": "Super-Heavy Walker",
                 "id": "34b7-cc37-348c-3a3b",
-                "targetId": "5e13-1624-d280-418d",
+                "targetId": "ea00-bf86-5934-58f9",
                 "type": "rule"
               },
               {
@@ -688,6 +753,13 @@
                 "id": "f217-354c-aa70-66b2",
                 "hidden": false,
                 "targetId": "cbd-943-bc7b-20ec",
+                "type": "rule"
+              },
+              {
+                "name": "Strategic Commander",
+                "id": "194c-91c2-4ebf-5f1a",
+                "hidden": false,
+                "targetId": "bbcb-fc1e-e932-5bf0",
                 "type": "rule"
               }
             ],
@@ -756,7 +828,7 @@
                 ]
               },
               {
-                "name": "Legendary Freeblade",
+                "name": "Tactical Leader",
                 "id": "b927-9dc2-5b23-19dd",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -764,7 +836,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per turn, when you target this model with a stratagem, you may reduce the CP cost of that use of that stratagem by 1CP.",
+                    "$text": "Once per battle round, per army: when this unit is targeted by a core Stratagem, reduce its CP cost by 1.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -1187,7 +1259,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed **^^Transport^^** and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex unit is not considered to be destroyed until Sir Hekhtur is also destroyed.",
+                    "$text": "If Canis Rex is destroyed, Sir Hekhtur must make an emergency disembark move as if exiting a destroyed transport. Only Core Stratagems may target him. Canis Rex does not count as destroyed or as having left the battlefield until Sir Hekhtur is destroyed too.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -3378,7 +3450,7 @@
           {
             "name": "Super-Heavy Walker",
             "id": "34ce-be05-3767-617",
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -3398,6 +3470,13 @@
             "id": "b70d-1c34-bdd5-e690",
             "hidden": false,
             "targetId": "cbd-943-bc7b-20ec",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "39a0-34cc-bc87-5d2e",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
             "type": "rule"
           }
         ],
@@ -4208,7 +4287,7 @@
           {
             "name": "Super-Heavy Walker",
             "id": "acc4-4cf7-e866-1890",
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -4228,6 +4307,13 @@
             "id": "8d32-74b0-afb2-2428",
             "hidden": false,
             "targetId": "cbd-943-bc7b-20ec",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "33a4-c278-36e9-58fb",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
             "type": "rule"
           }
         ],
@@ -4871,7 +4957,7 @@
           {
             "name": "Super-Heavy Walker",
             "id": "3d70-deb4-ae27-4af0",
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -4891,6 +4977,13 @@
             "id": "ac09-99c0-0e11-0c3d",
             "hidden": false,
             "targetId": "cbd-943-bc7b-20ec",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "800b-d566-0942-5f84",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
             "type": "rule"
           }
         ],
@@ -5834,7 +5927,7 @@
           {
             "name": "Super-Heavy Walker",
             "id": "c85a-b819-7b11-e8d0",
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -5861,6 +5954,13 @@
             "id": "fedd-26da-c24d-107d",
             "hidden": false,
             "targetId": "be1e-ac8e-1e2c-3528",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "83aa-3699-4a92-5356",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
             "type": "rule"
           }
         ],
@@ -6566,7 +6666,7 @@
           {
             "name": "Super-Heavy Walker",
             "id": "6f70-9029-ca87-98a5",
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -6593,6 +6693,13 @@
             "id": "367b-610-daae-ceef",
             "hidden": false,
             "targetId": "1897-c22c-9597-12b1",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "17fd-025f-8c5f-5794",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
             "type": "rule"
           }
         ],
@@ -7553,7 +7660,7 @@
           {
             "name": "Super-Heavy Walker",
             "id": "1919-347f-33d9-bb9b",
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -7573,6 +7680,13 @@
             "id": "0311-3aba-a244-3505",
             "hidden": false,
             "targetId": "cbd-943-bc7b-20ec",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "9b4b-f017-2a0b-5ff8",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
             "type": "rule"
           }
         ],
@@ -8212,7 +8326,7 @@
                 ],
                 "selectionEntries": [
                   {
-                    "name": "Preceptor multi-laser",
+                    "name": "Questoris multi-laser",
                     "id": "8104-457c-9ad5-b1ce",
                     "hidden": false,
                     "import": true,
@@ -8228,7 +8342,7 @@
                     ],
                     "profiles": [
                       {
-                        "name": "Preceptor multi-laser",
+                        "name": "Questoris multi-laser",
                         "id": "553f-100d-a8d5-5a25",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
@@ -8450,7 +8564,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 425
+            "value": 435
           },
           {
             "name": "Crusade Points",
@@ -8532,7 +8646,7 @@
           {
             "name": "Super-Heavy Walker",
             "id": "a27e-e57a-72d-f1cb",
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -8560,6 +8674,13 @@
             "hidden": false,
             "targetId": "0cc9-e726-c0fa-c4f3",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "0e7c-de86-b20a-5d38",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -9108,7 +9229,7 @@
                     "characteristics": [
                       {
                         "name": "Range",
-                        "$text": "48\"",
+                        "$text": "36\"",
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
@@ -9123,7 +9244,7 @@
                       },
                       {
                         "name": "S",
-                        "$text": "8",
+                        "$text": "9",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
@@ -9152,7 +9273,7 @@
                     "characteristics": [
                       {
                         "name": "Range",
-                        "$text": "48\"",
+                        "$text": "36\"",
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
@@ -9167,7 +9288,7 @@
                       },
                       {
                         "name": "S",
-                        "$text": "9",
+                        "$text": "10",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
@@ -9444,7 +9565,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 390
+            "value": 400
           },
           {
             "name": "Crusade Points",
@@ -9526,7 +9647,7 @@
           {
             "name": "Super-Heavy Walker",
             "id": "45eb-bf5f-be2e-e1cb",
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -9554,6 +9675,13 @@
             "hidden": false,
             "targetId": "0cc9-e726-c0fa-c4f3",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "c962-39c9-8a35-5120",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -10068,13 +10196,6 @@
                 ],
                 "infoLinks": [
                   {
-                    "name": "Ignores Cover",
-                    "id": "b0ac-f23-d1c6-6d23",
-                    "hidden": false,
-                    "targetId": "4640-43e7-30b-215a",
-                    "type": "rule"
-                  },
-                  {
                     "name": "Torrent",
                     "id": "e65b-3beb-fa9b-bb7b",
                     "hidden": false,
@@ -10097,7 +10218,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "3D6",
+                        "$text": "D6+6",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
@@ -10107,12 +10228,12 @@
                       },
                       {
                         "name": "S",
-                        "$text": "8",
+                        "$text": "10",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
                         "name": "AP",
-                        "$text": "-1",
+                        "$text": "-2",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
@@ -10122,7 +10243,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Ignores Cover, Torrent",
+                        "$text": "Torrent",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -11254,6 +11375,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Character",
+            "id": "8073-0867-1701-5950",
+            "hidden": false,
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           }
         ],
         "constraints": [
@@ -11345,6 +11473,14 @@
             "sortIndex": 1,
             "targetId": "4c8f-eb91-e2f2-42e5",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Warlord",
+            "id": "5b74-e147-b291-5822",
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "ad65-d3cb-c677-7cb3",
+            "type": "selectionEntry"
           }
         ],
         "infoLinks": [
@@ -11366,7 +11502,7 @@
             "name": "Super-Heavy Walker",
             "id": "42ee-c22b-7f4d-e823",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -11388,6 +11524,13 @@
             "id": "6ff1-83ac-2934-cce8",
             "hidden": false,
             "targetId": "cbd-943-bc7b-20ec",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "938b-f750-f104-5ef8",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
             "type": "rule"
           }
         ],
@@ -11751,6 +11894,20 @@
                 "name": "Description",
                 "$text": "Each time this model makes an attack that targets a VEHICLE, improve the Strength and Damage characteristics of that attack by 1. If that attack targets a FORTIFICATION, improve the Strength and Damage characteristics of that attack by 2 instead.",
                 "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "A Class of Their Own",
+            "id": "7ce1-d2f2-49c6-51cf",
+            "hidden": false,
+            "typeName": "Abilities",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This unit may not receive Enhancements unless a rule expressly permits it."
               }
             ]
           }
@@ -12172,6 +12329,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Character",
+            "id": "f09d-18df-5cac-552b",
+            "hidden": false,
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           }
         ],
         "constraints": [
@@ -12263,6 +12427,14 @@
             "sortIndex": 1,
             "targetId": "4c8f-eb91-e2f2-42e5",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Warlord",
+            "id": "5606-5222-185b-5cca",
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "ad65-d3cb-c677-7cb3",
+            "type": "selectionEntry"
           }
         ],
         "infoGroups": [
@@ -12316,7 +12488,7 @@
             "name": "Super-Heavy Walker",
             "id": "ff8c-4d82-13b0-8dd6",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -12338,6 +12510,13 @@
             "id": "7788-1df9-f8fd-55e",
             "hidden": false,
             "targetId": "cbd-943-bc7b-20ec",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "9d36-87d7-b80f-53b5",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
             "type": "rule"
           }
         ],
@@ -12687,6 +12866,20 @@
                 "name": "Base",
                 "$text": "Hull",
                 "typeId": "nr-base-size"
+              }
+            ]
+          },
+          {
+            "name": "A Class of Their Own",
+            "id": "5ebc-3e77-6fb9-5081",
+            "hidden": false,
+            "typeName": "Abilities",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This unit may not receive Enhancements unless a rule expressly permits it."
               }
             ]
           }
@@ -13638,7 +13831,7 @@
             "name": "Super-Heavy Walker",
             "id": "cec6-70c4-3cad-fdc2",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -13647,6 +13840,13 @@
             "hidden": false,
             "targetId": "1934-9c67-78e2-4fd9",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "3370-e093-a09e-5549",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -14468,7 +14668,7 @@
             "name": "Super-Heavy Walker",
             "id": "530f-3303-48ff-2837",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -14484,6 +14684,13 @@
             "hidden": false,
             "targetId": "8552-862d-6a49-4879",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "f772-c8b5-b8b8-5123",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -14881,6 +15088,13 @@
                     "hidden": false,
                     "targetId": "cf93-ad4d-2f08-a79d",
                     "type": "rule"
+                  },
+                  {
+                    "name": "Ignores Cover",
+                    "id": "5c84-c41f-8360-5339",
+                    "hidden": false,
+                    "targetId": "4640-43e7-30b-215a",
+                    "type": "rule"
                   }
                 ],
                 "profiles": [
@@ -14923,7 +15137,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Twin-linked",
+                        "$text": "Ignores Cover, Twin-linked",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -15004,7 +15218,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -15048,7 +15262,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "12",
+                        "$text": "15",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -15346,7 +15560,7 @@
             "name": "Super-Heavy Walker",
             "id": "ea1b-a2cd-cf7a-690f",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -15355,6 +15569,13 @@
             "hidden": false,
             "targetId": "8552-862d-6a49-4879",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "5aba-ce9c-7d27-5a6b",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -15876,13 +16097,6 @@
                 ],
                 "infoLinks": [
                   {
-                    "name": "Ignores Cover",
-                    "id": "753d-4967-a629-b44",
-                    "hidden": false,
-                    "targetId": "4640-43e7-30b-215a",
-                    "type": "rule"
-                  },
-                  {
                     "name": "Torrent",
                     "id": "3bf-472-4c59-1eca",
                     "hidden": false,
@@ -15905,7 +16119,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "2D6",
+                        "$text": "D6+6",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
@@ -15915,12 +16129,12 @@
                       },
                       {
                         "name": "S",
-                        "$text": "8",
+                        "$text": "10",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
                         "name": "AP",
-                        "$text": "-1",
+                        "$text": "-2",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
@@ -15930,7 +16144,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Torrent, Ignores Cover",
+                        "$text": "Torrent",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -16011,7 +16225,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -16055,7 +16269,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "12",
+                        "$text": "15",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -16146,7 +16360,7 @@
               },
               {
                 "name": "A",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -16190,7 +16404,7 @@
               },
               {
                 "name": "A",
-                "$text": "12",
+                "$text": "15",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -16251,7 +16465,7 @@
               },
               {
                 "name": "A",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -16295,7 +16509,7 @@
               },
               {
                 "name": "A",
-                "$text": "8",
+                "$text": "10",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -16563,7 +16777,14 @@
             "name": "Super-Heavy Walker",
             "id": "1934-8a95-538b-41de",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "a8d6-c780-6c94-5b44",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
             "type": "rule"
           }
         ],
@@ -17608,7 +17829,7 @@
             "name": "Super-Heavy Walker",
             "id": "6970-3ccd-4775-7249",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -17623,6 +17844,13 @@
             "id": "9789-fe34-e915-2548",
             "targetId": "a274-b647-186a-54ee",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "ac11-4b52-d5f3-596d",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -18623,7 +18851,7 @@
             "name": "Super-Heavy Walker",
             "id": "ffdc-a560-b3e1-cb3",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -18631,6 +18859,13 @@
             "id": "4956-c695-a318-9c82",
             "targetId": "a274-b647-186a-54ee",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "8250-49e5-2b5e-5b78",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -21601,7 +21836,7 @@
           {
             "name": "Super-Heavy Walker",
             "id": "af7a-4850-1b72-da18",
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -21622,6 +21857,13 @@
             "id": "21bf-1b57-e287-b231",
             "hidden": false,
             "targetId": "cbd-943-bc7b-20ec",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "b321-30cf-b839-5977",
+            "hidden": false,
+            "targetId": "bbcb-fc1e-e932-5bf0",
             "type": "rule"
           }
         ],
@@ -22343,7 +22585,7 @@
                       },
                       {
                         "name": "S",
-                        "$text": "8",
+                        "$text": "9",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
@@ -22387,7 +22629,7 @@
                       },
                       {
                         "name": "S",
-                        "$text": "9",
+                        "$text": "10",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
@@ -23019,7 +23261,7 @@
           {
             "name": "Super-Heavy Walker",
             "id": "1654-6a78-557f-05bd",
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "ea00-bf86-5934-58f9",
             "type": "rule"
           },
           {
@@ -23661,7 +23903,7 @@
                       },
                       {
                         "name": "S",
-                        "$text": "7",
+                        "$text": "8",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
                       {
@@ -24453,7 +24695,7 @@
             ],
             "profiles": [
               {
-                "name": "Icarus autocannons",
+                "name": "Twin Icarus autocannon",
                 "id": "ee46-9279-756e-de84",
                 "hidden": false,
                 "typeId": "f77d-b953-8fa4-b762",
@@ -27691,10 +27933,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Valourstrike Lance",
+                "id": "ddfa-be06-3be1-528a",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+              },
+              {
                 "name": "Bold Gallantry",
                 "id": "92f9-bfbb-ce23-f12a",
                 "description": "Each time an **IMPERIAL KNIGHTS** unit from your army Advances, until the end of the turn, ranged weapons equipped by **IMPERIAL KNIGHTS** models from your army have the **[ASSAULT]** ability.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Thunderstomp (1 CP)",
+                "id": "2dae-1e95-4811-5461",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "IMPERIAL KNIGHTS model yet to fight."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Armoured Feet A becomes 8, Titanic Feet A becomes 12; improve their AP by 1 this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Full Tilt (2 CP)",
+                "id": "572e-1f57-f88b-5a1b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Movement."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "IMPERIAL KNIGHTS not selected to move."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Models gain +2\" Move and +2 to Advance rolls this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Vow Of Retribution (1 CP)",
+                "id": "7d31-7b87-e2da-514a",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Shooting."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "IMPERIAL KNIGHTS yet to shoot."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Ranged weapons gain LETHAL HITS this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Run Them Through! (1 CP)",
+                "id": "63bd-1b5b-a7c0-5dd6",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "IMPERIAL KNIGHTS not selected to fight."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Melee weapons gain LANCE this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Tactical Foil (1 CP)",
+                "id": "8e3e-c84b-967d-502b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Enemy Movement: enemy completes Normal, Advance or Fall Back."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "IMPERIAL KNIGHTS model within 8\" of that enemy."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Normal move up to D6\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Rotate Ion Shields (1 CP)",
+                "id": "c5d9-7959-f8e0-5ed7",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Enemy Shooting: targets chosen."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "Targeted IMPERIAL KNIGHTS."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "4+ invulnerable save this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -27793,9 +28277,132 @@
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
+              },
+              {
+                "name": "In The Shadow Of Giants (1 CP)",
+                "id": "7eee-e5a3-ad45-5386",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Questor Forgepact Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Movement: unit selected to Advance or Fall Back."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "That ADEPTUS MECHANICUS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "May start an action despite that move."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Vengeance Of The Machine Cult (1 CP)",
+                "id": "49c3-02e2-6bb9-5009",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Questor Forgepact Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Any phase: enemy destroys friendly IMPERIAL KNIGHTS TITANIC."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "One friendly ADEPTUS MECHANICUS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Mark the enemy responsible for the rest of the battle; friendly ADEPTUS MECHANICUS re-roll wounds against it."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Omnissiah’s Grace (1 CP)",
+                "id": "e6d1-345e-8570-5ee0",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Questor Forgepact Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Any phase: Knight suffers mortal wound."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "That IMPERIAL KNIGHTS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "FNP 5+ against mortal wounds."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
               }
             ],
             "rules": [
+              {
+                "name": "Force Disposition — Questor Forgepact",
+                "id": "3b8a-6097-da12-53f2",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Disruption."
+              },
               {
                 "name": "Cogbound Alliance",
                 "id": "8558-649f-07a3-13ee",
@@ -27805,7 +28412,7 @@
               {
                 "name": "Mechanicus Allies",
                 "id": "f6ed-f1b0-9371-8e98",
-                "description": "You can include **TECH-PRIEST DOMINUS/TECH-PRIEST MANIPULUS/MARSHAL/RANGERS/VANGUARD** units in your army. The combined points value of such units cannot exceed 500 points.",
+                "description": "You can include **TECH-PRIEST DOMINUS/TECH-PRIEST MANIPULUS/MARSHAL/RANGERS/VANGUARD** units in your army. The combined points value of such units cannot exceed 500 points.\n\nFAQ: ADEPTUS MECHANICUS allies do not benefit from Doctrina Imperatives in this detachment.",
                 "hidden": false
               }
             ]
@@ -27900,9 +28507,249 @@
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
+              },
+              {
+                "name": "Marshal The Defence (1 CP)",
+                "id": "95a5-c778-e9d9-52ff",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Movement."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "Up to two IMPERIAL KNIGHTS units not yet selected to move."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "+3\" Move this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Titanic Bombardment (1 CP)",
+                "id": "731c-d39b-57c0-5da9",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Shooting."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "IMPERIAL KNIGHTS TITANIC on defensive line, Remained Stationary this turn and not selected to shoot."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Ranged weapons gain SUSTAINED HITS 2 this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Steadfast Superiority (1 CP)",
+                "id": "b139-f80f-2eca-5d02",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "Engaged IMPERIAL KNIGHTS on defensive line, not yet selected to fight."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Re-roll hit rolls this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Drive Them Out! (1 CP)",
+                "id": "e17d-1111-f515-5d12",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Shooting or Fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "IMPERIAL KNIGHTS not yet selected."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Attacks against enemies on defensive line score critical hits on unmodified 5+ this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Fortress Of Intimidation (1 CP)",
+                "id": "8a62-58ea-e890-5046",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Start of enemy Charge."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "IMPERIAL KNIGHTS TITANIC on defensive line."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Each enemy that declares a charge targeting your unit takes Battle-shock at -1 this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Lancebreaker (1 CP)",
+                "id": "8e04-b6fc-3d14-53c9",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Fight: enemy picks targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "Targeted IMPERIAL KNIGHTS on defensive line."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Incoming attacks with S greater than target T have -1 to wound this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
               }
             ],
             "rules": [
+              {
+                "name": "Force Disposition — Gate Warden Lance",
+                "id": "bee7-b0b3-a203-51e1",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Take and Hold."
+              },
               {
                 "name": "Dauntless Defenders",
                 "id": "f5bc-534b-8e6d-53fb",
@@ -27923,20 +28770,6 @@
                 "hidden": false,
                 "primary": false,
                 "targetId": "1cc1-f11a-4e8f-1bcc"
-              },
-              {
-                "name": "3DP Detachment",
-                "id": "b89e-f2f8-0728-6bcd",
-                "hidden": false,
-                "primary": false,
-                "targetId": "7d80-2de5-816e-9d2b"
-              },
-              {
-                "name": "Reconnaissance",
-                "id": "58e0-fc1f-8b83-727d",
-                "hidden": false,
-                "primary": false,
-                "targetId": "b4a7-5083-fe94-4d24"
               }
             ],
             "constraints": [
@@ -27984,7 +28817,7 @@
               {
                 "name": "Detachment Points",
                 "typeId": "82ae-1066-5107-6ae0",
-                "value": 3
+                "value": 2
               },
               {
                 "name": "Enhancements",
@@ -27994,9 +28827,15 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Questoris Companions",
+                "id": "122f-f52f-9731-54d5",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Take and Hold."
+              },
+              {
                 "name": "Heroes of Legend",
                 "id": "310a-eb31-9066-259b",
-                "description": "At the start of your turn, if your current Oath is fulfilled, determine an additional Oath, with the exception that you cannot select a Deed or Quality you have already selected (if you are randomly selecting the Deed and/or Quality and roll any result that you have already selected, select a Deed or Quality you have not already selected instead). If you cannot determine an additional Oath because you have already selected each Deed and each Quality, do not determine an additional Oath.\n\nThe Qualities from Oaths you have fulfilled continue to apply to all models in your army with the Code Chivalric ability. When the Deed for an additional Oath is completed, you instead gain 1CP, regardless of how you selected the Deed or Quality.",
+                "description": "At the start of your turn, if your current Oath is fulfilled, determine an additional Oath, with the exception that you cannot select a Deed or Quality you have already selected (if you are randomly selecting the Deed and/or Quality and roll any result that you have already selected, select a Deed or Quality you have not already selected instead). If you cannot determine an additional Oath because you have already selected each Deed and each Quality, do not determine an additional Oath.\n\nThe Qualities from Oaths you have fulfilled continue to apply to all models in your army with the Code Chivalric ability. When the Deed for an additional Oath is completed, you instead gain 1CP, regardless of how you selected the Deed or Quality.\n\nFAQ: If you choose We Vow to Lay Low the Tyrant as the additional Oath, choose the enemy CHARACTER when determining the Oath.",
                 "hidden": false
               },
               {
@@ -28004,6 +28843,242 @@
                 "id": "84b5-0b13-f5e8-9202",
                 "description": "The Enhancements for this detachment can become expended. You cannot use such Enhancements while they are expended. Each time you fulfil your Oath, each expended Enhancement is no longer expended.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Driven By The Past (1 CP)",
+                "id": "4386-6900-6db1-5c05",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Charge."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "IMPERIAL KNIGHTS TITANIC."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "May charge after advancing this turn."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Courageous Stand (1 CP)",
+                "id": "d9be-f2e2-b7c3-5d70",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Enemy Shooting or Fight: targets chosen."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "Targeted IMPERIAL KNIGHTS TITANIC."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "FNP 6+ for the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Titanic Duel (1 CP)",
+                "id": "e0f0-f8aa-c450-5b98",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Shooting or Fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "IMPERIAL KNIGHTS TITANIC model yet to shoot or fight."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "+1 to hit and wound against MONSTER, TITANIC or WALKER units this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Moment Of Glory (1 CP)",
+                "id": "ddfc-7c77-544a-535e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Fight: before Consolidate."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "That IMPERIAL KNIGHTS TITANIC."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Consolidate an additional 3\" this phase if the move can end engaged."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Hero’s Tread (1 CP)",
+                "id": "00ca-ee42-9181-5a6b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "End of own Command."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "IMPERIAL KNIGHTS TITANIC model in range of controlled objective."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Your control level on that objective is at least 5, until enemy control exceeds yours at phase end."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Unstoppable Warrior (2 CP)",
+                "id": "f412-0419-5b23-53ad",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Movement: after Fall Back."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "That IMPERIAL KNIGHTS TITANIC."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "May shoot and charge this turn."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -28083,9 +29158,15 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Spearhead-at-Arms",
+                "id": "03d7-3749-3147-53b4",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Reconnaissance."
+              },
+              {
                 "name": "Knightly Teachings",
                 "id": "cbdf-f7c7-5729-419a",
-                "description": "Each time a model from your army uses its Bondsman ability, if no other model from your army has used that Bondsman ability that turn, you can select up to three friendly **^^Armiger^^** models (instead of one) within 12\" of that model, or within 15\" of that model while your army is Honoured (you still cannot select a model that is already being affected by a Bondsman ability). Until the start of your next Command phase, those models are affected by that Bondsman ability.",
+                "description": "Each time a model from your army uses its Bondsman ability, if no other model from your army has used that Bondsman ability that turn, you can select up to three friendly **^^Armiger^^** models (instead of one) within 12\" of that model, or within 15\" of that model while your army is Honoured (you still cannot select a model that is already being affected by a Bondsman ability). Until the start of your next Command phase, those models are affected by that Bondsman ability.\n\nUnique ARMIGERS detachment: cannot combine with another ARMIGERS detachment.",
                 "hidden": false
               },
               {
@@ -28093,6 +29174,242 @@
                 "id": "d8d5-e534-0f94-32df",
                 "description": "**^^Armiger^^** models from your army gain the **^^Battleline^^** keyword.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Exemplar’s Wisdom (1 CP)",
+                "id": "8da4-df6f-67d6-5c7f",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Shooting: after TITANIC model shoots."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "That IMPERIAL KNIGHTS TITANIC model plus friendly ARMIGERS affected by its Bondsman ability."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Pick one enemy hit; selected Armigers improve AP by 1 against it this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Virtue Of Courage (1 CP)",
+                "id": "da4c-9c47-038a-54d5",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Start of Fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "One ARMIGER model, or IMPERIAL KNIGHTS TITANIC model with one or more friendly Armigers affected by its Bondsman ability."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Choose enemy unit; selected Armigers gain +1 hit against it this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Thin Their Ranks (1 CP)",
+                "id": "9293-0675-5f77-56af",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Start of own Shooting."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "One ARMIGER model, or IMPERIAL KNIGHTS TITANIC model plus Armigers affected by its Bondsman ability."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Selected Armigers' ranged weapons gain RAPID FIRE 1 this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Let Duty Be Your Shield (1 CP)",
+                "id": "8458-051b-05c3-5e33",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Enemy Shooting: targets chosen."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "Targeted ARMIGER."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Incoming attacks worsen AP by 1 this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Mantle Of The Mentor (1 CP)",
+                "id": "927c-6f79-bbc3-571b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Start of own Shooting."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "One ARMIGER model, or IMPERIAL KNIGHTS TITANIC model plus Armigers affected by its Bondsman ability."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Selected Armigers may shoot after falling back."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Squires of the Hunt (1 CP)",
+                "id": "0257-6f9a-59f0-5c02",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "End of enemy Fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "One ARMIGER model, or IMPERIAL KNIGHTS TITANIC model plus Armigers affected by its Bondsman ability."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Selected unengaged Armigers within 9\" of a battlefield edge enter Strategic Reserves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -28196,10 +29513,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Freeblade Company",
+                "id": "ba57-c7e8-f604-5307",
+                "hidden": false,
+                "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Priority Assets, Purge the Foe."
+              },
+              {
                 "name": "Knights of Legend",
                 "id": "762c-3127-9381-5daa",
                 "description": "**^^Imperial Knights^^** models from your army have the Feel No Pain 6+ ability. In addition, at the start of your Command phase, each **^^Imperial Knights^^** model from your army regains 1 lost wound.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Strength From Exile (1 CP)",
+                "id": "8618-4b52-b34c-5672",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Shooting or Fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "IMPERIAL KNIGHTS not yet selected."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Re-roll hit and wound rolls of 1 for the phase if no other friendly unit is within 9\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Survivor Of Strife (1 CP)",
+                "id": "5bf4-06a4-29e7-5020",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Enemy Shooting: targets chosen."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "Targeted IMPERIAL KNIGHTS."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Incoming attacks with S greater than target T have -1 to wound this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Noble Sacrifice (1 CP)",
+                "id": "f084-cf48-0e86-5d0e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Any phase: friendly Knight destroyed."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "That destroyed IMPERIAL KNIGHTS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Deadly Demise triggers on 4+ rather than 6; add 1 to roll for ARMIGER."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Flanking Manoeuvres (1 CP)",
+                "id": "8da0-c816-0e9a-516b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "End of enemy Fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "Unengaged ARMIGER within 9\" of battlefield edge."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Enter Strategic Reserves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Point‑Blank Barrage (1 CP)",
+                "id": "65a1-743e-6e22-5993",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Shooting."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "IMPERIAL KNIGHTS not yet selected."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "This phase, BLAST weapons may shoot engaged enemies if no other friendly unit is engaged with them. Ignore hit penalty for being engaged. Each unmodified hit roll of 1 for such Blast attacks inflicts 1 mortal wound on your unit after its attacks finish."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Full Tilt (1 CP)",
+                "id": "70f1-e0fd-76ff-53e8",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Movement."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "IMPERIAL KNIGHTS."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "For Advance this phase, replace roll with +6\" Move (+9\" for ARMIGER or DESTRIER)."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -28272,10 +29831,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Dominus Foebreakers",
+                "id": "46d0-ff23-6e0c-5af6",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Priority Assets."
+              },
+              {
                 "name": "Rain of Devastation",
                 "id": "5e85-e9c4-c88f-0403",
                 "description": "Friendly **IMPERIAL KNIGHTS DOMINUS** units’ attacks that target a unit in a **terrain area** have +1 to **hit rolls**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Ground-Shaking Strides (1 CP)",
+                "id": "0f67-c380-5de5-5f43",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Dominus Foebreakers Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Movement: unit chosen to move."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "That IMPERIAL KNIGHTS DOMINUS."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Increase Move by 2\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Foebreaker Firestorm (1 CP)",
+                "id": "7311-7dc2-091e-5d24",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Dominus Foebreakers Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Shooting: engaged unit selected to shoot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "That IMPERIAL KNIGHTS DOMINUS."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Remove BLAST from its Blast ranged attacks and add 1 A."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Fire Shocked (1 CP)",
+                "id": "b8c2-9020-a151-5d60",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Dominus Foebreakers Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Shooting: after shooting."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "That IMPERIAL KNIGHTS DOMINUS."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Choose one enemy hit; it takes a Battle-shock roll at -1."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -28355,10 +30039,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Throne-bonded Outriders",
+                "id": "9658-10d8-f33b-5bfe",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+              },
+              {
                 "name": "Driven From Their Lairs",
                 "id": "13a0-e056-4856-cc9c",
                 "description": "While a friendly **ARMIGER** unit is affected by a **Bondsman** ability, that unit’s ranged attacks have **[IGNORES COVER]**.\n\nThis **detachment** has the **ARMIGERS** tag and cannot be taken with another **ARMIGERS detachment**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Neural Lash (1 CP)",
+                "id": "4eb0-2eed-2fdf-571b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Throne-Bonded Outriders Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "Friendly IMPERIAL KNIGHTS TITANIC."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Clear Battle-shock from a friendly ARMIGER within 12\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Helm Conditioning (1 CP)",
+                "id": "b035-5ec4-14ed-54e2",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Throne-Bonded Outriders Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Command: Knight uses Bondsman."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "That IMPERIAL KNIGHTS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "Select a recipient within 18\" rather than 12\"; cannot already have a Bondsman ability affecting it."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Honoured To Serve (1 CP)",
+                "id": "78d8-3f7f-6df1-5c3a",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "bedc-2245-a653-5855",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "cd10-4368-08a1-5b32",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "7215-9027-833f-50c7",
+                    "$text": "Throne-Bonded Outriders Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "15c3-2e92-010d-56ff",
+                    "$text": "Own Shooting: after ARMIGER shoots."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "d1bd-07cf-52a0-57ab",
+                    "$text": "That ARMIGER."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "c86b-7f4f-b3e9-586e",
+                    "$text": "May start an action despite shooting."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "3dc7-ab8c-748f-5522",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           }
