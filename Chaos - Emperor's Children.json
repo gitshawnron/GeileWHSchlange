@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 31,
     "library": false,
-    "revision": 15,
+    "revision": 16,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -783,6 +783,18 @@
         "id": "1674-23e6-eacf-9624",
         "description": "If your Army Faction is **^^Emperor's Children^^**, this unit is eligible to shoot and declare a charge in a turn in which it Advanced or Fell Back, but when doing so:\n- It cannot target a unit it was within Engagement Range of at the start of the turn\n- It cannot target a unit that was the target of another unit's charge or attack this phase.",
         "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "a054-6848-d750-502f",
+        "hidden": false,
+        "description": "At the beginning of each battle round, gain 1 CP if a model with this ability is your WARLORD."
+      },
+      {
+        "name": "Pact of Excess",
+        "id": "2412-56a6-8492-589a",
+        "hidden": false,
+        "description": "When building your army, LEGIONS OF EXCESS cannot be chosen as the Army Faction unless another rule specifically permits it."
       }
     ],
     "sharedSelectionEntries": [
@@ -979,6 +991,13 @@
             "id": "0583-ed31-4145-7a1e",
             "hidden": false,
             "targetId": "a8a0-8fe7-898-e0f3",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "f3c8-71e0-5e2d-59b1",
+            "hidden": false,
+            "targetId": "a054-6848-d750-502f",
             "type": "rule"
           }
         ],
@@ -1387,7 +1406,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 340
+            "value": 315
           },
           {
             "name": "Crusade Points",
@@ -1449,7 +1468,7 @@
         ],
         "infoGroups": [
           {
-            "name": "Daemon Prince of Slaanesh",
+            "name": "Daemon Primarch of Slaanesh",
             "id": "78af-0610-dd0b-ceb1",
             "hidden": false,
             "profiles": [
@@ -1526,6 +1545,13 @@
                 "value": "D6"
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "f543-15ac-3190-56c0",
+            "hidden": false,
+            "targetId": "a054-6848-d750-502f",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -1593,7 +1619,7 @@
             ]
           },
           {
-            "name": "Daemon Prince of Slaanesh",
+            "name": "Daemon Primarch of Slaanesh",
             "id": "ca20-91b8-b9e8-c14d",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -1601,7 +1627,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your opponent's Command phase, select one of the abilities in the Daemon Prince of Slaanesh section. Until the start of your opponent's next Command phase, this model has that ability.",
+                "$text": "At the beginning of the opponent's Command phase, choose one of the abilities listed under Daemon Primarch of Slaanesh. It applies until the beginning of the opponent's next Command phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -2261,6 +2287,13 @@
                 "value": "6\""
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "fe36-0565-3c69-59dc",
+            "hidden": false,
+            "targetId": "a054-6848-d750-502f",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -2648,7 +2681,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This model can be attached to the following units: INFRACTORS, TORMENTORS",
+                "$text": "This model can lead INFRACTORS or TORMENTORS. With Exalted Patron, it can also lead FLAWLESS BLADES.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -3479,6 +3512,38 @@
                 "$text": "Pistol",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
+            ],
+            "modifiers": [
+              {
+                "field": "94d-8a98-cf90-183e",
+                "type": "set",
+                "value": "2+",
+                "conditions": [
+                  {
+                    "childId": "6264-8211-3a47-31d6",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "7f1b-8591-2fcf-d01c",
+                "type": "set",
+                "value": "Pistol, Precision",
+                "conditions": [
+                  {
+                    "childId": "b950-835c-0fb7-9b47",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
             ]
           },
           {
@@ -3522,6 +3587,38 @@
                 "name": "Keywords",
                 "$text": "Hazardous, Pistol",
                 "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "94d-8a98-cf90-183e",
+                "type": "set",
+                "value": "2+",
+                "conditions": [
+                  {
+                    "childId": "6264-8211-3a47-31d6",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "7f1b-8591-2fcf-d01c",
+                "type": "set",
+                "value": "Hazardous, Pistol, Precision",
+                "conditions": [
+                  {
+                    "childId": "b950-835c-0fb7-9b47",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -3570,12 +3667,12 @@
               },
               {
                 "name": "A",
-                "$text": "3",
+                "$text": "5",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
                 "name": "WS",
-                "$text": "3+",
+                "$text": "2+",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
@@ -3783,6 +3880,21 @@
                 "conditions": [
                   {
                     "childId": "b950-835c-0fb7-9b47",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "94d-8a98-cf90-183e",
+                "type": "set",
+                "value": "2+",
+                "conditions": [
+                  {
+                    "childId": "6264-8211-3a47-31d6",
                     "field": "selections",
                     "scope": "ancestor",
                     "shared": true,
@@ -6048,6 +6160,13 @@
             "hidden": false,
             "targetId": "1674-23e6-eacf-9624",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "2421-de93-ba0d-5786",
+            "hidden": false,
+            "targetId": "a054-6848-d750-502f",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -6787,7 +6906,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 205
+            "value": 190
           },
           {
             "name": "Crusade Points",
@@ -6882,6 +7001,13 @@
             "id": "7f25-4c6d-39a4-2b3a",
             "hidden": false,
             "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "4cff-de02-4299-5512",
+            "hidden": false,
+            "targetId": "a054-6848-d750-502f",
             "type": "rule"
           }
         ],
@@ -8826,7 +8952,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -10894,24 +11020,6 @@
           }
         ],
         "modifiers": [
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "set",
-            "value": 360,
-            "conditions": [
-              {
-                "childId": "model",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "5926-4deb-a85d-c73a",
-                "shared": true,
-                "type": "atLeast",
-                "value": 6
-              }
-            ]
-          },
           {
             "field": "6f78-e653-892f-d8d9",
             "type": "set",
@@ -14193,7 +14301,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                "$text": "A unit leaving this transport after its Normal move makes an assault disembark move (Core Rules 18.06).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -14820,7 +14928,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -15142,7 +15250,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next Shooting phase, each time a Battle-shock or Leadership test is taken for that enemy unit, subtract 1 from that test.",
+                "$text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next Shooting phase, each time a Battle-shock or Leadership test is taken for that enemy unit, subtract 1 from that test.\nFAQ: Multiple uses on the same enemy unit are cumulative; each applies its own -1 to Battle-shock and Leadership tests.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -16122,7 +16230,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 155
           },
           {
             "name": "Crusade Points",
@@ -17739,7 +17847,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -18138,7 +18246,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Units can disembark from this **^^Vehicle**^^ after it has Advanced. Units that do so count as having made a Normal move that phase, and cannot declare a charge in the same turn, but can otherwise act normally.",
+                "$text": "Passengers may exit this TRANSPORT after it Advances; they make a shock disembark move (Core Rules 18.07).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -18563,10 +18671,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Slaanesh's Chosen",
+                    "id": "ff99-6cf9-da0d-519c",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Purge the Foe."
+                  },
+                  {
                     "name": "Internal Rivalries",
                     "id": "26e3-58c8-a7f2-9697",
                     "description": "^^**Emperor's Children Character**^^ units from your army can ignore any or all modifiers to their Move characteristic and any or all modifiers to Advance and Charge rolls made for them.\n\nAt the start of the battle, your **^^Warlord^^**'s unit is your army's Favoured Champions. The first time in each player's turn that an **^^Emperor's Children Character**^^ unit from your army destroys an enemy unit, after resolving all of its attacks, that **^^Character**^^ unit becomes your army's Favoured Champions, replacing the old one.\n\nEach time a model in your army's Favoured Champions unit makes an attack, you can re-roll the Wound roll.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Heightened Jealousy (1 CP)",
+                    "id": "b053-e7f6-84cc-5934",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Your Shooting phase or Fight phase, immediately after a friendly EMPEROR'S CHILDREN CHARACTER unit becomes Favoured Champions or the current Favoured Champions destroy an enemy unit."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "Your Favoured Champions."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Other friendly EMPEROR'S CHILDREN CHARACTER units' attacks gain +1 S for the phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Refusal To Be Outdone (1 CP)",
+                    "id": "fa34-cf4b-b20a-5b6a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Your Charge phase, when a friendly EMPEROR'S CHILDREN CHARACTER unit within 12\" of engaged enemies declares a charge."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "That CHARACTER unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "It may re-roll charge rolls; it must finish the charge engaged with at least one of those enemy units."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Devoted Duellists (1 CP)",
+                    "id": "806f-3e7d-3340-5c62",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One or more friendly EMPEROR'S CHILDREN CHARACTER units not yet selected to fight."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Choose one enemy unit. Until phase end, those CHARACTER units' melee weapons gain [SUSTAINED HITS 1] when attacking it."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Diabolic Majesty (1 CP)",
+                    "id": "0887-0ca9-bf8d-57a8",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Your Shooting phase or Fight phase, immediately after a friendly EMPEROR'S CHILDREN CHARACTER unit becomes Favoured Champions."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "That unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "All enemy units within 6\" take Battle-shock tests at -1 to the result."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "Once per battle round."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Beautiful Death (1 CP)",
+                    "id": "5c0d-493b-4249-5460",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Fight phase, after enemy target selection."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One targeted friendly EMPEROR'S CHILDREN CHARACTER unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "For the phase, roll D6 for each destroyed model that has not fought; +1 if the unit is Favoured Champions. On 4+, keep it in play until the attacking unit finishes, then it can fight before removal."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Vengeful Surge (1 CP)",
+                    "id": "2e74-08e4-9eff-5b86",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Opponent's Shooting phase, when an enemy that targeted a friendly unengaged EMPEROR'S CHILDREN CHARACTER unit this phase finishes shooting."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "That CHARACTER unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Surge move up to D6\"; if it is not Favoured Champions, re-roll the distance die if desired."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -18635,10 +18985,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Peerless Bladesmen",
+                    "id": "6a62-5421-f043-5e4e",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Priority Assets."
+                  },
+                  {
                     "name": "Exquisite Swordsmanship",
                     "id": "39f0-3f81-55b0-5da6",
                     "description": "Each time an ^^**Emperor's Children**^^ unit from your army is selected to fight, if it made a Charge move this turn, select one of the abilities below. While resolving those attacks, melee weapons equipped by models in that unit have the ability:\n- [^^Lethal Hits^^]\n- [^^Sustained Hits 1^^]",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Deft Parry (1 CP)",
+                    "id": "8005-b314-99f4-527a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Fight phase, following enemy target selection."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One targeted friendly EMPEROR'S CHILDREN unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Incoming attacks suffer -1 to hit for the rest of the phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Incessant Violence (1 CP)",
+                    "id": "8de5-c698-5fd1-55cb",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Fight phase, immediately before a friendly EMPEROR'S CHILDREN unit Consolidates."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "That EMPEROR'S CHILDREN unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "For the phase its Consolidation moves may cover up to 6\" rather than 3\", if the unit finishes engaged with at least one enemy unit."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Cruel Bladesman (1 CP)",
+                    "id": "0d84-d98c-a59e-5a5d",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN unit that charged this turn and has not yet been chosen to fight."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Improve its melee AP by 1 for the phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Death Ecstasy (2 CP)",
+                    "id": "bac8-cdc1-2b73-54a9",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Fight phase, after enemy target selection."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One targeted friendly EMPEROR'S CHILDREN unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "For the remainder of the phase, models destroyed before fighting remain in play until the attacker finishes its attacks, can then fight, and are subsequently removed."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Terrifying Spectacle (1 CP)",
+                    "id": "bf94-e88a-4a7c-5910",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Opponent's Command phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN unit that charged the previous turn and destroyed an enemy unit in that Fight phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Enemies within 6\" take a Battle-shock test, with -1 to the result for units Below Half-strength. Affected enemies need not test again this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Cut Down The Weak (2 CP)",
+                    "id": "780f-abbd-a569-5592",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Opponent's Movement phase, immediately after an enemy Falls Back."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN unit within 6\" of the enemy, eligible to charge it as if it were your Charge phase; VEHICLES must be WALKERS."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Declare a charge including that enemy as a target. No Charge bonus this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -18707,10 +19299,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Rapid Evisceration",
+                    "id": "eb18-989b-6f2e-5353",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Disruption."
+                  },
+                  {
                     "name": "Mechanised Murder",
                     "id": "543c-c7fe-bd85-793c",
-                    "description": "Each time an ^^**Emperor's Children^^** model from your army makes an attack, if it is a ^^**Transport^^** model or disembarked from a ^^**Transport^^** this turn, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.",
+                    "description": "Friendly EMPEROR'S CHILDREN models re-roll hit rolls of 1 and wound rolls of 1 if they are TRANSPORT models or have disembarked from a TRANSPORT this turn.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Dynamic Breakthrough (1 CP)",
+                    "id": "ee35-d2dd-55c9-5df7",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Your Movement phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN VEHICLE unit not yet chosen to move."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "For the phase it may move through enemy models other than MONSTERS and VEHICLES, including within their Engagement Range, but must not finish in their Engagement Range. Automatically pass Desperate Escape tests."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Reactive Disembarkation (1 CP)",
+                    "id": "da4a-7d17-dcc7-537c",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Opponent's Shooting phase, immediately after enemy target selection."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One targeted friendly EMPEROR'S CHILDREN TRANSPORT."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "A friendly embarked EMPEROR'S CHILDREN unit may disembark, setting up wholly within 6\" of the transport and outside enemy Engagement Range."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Outflanking Strike (1 CP)",
+                    "id": "606f-7c1d-2a38-5c6f",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "End of opponent's Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN TRANSPORT, or up to two friendly EMPEROR'S CHILDREN DEDICATED TRANSPORTS."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Put each selected transport wholly within 9\" of a battlefield edge into Strategic Reserves."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Onto The Next (1 CP)",
+                    "id": "ad5e-505b-e1dd-549b",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "End of Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN unit that destroyed an enemy unit this phase, plus a friendly TRANSPORT it can embark in."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "It may embark if wholly within 6\" of that transport, even if it disembarked from a transport this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Advance And Claim (1 CP)",
+                    "id": "4376-9541-c352-5ee0",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Your Command phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN TRANSPORT with at least one non-Battle-shocked Tormentors unit embarked."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Choose a controlled objective in range of the transport. Retain control until the opponent's Level of Control exceeds yours at phase end."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ceaseless Onslaught (1 CP)",
+                    "id": "d175-01df-ff96-5f7c",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Your Charge phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN unit that disembarked from a TRANSPORT which made a Normal move this turn."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Treat the disembarkation as an assault disembark move (Core Rules 18.06)."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -18793,10 +19627,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Coterie of the Conceited",
+                    "id": "4a81-4472-0600-54c7",
+                    "hidden": false,
+                    "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Priority Assets, Purge the Foe."
+                  },
+                  {
                     "name": "Pledges to the Dark Prince",
                     "id": "2aec-b6cb-9185-ff51",
-                    "description": "At the start of the battle round, if your **^^Warlord^^** is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round. At the end of the battle round, if the number of enemy units destroyed this battle round is greater than or equal to your pledge, you gain a number of Pact points equal to your pledge. Otherwise, you do not gain any Pact points this battle round and your **^^Warlord**^^ model suffers D3 mortal wounds.\n\n**^^Emperor's Children^^** units from your army gain a bonus depending on how many Pact points you have gained during the battle, as shown below (these are all cumulative).\n\n1+: Each time a model in this unit makes an attack, re-roll a Hit roll of 1.\n3+: Each time a model in this unit makes an attack, re-roll a Wound roll of 1.\n5+: Melee weapons equipped by models in this unit have the [^^Lethal Hits^^] and [^^Sustained Hits 1^^]] abilities.\n7+: Each time a model in this unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+.",
+                    "description": "At the start of the battle round, if your **^^Warlord^^** is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round. At the end of the battle round, if the number of enemy units destroyed this battle round is greater than or equal to your pledge, you gain a number of Pact points equal to your pledge. Otherwise, you do not gain any Pact points this battle round and your **^^Warlord^^** model suffers D3 mortal wounds.\n\n**^^Emperor's Children^^** units from your army gain a bonus depending on how many Pact points you have gained during the battle, as shown below (these are all cumulative).\n\n1+: Each time a model in this unit makes an attack, re-roll a Hit roll of 1.\n3+: Each time a model in this unit makes an attack, re-roll a Wound roll of 1.\n5+: Melee weapons equipped by models in this unit have the [^^Lethal Hits^^] and [^^Sustained Hits 1^^] abilities.\n7+: Each time a model in this unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Martial Perfection (1 CP)",
+                    "id": "eff6-8148-4b40-589a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN unit not yet selected to fight."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Re-roll its hit rolls for the phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Unbound Arrogance (1 CP)",
+                    "id": "6404-e04b-9b21-5d33",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Your Shooting phase or Fight phase, immediately after a friendly EMPEROR'S CHILDREN unit destroys an enemy unit."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "That EMPEROR'S CHILDREN unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Increase the current pledge by 1."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "Once per battle round. FAQ: permitted even if the WARLORD is off the battlefield, increasing the pledge from 0 to 1."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Unshakeable Opponents (1 CP)",
+                    "id": "5c38-f19e-e5ac-50d1",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Command phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Until turn end, its attacks may ignore any or all BS, WS, hit-roll and wound-roll modifiers."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Embrace The Pain (1 CP)",
+                    "id": "fced-c44d-57ba-58e6",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Beginning of Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN INFANTRY unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "For the phase, enemy models engaged with it must direct their attacks against it when selecting targets."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Protection Of The Dark Prince (1 CP)",
+                    "id": "3433-5a7f-2f0d-5ba5",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Any phase, immediately after an attack or mortal wound is allocated to a friendly EMPEROR'S CHILDREN model."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "That model's unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "The unit gains Feel No Pain 6+ for the phase, improved to 4+ against mortal wounds."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Armour Of Abhorrence (1 CP)",
+                    "id": "95b7-a90f-d1f5-5bcd",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Opponent's Shooting phase or Fight phase, after enemy target selection."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One targeted friendly EMPEROR'S CHILDREN unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Worsen incoming AP by 1 until that attacking unit finishes resolving its attacks."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -18865,10 +19941,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Mercurial Host",
+                    "id": "1d73-73ef-cfaf-59b0",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Reconnaissance."
+                  },
+                  {
                     "name": "Quicksilver Grace",
                     "id": "f70e-ecaa-833d-bbb7",
                     "description": "You can re-roll Advance rolls made for **^^Emperor's Children^^** units from your army.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Combat Stimms (2 CP)",
+                    "id": "3d06-8c81-6ee0-5375",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Fight phase, immediately after enemy target selection."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One targeted friendly EMPEROR'S CHILDREN INFANTRY unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Until phase end, incoming attacks suffer -1 to wound."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Violent Excess (1 CP)",
+                    "id": "1846-26be-f8d2-5fa5",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN unit not yet chosen to fight."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Its melee weapons gain [SUSTAINED HITS 1] for the phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Honour The Prince (1 CP)",
+                    "id": "4843-1214-9f69-5e3a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Your Movement phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN INFANTRY unit not yet chosen to move."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "If it Advances this phase, replace the Advance roll with a fixed +6\" to M until phase end."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Capricious Reactions (1 CP)",
+                    "id": "326d-baf0-1291-5d10",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Opponent's Shooting phase, immediately after selection of targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One targeted friendly EMPEROR'S CHILDREN unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Incoming attacks suffer -1 to hit for the remainder of the phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Cruel Raiders (1 CP)",
+                    "id": "343f-8a5f-8e9f-5100",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "End of opponent's Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN unit wholly within 9\" of a battlefield edge and not within 3\" horizontally of any enemy."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Put the unit into Strategic Reserves."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Dark Vigour (1 CP)",
+                    "id": "8d92-09ff-4bf7-5da5",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Opponent's Movement phase, immediately after an enemy Normal, Advance or Fall Back move finishes."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN unit within 8\" of that enemy, excluding BEASTS and VEHICLES."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "It can make a Normal move up to 6\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -18956,10 +20274,258 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Carnival of Excess",
+                    "id": "4c1c-eb20-8210-5374",
+                    "hidden": false,
+                    "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Disruption, Priority Assets."
+                  },
+                  {
                     "name": "Daemonic Empowerment",
                     "id": "079a-b3a3-72ce-f4de",
-                    "description": "- While an ^^**Emperor's Children^^** unit from your army is within 6\" of one or more friendly ^^**Legions of Excess**^^ units, it is Empowered.\n- While a ^^**Legions of Excess**^^ unit from your army is within 6\" of one or more friendly  ^^**Emperor's Children^^** units, it is Empowered.\n\nWhile a unit from your army is Empowered, weapons equipped by models in that unit have the [^^Sustained Hits 1^^] ability. If such a weapon already has that ability, each time an attack is made with that weapon, an unmodified Hit roll of 5+ scores a Critical Hit.",
+                    "description": "A friendly EMPEROR'S CHILDREN unit is Empowered if within 6\" of a friendly LEGIONS OF EXCESS unit, and vice versa. Empowered units' weapons gain [SUSTAINED HITS 1]. If the weapon already has SUSTAINED HITS, its unmodified hit rolls of 5+ are Critical Hits (FAQ: this applies to any existing SUSTAINED HITS value, including 3).",
                     "hidden": false
+                  },
+                  {
+                    "name": "Legions of Excess",
+                    "id": "363f-bef4-faf2-5622",
+                    "hidden": false,
+                    "description": "This detachment permits LEGIONS OF EXCESS units despite their different faction keyword. Total permitted daemon points: 500 in Incursion, 1000 in Strike Force and 1500 in Onslaught. No LEGIONS OF EXCESS model may be your WARLORD."
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Uncanny Reactions (1 CP)",
+                    "id": "45b4-511c-64d6-5312",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Enemy Shooting phase, after target selection."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly SLAANESH unit targeted by the shooting unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Incoming attacks suffer -1 to hit for the phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Sycophantic Surge (1 CP)",
+                    "id": "ab36-b081-fe87-5570",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Your Charge phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly LEGIONS OF EXCESS unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "May charge after Advancing or Falling Back this turn, but must include an enemy engaged by friendly EMPEROR'S CHILDREN among its charge targets."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Sustained By Agony (1 CP)",
+                    "id": "8ddf-bb96-6862-5e5d",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Fight phase, immediately after a friendly EMPEROR'S CHILDREN unit destroys an enemy unit."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "The friendly EMPEROR'S CHILDREN unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Choose a friendly LEGIONS OF EXCESS unit within 6\". Heal one model by up to 3 wounds, or restore up to D3+3 destroyed models if it is Daemonettes instead."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Violent Crescendo (2 CP)",
+                    "id": "9e2c-7f9f-e78f-5d01",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "Friendly SLAANESH BEAST, INFANTRY or MOUNTED unit not yet chosen to fight."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "For the phase, Pile-in and Consolidation distance increases from 3\" to 6\". Models may disregard the nearest-model condition if they finish as close as possible to the nearest enemy unit."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ecstatic Slaughter (1 CP)",
+                    "id": "9369-0049-87f6-50e4",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Fight phase, immediately after friendly LEGIONS OF EXCESS destroy an enemy unit."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "That LEGIONS OF EXCESS unit and one friendly unengaged EMPEROR'S CHILDREN unit within 6\"."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "The EMPEROR'S CHILDREN unit may declare a charge. If it already fought, it cannot fight a second time."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Dark Apparitions (2 CP)",
+                    "id": "8962-f634-2f6f-5822",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "End of opponent's Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly unengaged Daemonettes unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Place it in Strategic Reserves. If it returns via Deep Strike in your next Reinforcements step, it may arrive more than 6\" horizontally from enemies instead of more than 8\", if wholly within 8\" of friendly EMPEROR'S CHILDREN."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -19028,6 +20594,12 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Court of the Phoenician",
+                    "id": "e3a3-467b-803d-5a91",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+                  },
+                  {
                     "name": "Sensational Performance",
                     "id": "b26d-f768-30b7-9556",
                     "description": "^^**Emperor’s Children^^** units from your army have the following ability: \n**Sensational Performance**: Each time this unit is selected to fight, if this unit made a Charge move this turn, it can use this ability. If it does, until the end of the phase: \n- This unit cannot target a unit it was within Engagement Range of at the start of the turn. \n- This unit cannot target a unit that was the target of another unit’s attack this phase. \n- Improve the Strength and Armour Penetration characteristics of this unit’s melee weapons by 1.",
@@ -19038,6 +20610,242 @@
                     "id": "9a13-8599-a4b7-272f",
                     "description": "Once per battle round, when you target a ^^**Fulgrim^^** unit from your army with the Sinuous Breach or Prideful Superiority Stratagem, you can reduce the CP cost of that use of that Stratagem by 1CP.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Close-Quarters Excruciation (1 CP)",
+                    "id": "022d-13ed-e022-5987",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN unit not yet chosen to shoot."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "For the phase, its EMPEROR'S CHILDREN models' attacks against eligible targets within 12\" gain +1 S and improve AP by 1."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Sinuous Breach (1 CP)",
+                    "id": "570c-bdf9-93ec-523f",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Your Movement or Charge phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN DAEMON unit not yet selected to move or charge in that phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "For this phase, its Normal, Advance and Charge moves may cross terrain horizontally."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Prideful Superiority (2 CP)",
+                    "id": "f469-b169-eba9-5458",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN unit not yet selected to fight."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "For the phase, re-roll hit and wound rolls against CHARACTER units."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Contemptuous Disregard (1 CP)",
+                    "id": "ec79-0edb-3480-5296",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Opponent's Shooting phase or Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Until phase end, incoming attacks with S exceeding the unit's T suffer -1 to wound."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Euphoric Inspiration (1 CP)",
+                    "id": "7df5-c3ec-76ba-5b34",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Your Charge phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN DAEMON unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Re-roll charge rolls for friendly EMPEROR'S CHILDREN units within 6\" for this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Catalytic Stimulus (1 CP)",
+                    "id": "ee12-b7c3-5a3d-50bf",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Opponent's Shooting phase, immediately after an enemy unit shoots."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN unit that lost wounds to those attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "It may make a surge move of up to D6\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -19106,10 +20914,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Elegant Brutes",
+                    "id": "d194-97d7-9df8-525e",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Take and Hold."
+                  },
+                  {
                     "name": "Eager to Kill",
                     "id": "a036-6dda-95b7-e7ec",
                     "description": "When a friendly **EMPEROR’S CHILDREN TERMINATOR** unit is set up, that unit has +1 to **charge rolls** until the end of the turn.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Psychedelic Soulflame (1 CP)",
+                    "id": "06ae-2fb1-8ff7-5574",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Your Shooting phase or Fight phase, when a friendly EMPEROR'S CHILDREN TERMINATOR unit is chosen to attack."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "That TERMINATOR unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Its attacks gain +2 S."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Warp Plunge (1 CP)",
+                    "id": "b22a-aeb9-6fe6-5ad4",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "End of opponent's Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly unengaged EMPEROR'S CHILDREN TERMINATOR unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Move the unit into Strategic Reserves."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Delight In Agony (1 CP)",
+                    "id": "c8fd-2408-25ba-55d5",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Opponent's Shooting phase or Fight phase, when an enemy targets a friendly EMPEROR'S CHILDREN TERMINATOR unit."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "That TERMINATOR unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Incoming attacks with S higher than the unit's T take -1 to wound."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -19178,10 +21111,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Frenzied Host",
+                    "id": "9aaf-bcd0-6c3f-5e81",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+                  },
+                  {
                     "name": "Frantic Focus",
                     "id": "f9b1-917a-e199-5a16",
                     "description": "When a friendly EMPEROR’S CHILDREN BATTLELINE unit is selected to make an advance/fall‑back move, that unit's BATTLELINE models' attacks have [SUSTAINED HITS 1] until the end of the turn.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Absolute Sensory Overload (1 CP)",
+                    "id": "0922-415a-8b0e-5968",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Your Shooting phase, when a friendly EMPEROR'S CHILDREN BATTLELINE unit is chosen to shoot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "That BATTLELINE unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Those shots do not stop the unit being hidden."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Agonised Cacophony (1 CP)",
+                    "id": "1370-a0d5-5d7a-54c8",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Beginning of your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "One friendly EMPEROR'S CHILDREN BATTLELINE unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Choose a visible enemy unit within 12\"; increase that enemy's detection range by 6\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Possessive Mania (1 CP)",
+                    "id": "26ca-21ec-0a62-5233",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Opponent's Shooting phase or Fight phase, when an enemy targets a friendly EMPEROR'S CHILDREN BATTLELINE unit within objective range."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "That BATTLELINE unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Worsen incoming AP by 1 until the attacking enemy unit finishes its attacks."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -19250,10 +21308,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Spectacle of Slaughter",
+                    "id": "86d2-f3eb-77a5-5c74",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Disruption."
+                  },
+                  {
                     "name": "Entitled to Victory",
                     "id": "44e2-0378-2a0c-48c1",
                     "description": "Friendly **FLAWLESS BLADES** units have **Fights First**.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Intoxicated By Triumph (1 CP)",
+                    "id": "e9f5-64ff-fd96-5efa",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Opponent's Movement phase, when an enemy previously engaged with friendly FLAWLESS BLADES finishes Falling Back and those FLAWLESS BLADES are unengaged."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "That FLAWLESS BLADES unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Make a Normal move of up to D3+3\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Honour Is For Fools (1 CP)",
+                    "id": "1203-b6ff-70e4-5b7a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Fight phase, when friendly FLAWLESS BLADES are chosen to fight."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "That FLAWLESS BLADES unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "Its melee attacks gain [PRECISION]."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Single-Minded Strike (1 CP)",
+                    "id": "d268-f1fb-e6fc-5353",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a431-a539-8e11-55bc",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "72a9-b129-997c-5cd2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e251-f65b-7e25-5be8",
+                        "$text": "Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "165a-32f1-d6e6-5c2a",
+                        "$text": "Your Charge phase, when friendly FLAWLESS BLADES begin a charge move."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "e96d-a13a-ebe2-5dea",
+                        "$text": "That FLAWLESS BLADES unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "247f-32cb-e849-5156",
+                        "$text": "It may move through other models except MONSTER or VEHICLE models."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "1e1a-6ef7-0d9d-56dd",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               }
@@ -19331,6 +21514,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "d9a9-1282-076e-579b"
+          },
+          {
+            "name": "Summoned",
+            "id": "7967-957b-d9f5-5ff7",
+            "hidden": false,
+            "primary": false,
+            "targetId": "38a2-f283-606d-7a37"
           }
         ],
         "constraints": [
@@ -19408,6 +21598,13 @@
             "id": "b804-c115-8ec4-8078",
             "hidden": false,
             "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule"
+          },
+          {
+            "name": "Pact of Excess",
+            "id": "ec78-0d1b-aca7-5af8",
+            "hidden": false,
+            "targetId": "2412-56a6-8492-589a",
             "type": "rule"
           }
         ],
@@ -20072,6 +22269,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "7804-4d2f-c192-0621"
+          },
+          {
+            "name": "Summoned",
+            "id": "3380-6045-c4d8-5318",
+            "hidden": false,
+            "primary": false,
+            "targetId": "38a2-f283-606d-7a37"
           }
         ],
         "constraints": [
@@ -20169,6 +22373,13 @@
             "hidden": false,
             "targetId": "80ea-c6e-ee51-da61",
             "type": "profile"
+          },
+          {
+            "name": "Pact of Excess",
+            "id": "ffef-1e0d-7c96-5219",
+            "hidden": false,
+            "targetId": "2412-56a6-8492-589a",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -20976,7 +23187,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -21027,6 +23238,13 @@
             "id": "fc22-54df-e539-41d9",
             "hidden": false,
             "targetId": "24-c886-e8ba-5a89",
+            "type": "rule"
+          },
+          {
+            "name": "Pact of Excess",
+            "id": "45a5-71e7-2647-5609",
+            "hidden": false,
+            "targetId": "2412-56a6-8492-589a",
             "type": "rule"
           }
         ],
@@ -21634,13 +23852,20 @@
             "hidden": false,
             "targetId": "7cb5-dd6b-dd87-ad3b",
             "type": "rule"
+          },
+          {
+            "name": "Pact of Excess",
+            "id": "72cf-47d8-c83b-5619",
+            "hidden": false,
+            "targetId": "2412-56a6-8492-589a",
+            "type": "rule"
           }
         ],
         "modifiers": [
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 190,
+            "value": 180,
             "conditions": [
               {
                 "childId": "model",
@@ -22218,6 +24443,13 @@
                 "value": "9\""
               }
             ]
+          },
+          {
+            "name": "Pact of Excess",
+            "id": "13ac-c568-8e8d-5844",
+            "hidden": false,
+            "targetId": "2412-56a6-8492-589a",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -28079,7 +30311,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 15
+            "value": 10
           },
           {
             "name": "Crusade Points",
@@ -28815,7 +31047,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "You can target this unit with the **Heroic Intervention stratagem**, regardless of any other uses of that stratagem this phase. If you do: \n- That use is -1 CP. \n- That use does not prevent any uses of that **stratagem** on other units this phase.",
+                    "$text": "EMPEROR'S CHILDREN model only. Heroic Intervention may target this unit even if that Stratagem was already used in this phase. Reduce the cost by 1 CP; this use does not stop other units from using it in the same phase.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -29322,7 +31554,7 @@
             ]
           },
           {
-            "name": "Sublime Presence",
+            "name": "Sublime Prescience",
             "id": "336d-3ff2-42d5-e7d0",
             "comment": "Rapid Evisceration",
             "hidden": false,
@@ -29448,7 +31680,7 @@
             ],
             "profiles": [
               {
-                "name": "Sublime Presence",
+                "name": "Sublime Prescience",
                 "id": "fc4e-4bea-0098-fee2",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -31023,7 +33255,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "When you target this unit with the **Heroic Intervention stratagem**, that use is -1 CP.",
+                    "$text": "EMPEROR'S CHILDREN model only. Heroic Intervention costs 1 CP less when this unit is targeted.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -40780,6 +43012,38 @@
                 ]
               }
             ]
+          }
+        ]
+      }
+    ],
+    "profileTypes": [
+      {
+        "name": "Stratagems",
+        "id": "a431-a539-8e11-55bc",
+        "characteristicTypes": [
+          {
+            "name": "CP",
+            "id": "72a9-b129-997c-5cd2"
+          },
+          {
+            "name": "Type",
+            "id": "e251-f65b-7e25-5be8"
+          },
+          {
+            "name": "When",
+            "id": "165a-32f1-d6e6-5c2a"
+          },
+          {
+            "name": "Target",
+            "id": "e96d-a13a-ebe2-5dea"
+          },
+          {
+            "name": "Effect",
+            "id": "247f-32cb-e849-5156"
+          },
+          {
+            "name": "Restrictions / FAQ",
+            "id": "1e1a-6ef7-0d9d-56dd"
           }
         ]
       }
