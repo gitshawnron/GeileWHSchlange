@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 6,
+    "revision": 7,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1317,6 +1317,36 @@
             "id": "a909-ec3d-cdd5-a5ba"
           }
         ]
+      },
+      {
+        "name": "Stratagems",
+        "id": "f6b2-b28e-ea80-5862",
+        "characteristicTypes": [
+          {
+            "name": "CP",
+            "id": "ab13-c2ac-b8f4-59c0"
+          },
+          {
+            "name": "Type",
+            "id": "f8d4-996a-d953-5e5c"
+          },
+          {
+            "name": "When",
+            "id": "5710-aa12-3542-532f"
+          },
+          {
+            "name": "Target",
+            "id": "dcf4-10f9-04d1-5238"
+          },
+          {
+            "name": "Effect",
+            "id": "8d4b-78ab-5937-5b35"
+          },
+          {
+            "name": "Restrictions / FAQ",
+            "id": "192f-eece-c79f-5782"
+          }
+        ]
       }
     ],
     "rules": [
@@ -1448,7 +1478,7 @@
         ]
       },
       {
-        "name": "War Leader",
+        "name": "Tactical Leader",
         "id": "f42-3984-7ed8-157",
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
@@ -1456,7 +1486,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+            "$text": "Once per battle round per army, using a Core Stratagem targeting this unit costs 1 CP less.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -1569,7 +1599,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "In your Shooting phase, this unit can select one **visible** enemy unit within 12\". That enemy unit is **prey‑marked**:\n- While a unit is **prey‑marked**, that unit has +3\" **detection range**.",
+            "$text": "In your Shooting phase, pick one visible enemy within 24\": it becomes prey-marked, increasing its detection range by 3\".",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -1584,7 +1614,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "When a friendly **KROOT/VESPID STINGWINGS** unit within 6\" of this unit has shot, those attacks do not prevent that unit from being **hidden**.",
+            "$text": "When friendly Kroot/Vespid within 9\" finish shooting, their attacks do not prevent them from being hidden.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -1596,6 +1626,12 @@
         "id": "1a7a-a079-15fb-f3d9",
         "description": "Units from your army with the For the Greater Good ability lose that ability and **^^T'au Empire^^** units from your army gain this one.\n\nEach time a model in this unit makes a ranged attack, it can ignore other models in this unit for the purposes of determining visibility. In addition, this unit is eligible to perform the Set Overwatch Tactical Manoeuvre in a turn in which it Advanced or Fell Back.",
         "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "45a0-abfd-c2b2-57f2",
+        "hidden": false,
+        "description": "At the beginning of each battle round, gain 1 CP if a model with this ability is your WARLORD."
       }
     ],
     "sharedSelectionEntries": [
@@ -1983,6 +2019,13 @@
             "id": "2a80-4ea2-fc93-5757",
             "hidden": false,
             "targetId": "eeb6-c42-48f7-cc21",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "468d-0c04-a6fb-5c53",
+            "hidden": false,
+            "targetId": "45a0-abfd-c2b2-57f2",
             "type": "rule"
           }
         ],
@@ -2670,6 +2713,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "3e66-8cd4-f79d-51a1",
+            "hidden": false,
+            "targetId": "45a0-abfd-c2b2-57f2",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -2846,7 +2896,7 @@
             ]
           },
           {
-            "name": "Puretide's Teachings",
+            "name": "Tactical Leader",
             "id": "49a3-e55-9ec9-32fd",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -2854,7 +2904,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+                "$text": "Once per battle round per army, using a Core Stratagem targeting this unit costs 1 CP less.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -4544,6 +4594,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "b912-af89-ed18-5c67",
+            "hidden": false,
+            "targetId": "45a0-abfd-c2b2-57f2",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -5586,6 +5643,13 @@
             "hidden": false,
             "targetId": "fc8a-8c24-bae9-cc1c",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "155d-77b1-adf7-592e",
+            "hidden": false,
+            "targetId": "45a0-abfd-c2b2-57f2",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -6587,7 +6651,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 50
+            "value": 40
           }
         ],
         "entryLinks": [
@@ -7304,7 +7368,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 50
+            "value": 40
           }
         ],
         "entryLinks": [
@@ -7796,7 +7860,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Command phase, roll one D6: on a 4+, you gain 1CP.",
+                "$text": "In your Command phase, roll one D6: on a 4+, you gain 1CP.\nFAQ: May also be used while embarked in a transport.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -10427,7 +10491,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -13244,6 +13308,23 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 20
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "e338-111e-d0c6-b687",
+            "conditions": [
+              {
+                "childId": "452e-5b5b-cdbc-c94a",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
               }
             ]
           }
@@ -20384,6 +20465,32 @@
             "hidden": false,
             "targetId": "4640-43e7-30b-215a",
             "type": "rule"
+          },
+          {
+            "name": "Localised Stealth Projectors (Aura)",
+            "id": "8135-74d8-7680-55d0",
+            "hidden": false,
+            "targetId": "b2d8-1aa1-f125-d1ff",
+            "type": "profile",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "97bc-1349-fb9d-c04f",
+                    "childName": "Auxiliary Cadre",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -26960,7 +27067,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 190
+            "value": 180
           },
           {
             "name": "Crusade Points",
@@ -30938,6 +31045,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "4814-7b6d-aea6-4228"
+          },
+          {
+            "name": "Frame",
+            "id": "e5cd-c606-f0ed-58ce",
+            "hidden": false,
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           }
         ],
         "constraints": [
@@ -31810,6 +31924,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "4814-7b6d-aea6-4228"
+          },
+          {
+            "name": "Frame",
+            "id": "354f-5ff8-6c5d-538e",
+            "hidden": false,
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           }
         ],
         "constraints": [
@@ -32744,6 +32865,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "4814-7b6d-aea6-4228"
+          },
+          {
+            "name": "Frame",
+            "id": "019d-243b-5d3a-507e",
+            "hidden": false,
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           }
         ],
         "constraints": [
@@ -33706,7 +33834,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 375
+            "value": 360
           },
           {
             "name": "Crusade Points",
@@ -57274,7 +57402,7 @@
             ]
           },
           {
-            "name": "War Leader",
+            "name": "Tactical Leader",
             "id": "b7a2-94c8-3f5a-4fd1",
             "hidden": false,
             "targetId": "f42-3984-7ed8-157",
@@ -59385,7 +59513,7 @@
                       },
                       {
                         "name": "S",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
                       {
@@ -66307,7 +66435,7 @@
             "type": "rule"
           },
           {
-            "name": "War Leader",
+            "name": "Tactical Leader",
             "id": "c1ef-d763-1569-51ea",
             "hidden": false,
             "targetId": "f42-3984-7ed8-157",
@@ -66924,7 +67052,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 240
+            "value": 250
           },
           {
             "name": "Crusade Points",
@@ -72638,7 +72766,7 @@
                       },
                       {
                         "name": "BS",
-                        "$text": "5+",
+                        "$text": "4+",
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
@@ -72833,10 +72961,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Kauyon",
+                "id": "5408-a53b-0c21-59fe",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Reconnaissance."
+              },
+              {
                 "name": "Patient Hunter",
                 "id": "317c-3f1d-9993-b610",
                 "description": "During the third, fourth and fifth battle rounds, ranged weapons equipped by **T’AU EMPIRE** models from your army have the **[SUSTAINED HITS 1]** ability. During the third, fourth and fifth battle rounds, while a unit is a Guided unit (see For the Greater Good), each time a ranged attack is made by a model in that unit that targets a Spotted unit, you can ignore any or all modifiers to that attack’s Ballistic skill characteristics and/or all modifiers to the Hit roll.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Wall Of Mirrors (1 CP)",
+                "id": "ad84-4f52-626a-5b80",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "End of enemy Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 Stealth, Ghostkeel or Commander Shadowsun unit (friendly)."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Remove from battlefield into Strategic Reserves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "You cannot target a unit that is engaged with at least one enemy units."
+                  }
+                ]
+              },
+              {
+                "name": "Coordinate To Engage (1 CP)",
+                "id": "c6e5-0457-3e08-59bd",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 T'AU EMPIRE unit (friendly) that has just been selected as an Observer unit (see For the Greater Good)."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Ranged attacks against own Spotted unit gain +1 BS; gain Ignores Cover if Markerlight, this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Point-Blank Ambush (1 CP)",
+                "id": "6c20-8fb5-fad2-5a83",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 T'AU EMPIRE unit (friendly) that has not been selected to shoot this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Ranged attacks against enemies within 9\" improve AP by 1 this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "You cannot use this Stratagem during the first or second battle rounds."
+                  }
+                ]
+              },
+              {
+                "name": "A Tempting Trap (1 CP)",
+                "id": "da4f-a72f-aa02-5eff",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 T'AU EMPIRE unit (friendly) that has not been selected to shoot this phase. The first time you use this Stratagem, you must also select one objective marker that is not in enemy deployment zone; until end of the battle, this becomes your Trap objective marker."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "+1 wound against enemies on the Trap objective this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "You cannot use this Stratagem during the first or second battle rounds."
+                  }
+                ]
+              },
+              {
+                "name": "Photon Grenades (1 CP)",
+                "id": "b0aa-f403-f7b7-5dba",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Enemy charge phase, after an enemy unit has selected its charge target."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 T'AU EMPIRE GRENADES unit (friendly) that was selected as one of the targets of that charge."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Charging enemy immediately tests battle-shock and suffers -1 charge rolls for phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "You cannot target a unit that is engaged with at least one enemy units."
+                  }
+                ]
+              },
+              {
+                "name": "Combat Embarkation (1 CP)",
+                "id": "68c4-912e-68dd-5be0",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Enemy Charge phase, after an enemy unit has declared a charge."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 T'au Empire Infantry unit (friendly) that was selected as one of the targets of that charge, and 1 friendly Transport."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Embark in selected transport; enemy can choose new charge targets."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "Every model in your T'AU EMPIRE INFANTRY unit must be within 3\" of that TRANSPORT and there must be sufficient transport capacity to embark the entire unit."
+                  }
+                ]
               }
             ]
           },
@@ -72967,10 +73337,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Mont'ka",
+                "id": "5304-1b27-1d52-5606",
+                "hidden": false,
+                "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Priority Assets, Take and Hold."
+              },
+              {
                 "name": "Killing Blow",
                 "id": "f9d3-b36b-e093-4fb4",
                 "description": "During the first, second and third battle rounds, ranged weapons equipped by **T’AU EMPIRE** models from your army have the **[ASSAULT]** ability. During the first, second and third battle rounds, while a unit is a Guided unit (see For the Greater Good), its ranged weapons have the **[LETHAL HITS]** ability.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Combat Debarkation (1 CP)",
+                "id": "acc4-27d2-3c94-5294",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 T'au Empire Infantry unit (friendly) that disembarked from a TRANSPORT this turn."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Reroll wounds against closest enemy this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Focused Fire (1 CP)",
+                "id": "f40e-1aa2-ba68-583f",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Start of your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "Two T'AU EMPIRE units (friendly) that have not been selected to shoot this phase, and one enemy unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Both units can attack only selected eligible enemy and improve AP by 1 this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "You cannot use this Stratagem during the fourth or fifth battle rounds."
+                  }
+                ]
+              },
+              {
+                "name": "Aggressive Mobility (1 CP)",
+                "id": "830c-16b3-463d-5166",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 T'AU EMPIRE unit (friendly) that has not been selected to move this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Advance adds 6\" instead of rolling this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Pinpoint Counter-Offensive (1 CP)",
+                "id": "05a9-05ec-897a-54d3",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Any phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 T'AU EMPIRE unit (excluding Kroot units) (friendly) that was just destroyed. You can use this Stratagem on the unit even though it was just destroyed."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Friendly non-Kroot T'au reroll hits against unit that destroyed your unit for rest of battle."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Pulse Onslaught (2 CP)",
+                "id": "9faa-e0d3-d4c5-5d08",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 T'au Empire Infantry unit (excluding Kroot units) (friendly) that has just shot, and one enemy unit (excluding MONSTERS and VEHICLES ) hit by at least one of those attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Enemy shaken until end of its next turn: -2\" M and -2 advance/charge rolls."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Counterfire Defence Systems (2 CP)",
+                "id": "9a77-d4af-a15e-5514",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Enemy Shooting phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 T'AU EMPIRE unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Incoming damage -1 this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -73092,10 +73704,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Retaliation Cadre",
+                "id": "8f30-0361-f351-5fb7",
+                "hidden": false,
+                "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Purge the Foe, Reconnaissance."
+              },
+              {
                 "name": "Bonded Heroes",
                 "id": "400b-c724-6710-76b1",
                 "description": "Each time a **T’AU EMPIRE BATTLESUIT** model from your army makes a ranged attack that targets a unit within 12\", improve the Strength characteristic of that attack by 1. If that attack targets a unit within 8\", improve the Armour Penetration characteristic of that attack by 1 as well.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "The Arro’Kon Protocol (1 CP)",
+                "id": "c0e8-480d-ee2a-5420",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 T'au Empire Battlesuit unit (friendly) that has not been selected to shoot this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Attacks gain Sustained Hits 1 against units of 6+ models, or Sustained Hits 2 against 11+, this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Fail-Safe Detonator (2 CP)",
+                "id": "0e35-7868-0e04-5906",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Any phase, after a T'au Empire Battlesuit model (friendly) is destroyed."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "That destroyed model's unit. You can use this Stratagem on the unit even if the unit was just destroyed."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Before removing model, choose Deadly Demise roll result 1 or 6; if no Deadly Demise, roll D6 per unit within 6\", 4+ deals D3 MW."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Grav-Inhibitor Field (1 CP)",
+                "id": "e1f1-ab04-7351-5d50",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Enemy Charge phase, after an enemy unit has declared a charge."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 T'au Empire Battlesuit unit (friendly) that was selected as a target of that charge."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Enemy tests battle-shock; roll D6 per enemy model, each 6 deals 1 MW."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "The Torchstar Gambit (1 CP)",
+                "id": "bd19-6ed6-8bd7-57a9",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 T'au Empire Battlesuit unit (friendly) that can FLY whose attacks have been resolved this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "If unengaged, make normal move; if moved, no charge this turn."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "The Shortened Blade (2 CP)",
+                "id": "d694-22ac-a97e-52dc",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 T'au Empire Battlesuit unit (friendly) that is arriving using the Deep Strike ability this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Set up more than 6\" horizontally from enemy models; no charge this turn."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "A unit targeted with this Stratagem is not eligible to declare a charge in the same turn."
+                  }
+                ]
+              },
+              {
+                "name": "Stimm Injectors (1 CP)",
+                "id": "56a4-cfcd-467f-5908",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 T'au Empire Battlesuit unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Feel No Pain 6+ this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -73203,6 +74057,12 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Kroot Hunting Pack",
+                "id": "cb85-c8cb-d552-554d",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Take and Hold."
+              },
+              {
                 "name": "Hunter's Instincts",
                 "id": "4129-703-44-c6c",
                 "description": "Each time a **^^Kroot^^** model from your army makes an attack, add 1 to the Hit roll if the target of that attack is below its Starting Strength, and add 1 to the Wound roll as well if the target of that attack is Below Half-strength.",
@@ -73211,8 +74071,244 @@
               {
                 "name": "Skirmish Fighters",
                 "id": "67b0-9549-34a5-63e5",
-                "description": "**^^Kroot^^** models from your army have a 6+ invulnerable save against melee attacks and a 5+ invulnerable save against ranged attacks.",
+                "description": "**^^Kroot^^** models from your army have a 6+ invulnerable save against melee attacks and a 5+ invulnerable save against ranged attacks.\nKroot Carnivores gain Battleline. Unique AUXILIARIES tag.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "A Trap Well Laid (1 CP)",
+                "id": "f3c6-cf49-5a10-5727",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Your Shooting phase or the Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 Kroot unit (friendly) that has not been selected to shoot or fight this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Pick enemy hit after attacks resolve; friendly unshocked Kroot improve AP by 1 against it this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Join The Hunt (2 CP)",
+                "id": "9d3f-6c2f-227b-577d",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Any phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 Kroot Infantry or Kroot Hounds unit (friendly) that was just destroyed. You can use this Stratagem on the unit even though it was just destroyed."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Replace destroyed unit with identical unit at starting strength in Strategic Reserves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "This Stratagem cannot be used to return destroyed Character units to Attached units. You can only use this Stratagem once per battle."
+                  }
+                ]
+              },
+              {
+                "name": "Hidden Hunters (1 CP)",
+                "id": "210a-5fd4-ade1-5dd1",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Enemy Shooting phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 Kroot unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Ranged attackers must be within 18\" of target this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "FAQ: If no eligible target remains, Krootox Riders cannot use Kroot Packmates."
+                  }
+                ]
+              },
+              {
+                "name": "Guerrilla Warriors (1 CP)",
+                "id": "08bf-a131-a306-56c5",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Your Movement phase, after a Kroot unit (friendly) Falls Back."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "That KROOT unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Unit may shoot and charge until turn end."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "The Grisly Feast (1 CP)",
+                "id": "bf1c-bec7-64fd-5dd6",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 Kroot unit (friendly) that destroyed at least one enemy units this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Each enemy within 6\" tests battle-shock in next enemy Command phase, at -1 if below half strength; no other tests that phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Emp Grenades (1 CP)",
+                "id": "e5a3-08f3-e171-5cf8",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Enemy Shooting phase or the Fight phase, after an enemy VEHICLE unit is selected to shoot or fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 Kroot Grenades unit (friendly) within 8\" of that enemy VEHICLE unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Enemy Vehicle weapons' WS and BS worsen by 1 this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -73337,10 +74433,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Auxiliary Cadre",
+                "id": "14aa-e6ee-7de6-57f9",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Disruption."
+              },
+              {
                 "name": "Integrated Command Structure",
                 "id": "eb32-1926-a607-c01c",
-                "description": "Friendly **KROOT/VESPID STINGWINGS** units have the Harnessed Alien Instincts ability.\n\nFriendly **GHOSTKEEL BATTLESUIT/STEALTH BATTLESUITS** units have the Localised Stealth Projectors (Aura) ability\n\nThis **detachment** has the **AUXILIARIES** tag and cannot be taken with another **AUXILIARIES detachment**.",
+                "description": "Kroot and Vespid gain Harnessed Alien Instincts: in your Shooting phase choose a visible enemy within 24\", prey-marking it (+3\" detection range). Ghostkeel, Pathfinder and Stealth units gain Localised Stealth Projectors (Aura): nearby Kroot/Vespid within 9\" may shoot without losing hidden status. Unique AUXILIARIES tag.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Alien Expertise (1 CP)",
+                "id": "223e-af0b-bad2-5aa1",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Auxiliary Cadre Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Friendly Movement, after advancing"
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "That friendly Kroot/Vespid unit"
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Advance does not prevent charging."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Experimental Modifications (1 CP)",
+                "id": "7047-5484-248d-5204",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Auxiliary Cadre Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Friendly Shooting or either Fight phase, when selected to attack"
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "That friendly Kroot/Vespid unit"
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Attacks gain +1 S and improve AP by 1."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Guided By Unity (1 CP)",
+                "id": "76f6-dcf1-e21d-5a9b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Auxiliary Cadre Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Friendly Shooting, when selected to shoot"
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "That friendly T’au unit, excluding Kroot/Vespid"
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Ranged attacks against enemies within 9\" of friendly Kroot/Vespid gain Lethal Hits."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -73448,10 +74669,57 @@
             ],
             "rules": [
               {
-                "name": "Superior Craftmanship",
+                "name": "Force Disposition — Experimental Prototype Cadre",
+                "id": "7ed7-549f-fc53-5a96",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Priority Assets."
+              },
+              {
+                "name": "Superior Craftsmanship",
                 "id": "492b-52cc-f6f2-0d20",
                 "description": "Friendly **BATTLESUIT CHARACTER** units’ ranged attacks have +6\" **R**.\n\nThis **detachment** has the **BATTLESUIT** tag and cannot be taken with another **BATTLESUIT detachment**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Experimental Ammunition (1 CP)",
+                "id": "1929-bec3-b1b1-59cd",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Experimental Prototype Cadre Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Your Shooting phase, when a friendly BATTLESUIT CHARACTER unit is selected to shoot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "That BATTLESUIT CHARACTER unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Ranged +1 S; alternatively +1 S, improved AP by 1 and Hazardous."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -73675,10 +74943,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Advanced Acquisition Cadre",
+                "id": "68ac-f21d-48e4-529f",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+              },
+              {
                 "name": "Expert Fieldcraft",
                 "id": "8502-1f5c-bb6f-412c",
                 "description": "In your Shooting phase, when a friendly **PATHFINDER TEAM/STEALTH BATTLESUITS** unit is **selected to shoot**, those ranged attacks do not prevent your unit from being **hidden**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Marker Beacon (1 CP)",
+                "id": "c475-46d1-60ea-5288",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Advanced Acquisition Cadre Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "End of your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "1 friendly PATHFINDER TEAM/STEALTH BATTLESUITS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Secure one objective the unit controls."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Microdrone Support (1 CP)",
+                "id": "d499-e883-f91c-5a80",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Advanced Acquisition Cadre Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Your Shooting phase, when a friendly PATHFINDER TEAM/ STEALTH BATTLESUITS unit starts an action."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "That PATHFINDER TEAM/STEALTH BATTLESUITS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "Action does not prevent shooting."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Autoreactive Camouflage (1 CP)",
+                "id": "626d-b354-f8e3-5eaf",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "f6b2-b28e-ea80-5862",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "ab13-c2ac-b8f4-59c0",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "f8d4-996a-d953-5e5c",
+                    "$text": "Advanced Acquisition Cadre Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "5710-aa12-3542-532f",
+                    "$text": "Enemy Shooting phase, when an enemy unit targets a friendly PATHFINDER TEAM/ STEALTH BATTLESUITS unit, if that friendly unit is hidden."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "dcf4-10f9-04d1-5238",
+                    "$text": "That PATHFINDER TEAM/STEALTH BATTLESUITS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "8d4b-78ab-5937-5b35",
+                    "$text": "+1 Sv."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "192f-eece-c79f-5782",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           }

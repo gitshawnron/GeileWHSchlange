@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 28,
+    "revision": 29,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2518,6 +2518,36 @@
             "id": "a55f-e008-7f78-1890"
           }
         ]
+      },
+      {
+        "name": "Stratagems",
+        "id": "78cc-8c95-999f-5be8",
+        "characteristicTypes": [
+          {
+            "name": "CP",
+            "id": "9ca1-01af-53eb-5cf2"
+          },
+          {
+            "name": "Type",
+            "id": "aba3-b4cf-d5d5-5374"
+          },
+          {
+            "name": "When",
+            "id": "cba8-2ea1-fa72-5a33"
+          },
+          {
+            "name": "Target",
+            "id": "13c1-ab05-cf7b-5df4"
+          },
+          {
+            "name": "Effect",
+            "id": "3581-9e36-2f1a-51bf"
+          },
+          {
+            "name": "Restrictions / FAQ",
+            "id": "d3fa-cc05-7081-5bce"
+          }
+        ]
       }
     ],
     "sharedInfoGroups": [
@@ -2767,7 +2797,7 @@
         ]
       },
       {
-        "name": "My Will Be Done",
+        "name": "Tactical Leader",
         "id": "95f2-8c65-7342-354d",
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
@@ -2775,7 +2805,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+            "$text": "Once per battle round per army, using a Core Stratagem targeting this unit costs 1 CP less.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -2863,13 +2893,13 @@
       {
         "name": "Reanimation Protocols",
         "id": "a511-d9ca-17d0-42c5",
-        "description": "If your Army Faction is NECRONS, at the end of your Command phase, each friendly unit with this ability that is on the battlefield activates its Reanimation Protocols: \n- When a unit’s Reanimation Protocols activate, that unit heals D3 wounds.",
+        "description": "If NECRONS is your army faction, in your Command phase each friendly battlefield unit with this ability activates Reanimation Protocols, healing D3 wounds. FAQ: Warriors may also reroll the additional D3 granted by a Reanimator.",
         "hidden": false
       },
       {
         "name": "Annihilation Protocol",
         "id": "cb2f-c68b-f66e-93ae",
-        "description": "Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll. If one or more targets of that charge are Below Half-strength, add 1 to the charge roll as well.\nEach time a DESTROYER CULT unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack.",
+        "description": "Destroyer Cult and Flayed Ones can reroll charges, with +1 to the roll if any charge target is below half strength. Destroyer Cult ranged attacks improve AP by 1 against their closest eligible target. Nekrosor Ammentar gains Strategic Commander.",
         "hidden": false
       },
       {
@@ -2881,7 +2911,7 @@
       {
         "name": "Hyperphasing",
         "id": "bf08-bb20-d69d-1063",
-        "description": "At the end of your opponent's turn, you can select a number of NECRONS units from your army (excluding units that are within Engagement Range of one or more enemy units). The maximum number of units you can select depends on the battle size, as follows:\nIncursion - Up to 1 unit.\nStrike Force - Up to 2 units\nOnslaught - Up to 3 units\nOnce you have made your selection, remove those units from the battlefield and place them into Strategic Reserves.",
+        "description": "At enemy turn end, move up to 1/2/3 unengaged Necrons units at Incursion/Strike Force/Onslaught from battlefield into Strategic Reserves.",
         "hidden": false
       },
       {
@@ -2893,7 +2923,7 @@
       {
         "name": "Worthy Foes",
         "id": "a0f8-2836-4418-50a4",
-        "description": "In your Command phase, select one enemy unit. Until the start of your next Command phase, each time an NOBLE, LYCHGUARD or TRIARCH unit from your army makes an attack against that unit, add 1 to the Wound roll.",
+        "description": "Pick an enemy in your Command phase; Noble, Lychguard and Triarch attacks against it gain +1 to wound until your next Command phase begins.",
         "hidden": false
       },
       {
@@ -2911,14 +2941,20 @@
       {
         "name": "Cold Fervour",
         "id": "6033-8abb-9299-a5dc",
-        "description": "- Add 2 to the Strength characteristic of weapons equipped by ^^**Destroyer Cult^^** models from your army. \n- The first time each turn that a ^^**Destroyer Cult^^** unit from your army makes attacks that destroy a unit or cause it to become Below Half‑strength, after that unit has finished resolving its attacks, until the end of the turn, add 2 to the Strength characteristic of weapons equipped by friendly ^^**Necrons^^** models (excluding ^^**Destroyer Cult, Monster^^** and ^^**Titanic^^** models).",
+        "description": "Destroyer Cult weapons gain +2 S. The first time each turn a Destroyer Cult unit destroys an enemy or reduces it below half strength through attacks, other friendly Necrons (excluding Destroyer Cult, Monster and Titanic) gain +2 S on weapons after those attacks until turn end. Nekrosor Ammentar gains Strategic Commander.",
         "hidden": false
       },
       {
         "name": "Cosmic Distortion",
         "id": "9f16-c77e-568e-a88a",
-        "description": "^^**Necrons Monster^^** units from your army have the following ability: \n\nDistortion Fields (Aura): While an enemy unit is within 6\" of this unit, it is unravelling. While an enemy unit is unravelling, each time an attack targets that unit, improve the Armour Penetration characteristic of that attack by 1. \nAt the start of each phase, for each ^^**Necrons Monster^^** unit from your army, that unit can suffer 3 mortal wounds. If it does, until the end of the phase, the range of that unit’s Distortion Fields Aura ability is increased to 9\".\n\nRestrictions\n\nWhen mustering your army, each ^^**Necrons Monster^^** unit from your army has the relevant Necrodermal Binding ability shown on the right, and you must increase the points cost of each of those units by the amount shown in the Munitorum Field Manual. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
+        "description": "^^**Necrons Monster^^** units from your army have the following ability: \n\nDistortion Fields (Aura): While an enemy unit is within 6\" of this unit, it is unravelling. While an enemy unit is unravelling, each time an attack targets that unit, improve the Armour Penetration characteristic of that attack by 1. \nAt the start of each phase, for each ^^**Necrons Monster^^** unit from your army, that unit can suffer 3 mortal wounds. If it does, until the end of the phase, the range of that unit’s Distortion Fields Aura ability is increased to 9\".\n\nRestrictions\n\nWhen mustering your army, each ^^**Necrons Monster^^** unit from your army has the relevant Necrodermal Binding ability shown on the right, and you must increase the points cost of each of those units by the amount shown in the Munitorum Field Manual. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.\nIf taking multiple Transcendent C’tan, all must take Relativistic Tether.",
         "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "9e6f-61d6-f3fd-549e",
+        "hidden": false,
+        "description": "At the beginning of each battle round, gain 1 CP if a model with this ability is your WARLORD."
       }
     ],
     "sharedSelectionEntries": [
@@ -3129,6 +3165,250 @@
                     "targetId": "388f-814a-df25-c988",
                     "type": "rule"
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Force Disposition — Awakened Dynasty",
+                    "id": "419c-7490-71ee-53aa",
+                    "hidden": false,
+                    "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Take and Hold, Priority Assets."
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Protocol Of The Hungry Void (1 CP)",
+                    "id": "b069-b3a1-ecd9-5c08",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (friendly) that has not been selected to fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Melee S +1 this phase; if led by Necrons Character, improve AP by 1 (not cumulative with other AP improvements)."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Protocol Of The Conquering Tyrant (1 CP)",
+                    "id": "3651-8132-edd5-5586",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (friendly) that has not been selected to shoot this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Against targets within half range, reroll hit rolls of 1; full hit rerolls if led by Necrons Character, this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Protocol Of The Eternal Revenant (1 CP)",
+                    "id": "7225-08d1-5d0e-592a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Any phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS INFANTRY CHARACTER model (friendly) that was just destroyed. You can use this Stratagem on that model even though it was just destroyed."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "At phase end restore destroyed model near death location, unengaged, at half starting wounds as a separate unit of starting strength 1."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "Each model can only be targeted with this Stratagem once per battle."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Protocol Of The Undying Legions (1 CP)",
+                    "id": "f615-5f6a-e0b7-5675",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit has resolved its attacks."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (friendly) that had at least one of its models destroyed as a result of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Activate Reanimation Protocols for D3 wounds, or D3+1 with Necrons Character leading."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Protocol Of The Sudden Storm (1 CP)",
+                    "id": "f776-423e-daa4-5279",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Movement phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Ranged Assault until turn end; reroll advances this phase if led by Necrons Character."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Protocol Of The Vengeful Stars (2 CP)",
+                    "id": "d6a4-a253-039a-5ff2",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase, after an enemy unit destroys a NECRONS unit (friendly)."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS CHARACTER unit (friendly) that was within 6\" of that NECRONS unit when it was destroyed."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "After the triggering enemy finishes attacks, return fire exclusively at it if eligible."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  }
                 ]
               },
               {
@@ -3201,6 +3481,250 @@
                     "hidden": false,
                     "targetId": "cb2f-c68b-f66e-93ae",
                     "type": "rule"
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Force Disposition — Annihilation Legion",
+                    "id": "edbb-22c7-c804-5161",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Insanity’s Ire (1 CP)",
+                    "id": "9878-7aec-571a-5381",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase, when an enemy unit that targeted a friendly unengaged DESTROYER CULT/FLAYED ONES unit this phase has shot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "That DESTROYER CULT/FLAYED ONES unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Surge move up to D6\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Masks Of Death (1 CP)",
+                    "id": "4c99-ce8c-76c9-5439",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 DESTROYER CULT or FLAYED ONES unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Incoming attacks suffer -1 to hit this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Blood-Fuelled Cruelty (1 CP)",
+                    "id": "8202-cdf4-6d0a-58a5",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Movement phase, after an enemy unit ends a Fall Back move."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 DESTROYER CULT or FLAYED ONES unit (friendly) that started the phase engaged with the triggering enemy."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "D6: 2–5 deals D3 MW; 6 deals 3 MW to triggering enemy. Normal move ending as close to that enemy as possible."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Pitiless Hunters (1 CP)",
+                    "id": "c1ac-7b68-a619-5066",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 DESTROYER CULT or FLAYED ONES unit (friendly) that has not been selected to fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Pile-in and consolidate up to 6\" this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Murderous Reanimation (1 CP)",
+                    "id": "c757-b1cc-0b47-527d",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 DESTROYER CULT or FLAYED ONES unit (friendly) that has just destroyed an enemy unit, or just caused an enemy unit that was not Below Half-strength to become Below Half-strength."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Activate Reanimation Protocols."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "The Spoor Of Frailty (1 CP)",
+                    "id": "4249-d2bf-2c89-5374",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Shooting phase or the Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 DESTROYER CULT or FLAYED ONES unit (friendly) that has not been selected to shoot or fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "+1 hit against enemies below starting strength; also +1 wound below half strength this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -3280,6 +3804,250 @@
                     "targetId": "5aff-abb1-f06d-23a5",
                     "type": "rule"
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Force Disposition — Canoptek Court",
+                    "id": "90e3-8353-2dd1-5923",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Take and Hold."
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Cynosure Of Eradication (2 CP)",
+                    "id": "990d-4b24-fa3d-51c7",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "The start of your Shooting phase or start of the Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 CRYPTEK or CANOPTEK unit (friendly) that is wholly within your army's Power Matrix."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Cryptek/Canoptek models' weapons gain Devastating Wounds this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Curse Of The Cryptek (1 CP)",
+                    "id": "debe-11f5-4c29-5e42",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit has shot or fought."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 CRYPTEK model (friendly) that was destroyed by one of the attacking unit's attacks. You can use this Stratagem on that model even though it was just destroyed."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Friendly Canoptek attacks against triggering enemy gain +1 hit and wound for rest of battle."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Suboptimal Facade (1 CP)",
+                    "id": "0e22-10b7-95ac-57b7",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Charge phase, after an enemy unit has declared a charge."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 CANOPTEK unit (friendly) that was selected as a target of that charge and is wholly within your army's Power Matrix."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Activate Reanimation Protocols."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Countertemporal Shift (1 CP)",
+                    "id": "53d5-8189-8f49-553a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 CANOPTEK unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Ranged attackers must be within 18\" of target this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Solar Pulse (1 CP)",
+                    "id": "e90c-290a-113f-5958",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Start of your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 CRYPTEK model (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Choose objective within 18\" of Cryptek; friendly Necrons attacks against enemies on it gain Ignores Cover this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Reactive Subroutines (1 CP)",
+                    "id": "49f7-39a4-c917-5545",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Movement phase, after an enemy unit ends a Normal, Advance or Fall Back move."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 CANOPTEK unit (friendly) that is within 8\" of the triggering enemy."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Normal move up to 6\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "FAQ: Does not trigger Wraith Form."
+                      }
+                    ]
+                  }
                 ]
               },
               {
@@ -3352,6 +4120,250 @@
                     "hidden": false,
                     "targetId": "a0f8-2836-4418-50a4",
                     "type": "rule"
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Force Disposition — Obeisance Phalanx",
+                    "id": "11db-2e7b-14a2-56b1",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Disruption."
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Nanoassembly Protocols (1 CP)",
+                    "id": "a480-7d5f-dbaa-53ef",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS VEHICLE unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Incoming damage -1 this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Enslaved Artifice (1 CP)",
+                    "id": "24d9-7bdc-ed2a-546b",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Shooting phase or the Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (friendly) (excluding TITANIC units) that has not been selected to shoot or fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Unmodified hits of 5+ are critical this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Suffer No Rival (1 CP)",
+                    "id": "69fc-092a-dba2-54e7",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 LYCHGUARD or TRIARCH unit (friendly) that has not been selected to fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Melee weapons gain Precision this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Sentinels Of Eternity (1 CP)",
+                    "id": "e1b7-8f75-1788-5f11",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Fight phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 LYCHGUARD or TRIARCH PRAETORIANS unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "For each killed unfought model this phase, on 4+ fight after attacker finishes, then remove model."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Your Time Is Nigh (1 CP)",
+                    "id": "fbc1-e537-d150-580f",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Any phase, after enemy WARLORD is destroyed."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "Your NECRONS WARLORD ."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Enemy Leadership and battle-shock tests suffer -1 for remainder of battle."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Territorial Obsession (1 CP)",
+                    "id": "efb7-665f-7223-56cd",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Command phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 Lychguard or Triarch unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "+1 OC (Vehicles +3) until next friendly Command phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -3432,6 +4444,250 @@
                     "hidden": false,
                     "targetId": "bf08-bb20-d69d-1063",
                     "type": "rule"
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Force Disposition — Hypercrypt Legion",
+                    "id": "bcce-a827-b085-5b49",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Reconnaissance."
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Hyperphasic Recall (2 CP)",
+                    "id": "ca5f-492c-9815-5165",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit has shot or fought."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS INFANTRY unit (friendly) that had at least one of its models destroyed as a result of the attacking unit's attacks and 1 friendly MONOLITH model."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Reposition Infantry wholly within 6\" of Monolith, unengaged."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Reanimation Crypts (1 CP)",
+                    "id": "76b4-e50d-0d0d-51e1",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Command phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "Your NECRONS WARLORD ."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "All friendly Necrons in reserves activate Reanimation Protocols."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Cosmic Precision (1 CP)",
+                    "id": "b500-724b-7718-518a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Movement phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (friendly) (excluding MONSTER units) that is arriving using an ingress move this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Set up more than 6\" horizontally from enemy models; no charge this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "A unit targeted with this Stratagem is not eligible to declare a charge in the same turn."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Dimensional Corridor (2 CP)",
+                    "id": "b25a-1060-0f21-505b",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Charge phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (friendly) that was set up on the battlefield this turn using the Eternity Gate ability of a MONOLITH model that started the turn on the battlefield."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Unit may charge this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Quantum Deflection (1 CP)",
+                    "id": "8959-b2e7-658b-5d7c",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS VEHICLE unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "4+ invulnerable save for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Entropic Damping (1 CP)",
+                    "id": "3a38-e5d6-7069-5283",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 TITANIC model (friendly) that was selected as the target of at least one of the attacking unit's attacks and is within 18\" of the attacking unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Attacker's weapons gain Hazardous this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -3520,6 +4776,250 @@
                     "targetId": "1dfc-5377-99ac-a700",
                     "type": "rule"
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Force Disposition — Starshatter Arsenal",
+                    "id": "a429-f940-d54b-5be5",
+                    "hidden": false,
+                    "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Priority Assets, Purge the Foe."
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Unyielding Forms (2 CP)",
+                    "id": "4131-da95-e9bf-5f05",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Incoming S>T attacks suffer -1 to wound this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Merciless Reclamation (2 CP)",
+                    "id": "6128-67b6-aaee-519d",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Shooting phase or the Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (excluding Monster and Titanic units) (friendly) that has not been selected to shoot or fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "+1 wound against enemies on objectives this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Reactive Reposition (1 CP)",
+                    "id": "e789-5164-afa8-5584",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase, after an enemy unit has shot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (friendly) (excluding Monster and Titanic units) that was the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Normal move up to D6\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Endless Servitude (1 CP)",
+                    "id": "9957-031a-542b-56f6",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "End of your Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (excluding Monster and Titanic units) (friendly) that is within range of at least one objective markers you control."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Activate Reanimation Protocols."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Chronoshift (1 CP)",
+                    "id": "dd58-d7c0-1bde-51da",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Movement phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) (friendly) that has not been selected to move this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Advance adds 6\" instead of rolling this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Dimensional Tunnel (1 CP)",
+                    "id": "3900-6782-237f-59e8",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Movement phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Move horizontally through models and terrain this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  }
                 ]
               },
               {
@@ -3592,6 +5092,250 @@
                     "hidden": false,
                     "targetId": "666e-a57a-9fe0-65e6",
                     "type": "rule"
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Force Disposition — Cryptek Conclave",
+                    "id": "dd00-5c69-f72c-53bf",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Priority Assets."
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Untapped Power (1 CP)",
+                    "id": "73b5-377a-e599-5ed3",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 Cryptek unit (friendly) that has not been selected to shoot this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Pick one extra Technosorcerous Augmentations ability when selected to shoot this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Molecular Targeting (1 CP)",
+                    "id": "3568-398f-7e32-5c2f",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Shooting phase or the Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (friendly) that has not been selected to shoot or fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Ignore BS/WS and hit modifiers this phase; Cryptek units also ignore wound modifiers."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Potentiality Syphon (1 CP)",
+                    "id": "e31d-6ea8-0454-5bb8",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Command phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (friendly) within range of at least one objective markers."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Reanimation Protocols activate; Cryptek unit reanimates 1 extra wound."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Synergistic Empowerment (1 CP)",
+                    "id": "2185-79db-e548-53be",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Start of your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 Cryptek unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Choose friendly non-Monster/non-Vehicle Necrons model within 12\" of Cryptek model; gains Cryptek for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Microscarab Swarm (1 CP)",
+                    "id": "05b7-153f-eefc-5dd7",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 Cryptek Infantry unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Warriors gain 5++ or Immortals gain 4++ this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Animus Curse (1 CP)",
+                    "id": "ac92-3f8c-af8a-5eac",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit has shot or fought."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 Cryptek model (friendly) that was destroyed by one of the attacking unit's attacks. You can use this Stratagem on that model even though it was just destroyed."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Friendly Necrons reroll hits against triggering attacker for remainder of battle."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -3666,6 +5410,250 @@
                     "targetId": "6033-8abb-9299-a5dc",
                     "type": "rule"
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Force Disposition — Cursed Legion",
+                    "id": "4738-7c76-8888-5349",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Methodical Murder (1 CP)",
+                    "id": "1997-65b5-dedf-5596",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Shooting phase or the Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (excluding Monsters and Vehicles) (friendly) that has not been selected to shoot or fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Weapons gain Sustained Hits 1 this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Spreading Madness (1 CP)",
+                    "id": "aedd-705b-43b0-52a5",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Charge phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (excluding Monsters and Vehicles) (friendly) that has not declared a charge this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "+2 charge rolls if at least one target already engaged by friendly units this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Image Of Death (1 CP)",
+                    "id": "ca42-0fc3-32a8-53e8",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 Destroyer Cult unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Incoming attacks suffer -1 to hit this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Unnatural Aggression (2 CP)",
+                    "id": "ca65-e4e1-8dea-56e0",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "End of enemy Charge phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (excluding Monsters and Vehicles) (friendly) that is within 6\" of at least one enemy units and would be eligible to declare a charge against at least one of those enemy units if it were your Charge phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Declare and resolve charge targeting only one or more of the triggering enemies."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Driven To Butchery (1 CP)",
+                    "id": "beea-a948-eaa9-521a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Shooting phase or your Charge phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 Destroyer Cult unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Shoot and charge after advancing this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "You can only use this Stratagem once per turn."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Mortis Protocols (1 CP)",
+                    "id": "92e5-db6f-96b3-5638",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Shooting phase or the Fight phase, after the first time a Destroyer Cult unit (friendly) destroys an enemy unit this turn."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 friendly NECRONS unit (excluding Monsters and Vehicles) within 9\" of that DESTROYER CULT unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Friendly unit activates Reanimation Protocols."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  }
                 ]
               },
               {
@@ -3738,6 +5726,250 @@
                     "hidden": false,
                     "targetId": "9f16-c77e-568e-a88a",
                     "type": "rule"
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Force Disposition — Pantheon of Woe",
+                    "id": "a1a9-f0d0-6ef5-5394",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Disruption."
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Entrophasic Aura Targeting (1 CP)",
+                    "id": "e41a-a777-28f4-5efe",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Shooting phase or the Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (excluding Monsters) (friendly) that has not been selected to shoot or fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Reroll hit rolls of 1 this phase; also reroll wound rolls of 1 against unravelling targets."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Chronodistortion (1 CP)",
+                    "id": "caf7-26c5-aaf1-59eb",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Fight phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Unfought killed models fight after attacker on 4+ (add 1 if attacker unravelling), then remove them, this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Mass Transmogrification (1 CP)",
+                    "id": "fc47-4607-93d5-581b",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Shooting phase or the Fight phase, after a Necrons Monster unit (friendly) destroys an enemy unit."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 friendly NECRONS unit (excluding Monsters) within 6\" of that MONSTER unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Activate friendly unit's Reanimation Protocols if enemy was unravelling at phase start."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "You can only use this Stratagem once per turn."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Disharmonisation Cascade (1 CP)",
+                    "id": "0fba-23e2-0d8d-5e22",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Any phase, after a Necrons Monster model (friendly) is destroyed, before making its Deadly Demise roll."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "That NECRONS MONSTER model. You can use this Stratagem on that model even though it was just destroyed."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Deadly Demise triggers on 3+ rather than 6 this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Molecular Erosion (1 CP)",
+                    "id": "e620-a434-3b79-5ef0",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Command phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 Necrons Monster unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Visible unravelling enemy takes battle-shock test at -1; failure deals D3+1 MW."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "You can only use this Stratagem once per battle round."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Phase Melding (1 CP)",
+                    "id": "ffb1-0d52-74be-5d0c",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Movement phase, when an unravelling enemy unit is selected to Fall Back."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 NECRONS unit (friendly) that is engaged with the triggering enemy."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Triggering enemy's fallback forces Desperate Escape tests for all its models; -1 if battle-shocked."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -3813,10 +6045,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Hand of the Dynasty",
+                    "id": "c75c-9228-0e18-5c5f",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Take and Hold."
+                  },
+                  {
                     "name": "Hypermotility Protocols",
                     "id": "f76c-6a78-a77d-1988",
                     "description": "- Friendly IMMORTALS/NECRON WARRIORS units’ ranged attacks have [ASSAULT]. \n- When a friendly IMMORTALS/NECRON WARRIORS unit is selected to make an advance move, that move does not prevent that unit from being eligible to start an action. \n\nThis detachment has the DYNASTY tag and cannot be taken with another DYNASTY detachment.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Dominance Protocols (1 CP)",
+                    "id": "e9e8-b530-66ef-5448",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Hand of the Dynasty Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Command phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 friendly IMMORTALS unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "+1 OC until turn end."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Nanosaturation (1 CP)",
+                    "id": "e29c-30d8-b6f7-550a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Hand of the Dynasty Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase, when an enemy unit that targeted a friendly IMMORTALS/NECRON WARRIORS unit has shot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "That IMMORTALS/NECRON WARRIORS unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Snap shoot exclusively at triggering enemy."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Will Of The Conqueror (1 CP)",
+                    "id": "60d4-f435-854a-5f0a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Hand of the Dynasty Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "End of your Movement phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 friendly IMMORTALS/NECRON WARRIORS unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Secure one objective controlled by unit."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -3885,10 +6242,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Skyshroud Spearhead",
+                    "id": "80d1-d075-9212-51e3",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+                  },
+                  {
                     "name": "Transdimensional Deployment",
                     "id": "9e9a-de78-65c5-167a",
                     "description": "- Friendly TOMB BLADES units have Deep Strike. \n- When a friendly TOMB BLADES unit is selected to shoot, if that unit made an ingress move this turn, that unit’s ranged attacks have +1 to hit rolls. ",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Omnilocked Strafing (1 CP)",
+                    "id": "d511-5946-4292-588b",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Skyshroud Spearhead Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Movement phase, when a friendly NECRONS MOUNTED unit is selected to make a fall-back move."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "That NECRONS MOUNTED unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Movement does not prevent shooting."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Swift As Death (1 CP)",
+                    "id": "dfa6-eed1-8614-580c",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Skyshroud Spearhead Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged NECRONS MOUNTED unit."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "That NECRONS MOUNTED unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Normal move up to D3+3\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Evasive Protocols (1 CP)",
+                    "id": "b8e7-9574-6386-52d6",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "Skyshroud Spearhead Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase, when an enemy unit targets a friendly NECRONS MOUNTED unit."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "That NECRONS MOUNTED unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Incoming ranged S>T attacks suffer -1 to wound."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -3964,10 +6446,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — The Phaeron's Armoury",
+                    "id": "be28-e0a1-d8f0-539c",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Priority Assets."
+                  },
+                  {
                     "name": "Empowered Engines",
                     "id": "3c88-d878-40a3-1493",
                     "description": "Friendly NECRONS TITANIC FLY units have +6\" M. \n\nThis detachment has the HYPERCRYPT tag and cannot be taken with another HYPERCRYPT detachment.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Subsurface Quantumweave (1 CP)",
+                    "id": "6bc6-440d-b574-513d",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "The Phaeron's Armoury Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Enemy Shooting phase or the Fight phase, when an enemy unit targets a friendly NECRONS TITANIC FLY unit."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "That NECRONS TITANIC FLY unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Incoming AP worsens by 1 until attacker finishes."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Particle Pulse (1 CP)",
+                    "id": "0cc8-63de-9634-5541",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "The Phaeron's Armoury Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Start of your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "1 friendly NECRONS TITANIC FLY unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Choose visible enemy within 12\"; detection range +3\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Cosmic Storm (1 CP)",
+                    "id": "34c7-c37e-8fae-5e0e",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "78cc-8c95-999f-5be8",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "9ca1-01af-53eb-5cf2",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "aba3-b4cf-d5d5-5374",
+                        "$text": "The Phaeron's Armoury Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "cba8-2ea1-fa72-5a33",
+                        "$text": "Your Shooting phase, when a friendly OBELISK/TESSERACT VAULT unit is selected to shoot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "13c1-ab05-cf7b-5df4",
+                        "$text": "That OBELISK/TESSERACT VAULT unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "3581-9e36-2f1a-51bf",
+                        "$text": "Tesla Sphere attacks improve AP by 1."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d3fa-cc05-7081-5bce",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               }
@@ -4509,6 +7116,13 @@
             "hidden": false,
             "targetId": "4ee-d749-4ddc-323d",
             "type": "infoGroup"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "7b77-6b3d-0b78-5580",
+            "hidden": false,
+            "targetId": "9e6f-61d6-f3fd-549e",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -4527,7 +7141,7 @@
             ]
           },
           {
-            "name": "Grand Strategist",
+            "name": "Tactical Leader",
             "id": "2547-8479-5963-9153",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -4535,7 +7149,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP.",
+                "$text": "Once per battle round per army, using a Core Stratagem targeting this unit costs 1 CP less.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -6662,6 +9276,13 @@
             "id": "65d0-6517-761-8d48",
             "hidden": false,
             "targetId": "a511-d9ca-17d0-42c5",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "d9c8-d892-2e07-591d",
+            "hidden": false,
+            "targetId": "9e6f-61d6-f3fd-549e",
             "type": "rule"
           }
         ],
@@ -10333,6 +12954,13 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "1142-2747-5cf8-5a3f",
+            "hidden": false,
+            "targetId": "9e6f-61d6-f3fd-549e",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -11336,7 +13964,7 @@
             "type": "rule"
           },
           {
-            "name": "My Will Be Done",
+            "name": "Tactical Leader",
             "id": "2c2f-0ed2-3e0e-1b0d",
             "hidden": false,
             "targetId": "95f2-8c65-7342-354d",
@@ -11380,6 +14008,13 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "1da2-b3b5-50e9-59c4",
+            "hidden": false,
+            "targetId": "9e6f-61d6-f3fd-549e",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -14018,7 +16653,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -15502,7 +18137,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -15853,7 +18488,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 190,
+            "value": 180,
             "conditions": [
               {
                 "id": "db70-3966-b824-3330",
@@ -16978,7 +19613,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 130,
+            "value": 120,
             "conditions": [
               {
                 "id": "db70-3966-b824-3330",
@@ -18337,7 +20972,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -25996,7 +28631,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -26305,7 +28940,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 110,
+            "value": 100,
             "conditions": [
               {
                 "childId": "model",
@@ -31459,7 +34094,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, each time you select a target for this model’s twin tesla destructor, roll one D6 for the target unit and one D6 for every other enemy unit within 3\" of the target unit. On a 5+, the unit being rolled for is struck by arcing energies; after resolving all of this model’s attacks against the target unit, each unit struck by arcing energies suffers D3 mortal wounds.",
+                "$text": "After shooting in your Shooting phase, choose up to one enemy hit by the Twin Tesla Destructor. Roll D6 for it and each other enemy within 3\" of it; each 5+ deals D3 MW after all attacks against the target finish.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -34455,7 +37090,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 125
           },
           {
             "name": "Crusade Points",
@@ -39845,6 +42480,13 @@
             "id": "fbd0-1de0-3066-5d83",
             "hidden": false,
             "targetId": "a511-d9ca-17d0-42c5",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "dcf5-e456-a994-5a10",
+            "hidden": false,
+            "targetId": "9e6f-61d6-f3fd-549e",
             "type": "rule"
           }
         ],
@@ -46198,7 +48840,7 @@
             "type": "rule"
           },
           {
-            "name": "My Will Be Done",
+            "name": "Tactical Leader",
             "id": "5b03-dbbd-8e81-2ce4",
             "hidden": false,
             "targetId": "95f2-8c65-7342-354d",
@@ -46242,6 +48884,13 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "8c65-9ba8-43df-57cd",
+            "hidden": false,
+            "targetId": "9e6f-61d6-f3fd-549e",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -49164,7 +51813,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -49931,6 +52580,40 @@
             "hidden": false,
             "targetId": "24-c886-e8ba-5a89",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "1b7d-6d77-a532-54aa",
+            "targetId": "9e6f-61d6-f3fd-549e",
+            "type": "rule",
+            "hidden": false,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "c4ee-83c7-812c-5ff0",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6493-9079-727d-d95f",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -57120,7 +59803,7 @@
             ]
           },
           {
-            "name": "Prelocational Optimiser",
+            "name": "Relocational Optimiser",
             "id": "cb60-485d-6054-36e5",
             "comment": "Phaeron's Armoury",
             "hidden": false,
@@ -57218,7 +59901,7 @@
             ],
             "profiles": [
               {
-                "name": "Prelocational Optimiser",
+                "name": "Relocational Optimiser",
                 "id": "c09c-483d-53fc-8d50",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",

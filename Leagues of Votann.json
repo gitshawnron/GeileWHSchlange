@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -761,7 +761,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
+            "$text": "In your Shooting phase, after this unit shoots, choose one enemy hit; it becomes assailed. Friendly Votann ranged attacks against assailed units gain Ignores Cover.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ],
@@ -815,6 +815,132 @@
             ]
           }
         ]
+      },
+      {
+        "name": "➤ L7 missile launcher - blast",
+        "id": "6722-a6d9-83e6-599c",
+        "hidden": false,
+        "typeId": "f77d-b953-8fa4-b762",
+        "typeName": "Ranged Weapons",
+        "characteristics": [
+          {
+            "name": "Range",
+            "$text": "36\"",
+            "typeId": "9896-9419-16a1-92fc"
+          },
+          {
+            "name": "A",
+            "$text": "D6",
+            "typeId": "3bb-c35f-f54-fb08"
+          },
+          {
+            "name": "BS",
+            "$text": "4+",
+            "typeId": "94d-8a98-cf90-183e"
+          },
+          {
+            "name": "S",
+            "$text": "4",
+            "typeId": "2229-f494-25db-c5d3"
+          },
+          {
+            "name": "AP",
+            "$text": "0",
+            "typeId": "9ead-8a10-520-de15"
+          },
+          {
+            "name": "D",
+            "$text": "1",
+            "typeId": "a354-c1c8-a745-f9e3"
+          },
+          {
+            "name": "Keywords",
+            "$text": "Blast",
+            "typeId": "7f1b-8591-2fcf-d01c"
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "3bb-c35f-f54-fb08",
+            "join": "",
+            "type": "append",
+            "value": "+0",
+            "conditions": [
+              {
+                "childId": "2801-9f1c-645d-cb3d",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "➤ L7 missile launcher - focused",
+        "id": "f885-793e-7c0c-5a0d",
+        "hidden": false,
+        "typeId": "f77d-b953-8fa4-b762",
+        "typeName": "Ranged Weapons",
+        "characteristics": [
+          {
+            "name": "Range",
+            "$text": "36\"",
+            "typeId": "9896-9419-16a1-92fc"
+          },
+          {
+            "name": "A",
+            "$text": "1",
+            "typeId": "3bb-c35f-f54-fb08"
+          },
+          {
+            "name": "BS",
+            "$text": "4+",
+            "typeId": "94d-8a98-cf90-183e"
+          },
+          {
+            "name": "S",
+            "$text": "9",
+            "typeId": "2229-f494-25db-c5d3"
+          },
+          {
+            "name": "AP",
+            "$text": "-2",
+            "typeId": "9ead-8a10-520-de15"
+          },
+          {
+            "name": "D",
+            "$text": "D6",
+            "typeId": "a354-c1c8-a745-f9e3"
+          },
+          {
+            "name": "Keywords",
+            "$text": "",
+            "typeId": "7f1b-8591-2fcf-d01c"
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "a354-c1c8-a745-f9e3",
+            "join": "",
+            "type": "append",
+            "value": "+0",
+            "conditions": [
+              {
+                "childId": "584b-5fa7-a3c3-942e",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedRules": [
@@ -829,6 +955,12 @@
         "id": "5cfb-f5b5-a838-4622",
         "description": "Each time an attack made with this weapon targets an enemy unit that is not within 12\", an unmodified Hit roll of 4+ scores a Critical Hit.",
         "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "7dca-4efc-a20a-5e88",
+        "hidden": false,
+        "description": "At the beginning of each battle round, gain 1 CP if a model with this ability is your WARLORD."
       }
     ],
     "sharedSelectionEntries": [
@@ -1047,10 +1179,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Hearthband",
+                    "id": "299b-e621-efed-514f",
+                    "hidden": false,
+                    "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Priority Assets, Reconnaissance."
+                  },
+                  {
                     "name": "Methodical Annihilation",
                     "id": "70a5-9f3d-4e2f-8eb3",
                     "description": "Each time a ^^**Leagues of Votann^^** model from your army makes an attack with a weapon that targets the closest eligible target or a target that is within Engagement Range of that model’s unit: \n- Re‑roll a Wound roll of 1. \n- If your unit is a ^^**Kâhl, Einhyr Hearthguard^^** or ^^**Ûthar the Destined^^** unit, improve the Armour Penetration characteristic of that attack by 1.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Fury Of The Hearth (1 CP)",
+                    "id": "7c7e-d37b-b571-53f3",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Einhyr Hearthguard unit (friendly) that has not been selected to shoot this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Ranged S +1 this phase; optionally spend 1YP to add Sustained Hits 1."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Brëkkeknots (1 CP)",
+                    "id": "d470-a554-f83a-5f20",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Kâhl, Ûthar the Destined or Einhyr Hearthguard unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "4+ invulnerable save this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Superior Craftsmanship (2 CP)",
+                    "id": "57ed-c613-b884-5d4e",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 LEAGUES OF VOTANN unit (friendly) that has not been selected to fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "+1 damage against Monsters/Vehicles for this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Materialisation Matrices (1 CP)",
+                    "id": "12b7-3809-5f29-5c1c",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "The Reinforcements step of your Movement phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 LEAGUES OF VOTANN unit (friendly) that is in Reserves and has the Deep Strike ability."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Deep Strike more than 6\" horizontally from enemies this phase; no charge this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "Until end of the turn, chosen unit is not eligible to declare a charge."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Sure Of Purpose (1 CP)",
+                    "id": "8be9-d9a8-c0ec-5744",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 LEAGUES OF VOTANN unit (friendly) that has not been selected to fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Pile-in and consolidation up to 6\" this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Unyielding Aggression (1 CP)",
+                    "id": "d33c-2412-5a8d-57be",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Movement phase, after a LEAGUES OF VOTANN INFANTRY unit (friendly) Falls Back."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "That Leagues of Votann Infantry unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Shoot and charge after Falling Back this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -1119,10 +1493,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Persecution Prospect",
+                    "id": "4639-201a-6ab9-5e13",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Disruption."
+                  },
+                  {
                     "name": "Assailed From Every Angle",
                     "id": "bbb9-77f9-7c5f-a964",
-                    "description": "^^**Leagues of Votann^^** units from your army have the following ability:\n\n**Guerrilla Adepts:** In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
+                    "description": "Friendly Hernkyn gain Guerrilla Adepts: after shooting, select one enemy hit; that enemy becomes assailed. Friendly Votann ranged attacks against assailed enemies gain Ignores Cover.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Frontier Momentum (1 CP)",
+                    "id": "6e42-be3c-6d50-559d",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Movement phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Hernkyn unit (friendly) that has not been selected to move this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Advance adds 6\" rather than rolling this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Exposed Flaws (1 CP)",
+                    "id": "ce08-6a5f-aa2a-57f1",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Hernkyn unit (friendly) that has not been selected to shoot this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Full wound rerolls this phase against assailed targets, or against all targets if spending 2YP."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ranger Tactics (1 CP)",
+                    "id": "ea14-c8b2-71b8-5ab1",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 LEAGUES OF VOTANN unit (friendly) that has not been selected to shoot this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Full hit rerolls this phase for Hernkyn and/or attacks against assailed targets."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Adaptable Avarice (1 CP)",
+                    "id": "30cd-fc46-559e-5766",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Start of any phase, if units (friendly) have Fortify Takeover."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Leagues of Votann Character unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Spend any number of YP; if at 6 or fewer, use Hostile Acquisition until your next turn begins."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Claimstaker Reflex (1 CP)",
+                    "id": "6d02-e343-c3ca-503d",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Enemy Movement phase, after an enemy unit ends a Normal, Advance or Fall Back move."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 LEAGUES OF VOTANN unit (friendly) (excluding Artillery and Vehicle units) that is within 8\" of the triggering enemy."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Normal move D6\", or 6\" if spending 2YP; no embarking during move."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "A unit cannot embark within a Transport as part of this move."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Dispersed Formation (1 CP)",
+                    "id": "0972-4b87-6c72-571c",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Shooting phase,when a friendly LEAGUES OF VOTANN unit has shot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "That LEAGUES OF VOTANN unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Shooting does not prevent starting an action."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -1191,10 +1807,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Needgaârd Oathband",
+                    "id": "719f-ed3d-9f72-5357",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+                  },
+                  {
                     "name": "Martial Leverage",
                     "id": "8315-fab3-fc23-a835",
                     "description": "Each time an enemy unit is destroyed, you gain 1YP.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Honour Of The Hold (1 CP)",
+                    "id": "1e82-d4cb-454b-53f6",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 LEAGUES OF VOTANN unit (friendly) that has not been selected to fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Choose engaged enemy; melee attacks against it improve AP by 1 this phase, or 2 if spending 3YP."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Huntr’s Mark (1 CP)",
+                    "id": "b763-56fc-f5be-56bf",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 LEAGUES OF VOTANN unit (friendly) that has not been selected to shoot this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Reroll hit and wound rolls of 1 this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ancestral Sentence (1 CP)",
+                    "id": "773b-c434-8460-51c1",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 LEAGUES OF VOTANN unit (friendly) that has not been selected to shoot this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Ranged Sustained Hits 1 this phase; spend 3YP to upgrade to Sustained Hits 2."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Reactive Reprisal (2 CP)",
+                    "id": "cf16-775a-7a88-5113",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Enemy Shooting phase, after an enemy unit has shot, if units (friendly) have Fortify Takeover."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 LEAGUES OF VOTANN unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Return fire against triggering enemy if eligible."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ordered Retreat (1 CP)",
+                    "id": "acbe-3cfb-b61e-5f59",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Movement phase, after a LEAGUES OF VOTANN unit (friendly) Falls Back."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "That LEAGUES OF VOTANN unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Shoot and charge after Falling Back this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Void Hardened (1 CP)",
+                    "id": "7bfc-9fa7-b095-5eed",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets, if units (friendly) have Fortify Takeover."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 LEAGUES OF VOTANN unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Incoming AP worsens by 1 until triggering attacker finishes."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -1263,10 +2121,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Hearthfyre Arsenal",
+                    "id": "68fa-c5a9-ec8e-5982",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Priority Assets."
+                  },
+                  {
                     "name": "Optimal Application",
                     "id": "3557-568d-4745-af79",
-                    "description": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone and has one or more ^^**Iron-Master^^** and/or ^^**Memnyr Strategist^^** models from your army within range of it (to a maximum of 2YP gained from this Detachment rule per turn).\n\nIn your Shooting phase, each time a ^^**Brôkhyr, Ironkin Steeljacks^^** or ^^**Arkanyst Evaluator^^** unit from your army is selected to shoot, you can spend 1YP. If you do, until the end of the phase, each time a model in that unit makes an attack, re-roll a Hit roll of 1.",
+                    "description": "At your Command phase end, gain 1YP per controlled objective outside your deployment zone. Brôkhyr, Ironkin Steeljacks and Arkanyst Evaluator reroll hit rolls of 1. When any friendly Votann unit is selected to shoot, spend 1YP to grant it hit rerolls of 1.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Unwavering Accuracy (1 CP)",
+                    "id": "b95e-cc35-a3fa-5a18",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Shooting phase, when a friendly BRÔKHYR/IRONKIN STEELJACKS unit is selected to shoot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "That BRÔKHYR / IRONKIN STEELJACKS unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Ignore BS and hit modifiers; optionally spend 1YP to ignore wound modifiers too."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wall Of Steel (1 CP)",
+                    "id": "52b3-1dce-7985-51cd",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Charge phase, after an Ironkin Steeljacks unit (friendly) ends a Charge move."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "That IRONKIN STEELJACKS unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Choose engaged non-Monster/non-Vehicle enemy; roll D6 per friendly model, +2 dice if spending 2YP. Each 4+ deals 1 MW (max 6)."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "First Concern (1 CP)",
+                    "id": "63b5-418e-7547-5f83",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Shooting phase, when a friendly BRÔKHYR/IRONKIN STEELJACKS unit has shot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "That BRÔKHYR / IRONKIN STEELJACKS unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "If unengaged, normal move up to 5\" ending on an objective; cannot charge or embark this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Cogitated Need (1 CP)",
+                    "id": "84fc-1523-297a-5871",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "End of enemy Movement phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Ironkin Steeljacks unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Normal move ending as close as possible to nearest objective."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Preventative Purge (1 CP)",
+                    "id": "f22f-490c-8476-5f43",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Enemy Movement phase, after an enemy unit ends a Fall Back move."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Brôkhyr Thunderkyn or Ironkin Steeljacks unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Shoot the triggering enemy if eligible; -1 to hit."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Delayed-Fire Rounds (1 CP)",
+                    "id": "2a50-4e0c-9995-5e12",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Shooting phase, after a Brôkhyr, Ironkin Steeljacks or Arkanyst Evaluator unit (friendly) has shot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "That BRÔKHYR , IRONKIN STEELJACKS or ARKANYST EVALUATOR unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Choose non-Monster/non-Vehicle enemy hit; until next friendly Shooting phase, its normal/advance/fallback moves trigger D6 per model, 1 MW per 1 (max 6)."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -1335,10 +2435,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Dêlve Assault Shift",
+                    "id": "f803-35cf-67e4-5b3f",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+                  },
+                  {
                     "name": "Fury from the Dêlve",
                     "id": "87c9-7c05-103b-ebe6",
-                    "description": "^^**Cthonian Beserks^^** units from your army have the Deep Strike ability.",
+                    "description": "Cthonian Beserks gain Deep Strike and Battleline.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Cyberstimm Infusion (1 CP)",
+                    "id": "cea5-94bb-ab4e-58a2",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Cthonian Beserks unit (friendly) that has not been selected to fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Reroll wound rolls of 1 this phase; spend 2YP for full wound rerolls instead."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Augmented Assault (1 CP)",
+                    "id": "17e8-d6cf-016f-5efe",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Movement phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Cthonian Beserks unit (friendly) that has not been selected to move this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "May charge after advancing this turn; optionally spend 0–2YP for +1\" Move per YP until turn end."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Weavewërke Buttress (1 CP)",
+                    "id": "22df-1958-66e5-57a7",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Enemy Shooting phase, after an enemy unit selects targets, if units (friendly) have Hostile Acquisition."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Leagues of Votann Infantry unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Incoming attacks suffer -1 to wound for this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Unstoppable Force (1 CP)",
+                    "id": "9664-0027-2124-5e4c",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Leagues of Votann unit (friendly) that has not been selected to fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Pile-in and consolidation distance becomes 6\" this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hidden Accessways (1 CP)",
+                    "id": "3e0a-ddb0-8370-5bb2",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "End of enemy Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Cthonian Beserks, Hearthkyn Warriors or Hernkyn Yaegirs unit (friendly) that is not engaged with at least one enemy units."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Move unit from battlefield to Strategic Reserves."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tectonic Fracture (1 CP)",
+                    "id": "af6b-d1d7-fffb-5c72",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Shooting phase, after a CTHONIAN EARTHSHAKERS unit (friendly) has shot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "That Cthonian Earthshakers unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Choose an enemy hit: -2\" M until your next Shooting phase; optionally spend 2YP for -2 charge rolls as well."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -1407,10 +2749,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Brandfast Oathband",
+                    "id": "29ac-48fe-c234-5a5f",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Take and Hold."
+                  },
+                  {
                     "name": "Mobile Sensor Relays",
                     "id": "d1ac-e240-653c-cc9c",
                     "description": "^^**Leagues of Votann Transport^^** units from your army have the following ability:\n\n**Firebase Control (Aura):** While a friendly ^^**Leagues of Votann Infantry^^** unit is wholly within 6\" of this ^^**Transport^^**, ranged weapons equipped by models in that ^^**Infantry^^** unit have the [^^**sustained hits 1^^**] ability.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Bastion Running (1 CP)",
+                    "id": "6332-d51b-4afd-5d87",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Movement phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Hekaton Land Fortress unit (friendly) that has not been selected to move this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Normal/advance moves may pass horizontally through terrain this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Inexorable Efficiency (1 CP)",
+                    "id": "e55b-e39c-8d90-5069",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Leagues of Votann unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Shoot after Falling Back this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Secure Positions (1 CP)",
+                    "id": "0952-3a11-b944-5147",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "End of any of your phases."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Leagues of Votann Transport unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Disembark one embarked Votann unit wholly within 6\" of the transport; no charges this turn, otherwise act normally."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Opportunistic Escalation (1 CP)",
+                    "id": "ede5-acc5-f97f-5925",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Enemy Shooting phase, after an enemy unit has shot, if units (friendly) have Hostile Acquisition."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Leagues of Votann Vehicle unit (friendly) (excluding Hekaton Land Fortress units) that was hit by at least one of those attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Normal move up to D6\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Vengeance Flare (2 CP)",
+                    "id": "4742-3922-c229-51da",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Enemy Shooting phase, after an enemy unit has shot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Leagues of Votann Infantry unit that was hit by at least one of those attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "A friendly Kapricus or Sagitaur within 6\" of the infantry may shoot the triggering enemy if eligible; spend 2YP to choose a Hekaton within 6\" instead."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Illuminated Priority (1 CP)",
+                    "id": "0245-77ac-1841-5eef",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Shooting phase, after a Leagues of Votann Vehicle unit (friendly) has shot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "That LEAGUES OF VOTANN VEHICLE unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Mark one enemy hit; friendly Votann Infantry reroll hit rolls of 1 against it for this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -1479,10 +3063,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Mercenary Oathband",
+                    "id": "0475-5c4b-63ec-5b01",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Take and Hold."
+                  },
+                  {
                     "name": "Ruthless Reinvestment",
                     "id": "22cf-7f44-490e-df5f",
                     "description": "Your ^^**Leagues of Votann^^** units do not have the Hostile Acquisition or Fortify Takeover abilities except as described in this rule. At the start of the battle, your ^^**Leagues of Votann^^** units have the Hostile Acquisition ability. At the end of your Command phase, you can spend 3YP. If you do, ^^**Leagues of Votann^^** units from your army lose the Hostile Acquisition ability and gain the Fortify Takeover ability, or vice versa.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Auxiliary Contract (1 CP)",
+                    "id": "84c6-cffb-9052-548b",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Shooting phase or the Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Leagues of Votann Infantry or Leagues of Votann Mounted unit (friendly) that has not been selected to shoot or fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Weapons gain Precision for this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Mobile Exploitation (1 CP)",
+                    "id": "04aa-a8d8-a8c3-5a3f",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "End of enemy Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Hernkyn unit (friendly) that is not engaged with at least one enemy units. Alternatively, you can spend 2YP and target up to two HERNKYN units (friendly) that are not engaged with at least one enemy units instead."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Move selected units to Strategic Reserves."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "New Horizons (1 CP)",
+                    "id": "708a-bff1-588b-5e08",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "End of enemy Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Leagues of Votann Infantry unit (friendly) that is not within Engagement range of at least one enemy units and 1 friendly Transport it is able to embark within."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Embark if wholly within 6\" of the transport."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Grand Artifice (1 CP)",
+                    "id": "e394-030a-61f5-5723",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Movement phase, after a LEAGUES OF VOTANN unit (friendly) Falls Back."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "That LEAGUES OF VOTANN unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Shoot and charge after Falling Back this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Optimal Expenditure (1 CP)",
+                    "id": "7c5f-f799-b86a-5151",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "The Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Leagues of Votann Infantry unit (friendly) that has not been selected to fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Reroll hit and wound rolls of 1 this phase; spend 3YP for full wound rerolls instead."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Privateer Arsenal (1 CP)",
+                    "id": "0197-f47d-e8b8-558e",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 Leagues of Votann Infantry unit (friendly) that has not been selected to shoot this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Reroll hit and wound rolls of 1 this phase; spend 3YP for full hit rerolls instead."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -1551,10 +3377,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Armoured Trailblazers",
+                    "id": "7f1e-0205-74f0-5637",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Disruption."
+                  },
+                  {
                     "name": "Sagitaur Spearhead",
                     "id": "ba50-8245-a8f3-aa75",
                     "description": "Friendly **^^Sagitaur^^** units have **Scouts 6\"**.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Coordinated Crossfire (1 CP)",
+                    "id": "f025-b09e-8f61-532e",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Armoured Trailblazers Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Start of your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "Up to 2 friendly SAGITAUR units."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Choose an enemy; both Sagitaurs reroll ranged hit and wound rolls of 1 against it."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Built To Last (1 CP)",
+                    "id": "a8f8-9d08-4504-5548",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Armoured Trailblazers Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Enemy Shooting phase, when an enemy unit targets a friendly SAGITAUR unit."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "That SAGITAUR unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Incoming ranged attacks with S>T suffer -1 to wound."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Outflanking Armour (1 CP)",
+                    "id": "812d-3cdb-af66-585b",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Armoured Trailblazers Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "End of enemy Movement phase, from the second battle round onwards."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "Up to 2 friendly SAGITAUR units in strategic reserves."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Each selected unit makes an ingress move."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -1623,10 +3574,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Farseekers",
+                    "id": "9333-e899-2c6d-5cc4",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+                  },
+                  {
                     "name": "Eye of the Hunt",
                     "id": "73b0-8e70-6937-071f",
                     "description": "Friendly **HERNKYN** units’ ranged attacks that target a unit within 12\" have +1 to **hit rolls**.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Scornful Analysis (1 CP)",
+                    "id": "4bfb-0a52-8b87-5bb6",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Farseekers Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Start of your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "1 friendly HERNKYN unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Choose visible enemy within 12\"; friendly Votann attacks against it gain Ignores Cover."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Economy Of Motion (1 CP)",
+                    "id": "5f75-2cb1-0a8b-589a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Farseekers Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Enemy Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged PIONEERS unit."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "That PIONEERS unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Normal move up to D3+3\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "No Shot Wasted (1 CP)",
+                    "id": "05d6-4fc0-4007-5824",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Farseekers Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Shooting phase, when a friendly HERNKYN unit is selected to shoot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "That HERNKYN unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Ranged attacks gain Lethal Hits."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -1709,10 +3785,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Hearthguard Covenant",
+                    "id": "2cbc-56d6-9ea8-593e",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Priority Assets."
+                  },
+                  {
                     "name": "Avatars of the Ancestors",
                     "id": "87f0-92ab-be8a-4df1",
-                    "description": "Friendly **KÂHL/EINHYR CHAMPION/EINHYR HEARTHGUARD/ÛTHAR THE DESTINED** units’ ranged attacks that target a unit within 9\" can re‑roll **wound rolls** of 1.",
+                    "description": "Kâhl, Einhyr Champion, Einhyr Hearthguard and Ûthar reroll wound rolls of 1 on ranged attacks within 9\". Unique HEARTHGUARD tag.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Fury Of The Hearth (1 CP)",
+                    "id": "1ea7-69e9-d337-59f2",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Hearthguard Covenant Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Shooting phase, when a friendly EINHYR HEARTHGUARD unit is selected to shoot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "That EINHYR HEARTHGUARD unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Ranged S +1; optionally spend 1YP for Sustained Hits 1 too."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Brëkkeknots (1 CP)",
+                    "id": "9dd2-6caa-e15d-59b5",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Hearthguard Covenant Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Enemy Shooting phase or the Fight phase, when an enemy unit targets a friendly EINHYR HEARTHGUARD unit."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "That EINHYR HEARTHGUARD unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "4+ invulnerable save."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Materialisation Matrices (1 CP)",
+                    "id": "6ce3-b82d-0f1e-544f",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "f3a2-762b-a3b8-5354",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "c87d-2e4d-c211-5c9c",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "bc65-8b99-54e2-5d74",
+                        "$text": "Hearthguard Covenant Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "183d-3486-7966-50d4",
+                        "$text": "Your Movement phase, when a friendly EINHYR HEARTHGUARD unit with Deep Strike is selected to make an ingress move."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "7b0d-25cc-7d7b-5abc",
+                        "$text": "That EINHYR HEARTHGUARD unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "c629-5eac-66e9-59c6",
+                        "$text": "Set up more than 6\" horizontally from enemies, including enemy deployment zone; no charge this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "c36d-83ea-5bc6-5805",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               }
@@ -1827,7 +4028,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -1947,11 +4148,11 @@
             "type": "rule"
           },
           {
-            "name": "Guerrilla Adepts",
-            "id": "2fba-7a57-ee61-474b",
+            "name": "Strategic Commander",
+            "id": "d87d-5815-21ab-5a62",
             "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
+            "targetId": "7dca-4efc-a20a-5e88",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -2033,7 +4234,7 @@
             ]
           },
           {
-            "name": "Grim Efficiency",
+            "name": "Tactical Leader",
             "id": "d3b8-a9b6-d4ff-013e",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -2041,7 +4242,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, when a friendly ^^**Leagues of Votann**^^ unit within 12\" of this model is targeted with a Stratagem, this model can use this ability. If it does, reduce the CP cost of that Stratagem by 1CP.",
+                "$text": "Once per battle round per army, using a Core Stratagem targeting this unit costs 1 CP less.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -2329,13 +4530,6 @@
             "hidden": false,
             "targetId": "351a-a702-9080-7f08",
             "type": "rule"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "a779-b950-23b3-58a5",
-            "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
           },
           {
             "name": "Feel No Pain 6+",
@@ -5773,7 +7967,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -5848,11 +8042,11 @@
             "type": "rule"
           },
           {
-            "name": "Guerrilla Adepts",
-            "id": "87b0-5aae-bcd9-f0b9",
+            "name": "Strategic Commander",
+            "id": "dcbc-64d6-85f1-5fbd",
             "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
+            "targetId": "7dca-4efc-a20a-5e88",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -7024,13 +9218,6 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "d04e-f4e2-5701-22df",
-            "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
           }
         ],
         "modifierGroups": [
@@ -7943,13 +10130,6 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "6c16-79b0-f816-2088",
-            "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
           }
         ],
         "modifierGroups": [
@@ -9279,13 +11459,6 @@
             "hidden": false,
             "targetId": "351a-a702-9080-7f08",
             "type": "rule"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "08da-a1d3-b916-8dc4",
-            "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
           }
         ],
         "modifierGroups": [
@@ -10287,7 +12460,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Pistol",
+                            "$text": "",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -11054,13 +13227,6 @@
             "hidden": false,
             "targetId": "351a-a702-9080-7f08",
             "type": "rule"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "dce1-02e3-bdd5-f37e",
-            "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
           }
         ],
         "modifierGroups": [
@@ -13153,13 +15319,6 @@
                 "value": "4+"
               }
             ]
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "ae1b-eebd-02a4-5793",
-            "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
           }
         ],
         "modifierGroups": [
@@ -16844,13 +19003,6 @@
             ]
           },
           {
-            "name": "Guerrilla Adepts",
-            "id": "39d3-8258-1626-f145",
-            "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
-          },
-          {
             "name": "Firebase Control (Aura)",
             "id": "aa1e-1538-7034-915a",
             "hidden": false,
@@ -17216,7 +19368,7 @@
             "characteristics": [
               {
                 "name": "Capacity",
-                "$text": "This model has a transport capacity of 6 **LEAGUES OF VOTANN INFANTRY **models. It cannot transport **ARTILLERY, EXOARMOUR, EXOFRAME** or **IRONKIN STEELJACKS** models.\n\nAt the start of the Declare Battle Formations step, you can select one ^^**Hearthkyn Warriors^^** unit from your army that has not been split. If you do, that unit is split into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units). One of these units must start the battle embarked within this ^^**Transport^^**; the other can start the battle embarked within another ^^**Transport^^**, or it can be deployed as a separate unit.",
+                "$text": "Capacity 6 Votann Infantry; no Artillery, Exoarmour, Exoframe or Ironkin Steeljacks.\n\nAt the start of the Declare Battle Formations step, you can select one ^^**Hearthkyn Warriors^^** unit from your army that has not been split. If you do, that unit is split into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units). One of these units must start the battle embarked within this ^^**Transport^^**; the other can start the battle embarked within another ^^**Transport^^**, or it can be deployed as a separate unit.",
                 "typeId": "30f2-be70-861d-1b84"
               }
             ]
@@ -17642,14 +19794,14 @@
                             "name": "➤ L7 missile launcher - blast",
                             "id": "a45b-7ce6-2af7-ee58",
                             "hidden": false,
-                            "targetId": "df2e-7066-b61c-1a2d",
+                            "targetId": "6722-a6d9-83e6-599c",
                             "type": "profile"
                           },
                           {
                             "name": "➤ L7 missile launcher - focused",
                             "id": "8588-9ef1-2608-fd8b",
                             "hidden": false,
-                            "targetId": "0f47-f0cd-0d5b-514b",
+                            "targetId": "f885-793e-7c0c-5a0d",
                             "type": "profile"
                           },
                           {
@@ -18146,13 +20298,6 @@
             "hidden": false,
             "targetId": "351a-a702-9080-7f08",
             "type": "rule"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "10cf-7c22-8eca-1cb6",
-            "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
           }
         ],
         "modifierGroups": [
@@ -19260,13 +21405,6 @@
             ]
           },
           {
-            "name": "Guerrilla Adepts",
-            "id": "e0fd-0248-be8b-c981",
-            "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
-          },
-          {
             "name": "Firebase Control (Aura)",
             "id": "5c3a-3ec5-f1c9-0621",
             "hidden": false,
@@ -19615,7 +21753,7 @@
             "characteristics": [
               {
                 "name": "Capacity",
-                "$text": "This model has a transport capacity of 14 **LEAGUES OF VOTANN INFANTRY **models. Each **EXOARMOUR, EXOFRAME** or **IRONKIN STEELJACKS** model takes up the space of 2 models. It cannot transport **ARTILLERY** models.",
+                "$text": "Capacity 14 Votann Infantry; Exoarmour, Exoframe and Ironkin Steeljacks count as two each. No Artillery.",
                 "typeId": "30f2-be70-861d-1b84"
               }
             ]
@@ -22274,11 +24412,11 @@
             "type": "rule"
           },
           {
-            "name": "Guerrilla Adepts",
-            "id": "4bfd-e542-fd71-1fb3",
+            "name": "Strategic Commander",
+            "id": "61aa-d897-3188-54d5",
             "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
+            "targetId": "7dca-4efc-a20a-5e88",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -22773,13 +24911,6 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "60d8-3061-fb35-a48c",
-            "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
           }
         ],
         "modifierGroups": [
@@ -23053,7 +25184,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, when you target this unit with the **Fire Overwatch/Heroic Intervention** stratagem, you can use this ability. If you do, that use of that stratagem is ‑1 CP.",
+                "$text": "Once per battle round, reduce CP cost by 1 when targeting this unit with Fire Overwatch or Heroic Intervention.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -23476,13 +25607,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "72f4-b509-7b4b-73ef",
-            "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
           }
         ],
         "modifierGroups": [
@@ -26061,13 +28185,6 @@
         ],
         "infoLinks": [
           {
-            "name": "Guerrilla Adepts",
-            "id": "40dc-84d8-b5f6-74ed",
-            "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
-          },
-          {
             "name": "Prioritised Efficiency",
             "id": "ae9f-1452-f1fa-3fa1",
             "hidden": false,
@@ -26978,13 +29095,6 @@
           }
         ],
         "infoLinks": [
-          {
-            "name": "Guerrilla Adepts",
-            "id": "9ddf-aa0a-a810-7f1b",
-            "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
-          },
           {
             "name": "Prioritised Efficiency",
             "id": "57b2-b34f-a9ac-c0c0",
@@ -27971,13 +30081,6 @@
             "hidden": false,
             "targetId": "351a-a702-9080-7f08",
             "type": "rule"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "01ef-2c60-62af-792f",
-            "hidden": false,
-            "targetId": "3ec4-7c77-e372-884e",
-            "type": "profile"
           }
         ],
         "modifierGroups": [
@@ -31192,6 +33295,13 @@
                 "value": "4+"
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "a5f1-fba5-f9a4-5e22",
+            "hidden": false,
+            "targetId": "7dca-4efc-a20a-5e88",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -31331,13 +33441,6 @@
                 "hidden": false,
                 "targetId": "4111-82e3-9444-e942",
                 "type": "rule"
-              },
-              {
-                "name": "Sustained Hits",
-                "id": "41b3-e76a-39e6-7689",
-                "hidden": false,
-                "targetId": "1897-c22c-9597-12b1",
-                "type": "rule"
               }
             ],
             "profiles": [
@@ -31380,7 +33483,7 @@
                   },
                   {
                     "name": "Keywords",
-                    "$text": "Anti-Monster 3+, Anti-Vehicle 3+, Sustained Hits 1",
+                    "$text": "Anti-Monster 3+, Anti-Vehicle 3+",
                     "typeId": "893f-9000-ccf7-648e"
                   }
                 ]
@@ -31424,7 +33527,7 @@
                   },
                   {
                     "name": "Keywords",
-                    "$text": "Sustained Hits 1",
+                    "$text": "",
                     "typeId": "893f-9000-ccf7-648e"
                   }
                 ]
@@ -31507,7 +33610,7 @@
                   },
                   {
                     "name": "Keywords",
-                    "$text": "Extra Attacks, Sustained Hits 1",
+                    "$text": "Extra Attacks",
                     "typeId": "893f-9000-ccf7-648e"
                   }
                 ]
@@ -32189,7 +34292,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 10
+                "value": 20
               },
               {
                 "name": "Crusade Points",
@@ -32272,7 +34375,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Shooting phase, after the bearer's unit has shot, you gain 1YP for each assailed unit hit by one or more of those attacks (to a maximum of 3YP).",
+                    "$text": "Votann model only. While using Hostile Acquisition, this unit’s ranged attacks gain Assault.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -32388,7 +34491,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Shooting phase, after this model has shot, select one ^^**Monster^^** or ^^**Vehicle^^** unit hit by one or more of those attacks; until the start of your next Shooting phase, that model is pinned.",
+                    "$text": "Votann model only. After bearer’s unit shoots, choose one enemy hit; it becomes assailed.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -32992,7 +35095,7 @@
             ]
           },
           {
-            "name": "Fârstryder Node",
+            "name": "Fârstrydr Node",
             "id": "0fee-7c71-5cba-f038",
             "collective": false,
             "comment": "Hearthfyre Arsenal",
@@ -33127,7 +35230,7 @@
             ],
             "profiles": [
               {
-                "name": "Fârstryder Node",
+                "name": "Fârstrydr Node",
                 "id": "f75b-09fb-c628-7542",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -33135,7 +35238,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Models in the bearer's unit have the Deep Strike abilty.",
+                    "$text": "Iron-master or Memnyr Strategist only. The bearer’s unit gains Deep Strike.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -33168,7 +35271,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 5
+                "value": 10
               },
               {
                 "name": "Crusade Points",
@@ -33266,7 +35369,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Shooting phase, after the bearer has shot, and in the Fight phase, after the bearer has fought, select one enemy ^^**Monster^^** or ^^**Vehicle**^^ unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                    "$text": "Votann model only. After this unit attacks in any phase, choose one enemy hit; it is suppressed (-1 hit rolls) until the start of your next Command phase.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -33299,7 +35402,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 10
+                "value": 15
               },
               {
                 "name": "Crusade Points",
@@ -33397,7 +35500,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer's unit is selected to shoot, if you spend YP using the Optimal Application Detachment rule when doing so, you can roll one D6: on a 2+, you gain 1YP.",
+                    "$text": "Iron-master/Memnyr Strategist only. This unit’s ranged attacks gain Ignores Cover.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -33556,7 +35659,7 @@
             ]
           },
           {
-            "name": "Dêlvwerke Navigator",
+            "name": "Dêlvewerke Navigator",
             "id": "1b78-e427-3c50-e81d",
             "collective": false,
             "comment": "Dêlve Assault Shift",
@@ -33656,7 +35759,7 @@
             ],
             "profiles": [
               {
-                "name": "Dêlvwerke Navigator",
+                "name": "Dêlvewerke Navigator",
                 "id": "a0af-9ec1-2db8-413e",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -48209,6 +50312,38 @@
                 ]
               }
             ]
+          }
+        ]
+      }
+    ],
+    "profileTypes": [
+      {
+        "name": "Stratagems",
+        "id": "f3a2-762b-a3b8-5354",
+        "characteristicTypes": [
+          {
+            "name": "CP",
+            "id": "c87d-2e4d-c211-5c9c"
+          },
+          {
+            "name": "Type",
+            "id": "bc65-8b99-54e2-5d74"
+          },
+          {
+            "name": "When",
+            "id": "183d-3486-7966-50d4"
+          },
+          {
+            "name": "Target",
+            "id": "7b0d-25cc-7d7b-5abc"
+          },
+          {
+            "name": "Effect",
+            "id": "c629-5eac-66e9-59c6"
+          },
+          {
+            "name": "Restrictions / FAQ",
+            "id": "c36d-83ea-5bc6-5805"
           }
         ]
       }
