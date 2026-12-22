@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 23,
+    "revision": 24,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -3775,6 +3775,36 @@
             "id": "c014-629e-ddcc-34a1"
           }
         ]
+      },
+      {
+        "name": "Stratagems",
+        "id": "a0a3-8043-5eab-5013",
+        "characteristicTypes": [
+          {
+            "name": "CP",
+            "id": "0b9a-0ce5-b520-5099"
+          },
+          {
+            "name": "Type",
+            "id": "695e-ce3e-b6fa-5fcd"
+          },
+          {
+            "name": "When",
+            "id": "4ac0-baad-01d9-5828"
+          },
+          {
+            "name": "Target",
+            "id": "3ca1-d286-92fa-5b67"
+          },
+          {
+            "name": "Effect",
+            "id": "45f8-5b22-c9e7-56b7"
+          },
+          {
+            "name": "Restrictions / FAQ",
+            "id": "d510-de96-ff21-515f"
+          }
+        ]
       }
     ],
     "selectionEntries": [
@@ -4075,7 +4105,7 @@
         ]
       },
       {
-        "name": "Power of the Rosette",
+        "name": "Tactical Leader",
         "id": "45a6-4631-f66e-3ca2",
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
@@ -4083,7 +4113,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Each time you target this model’s unit with a Stratagem, roll one D6: on a 3+, you gain 1CP.",
+            "$text": "Once per battle round per army, using a Core Stratagem targeting this unit costs 1 CP less.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -4097,7 +4127,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "This model cannot be selected as your WARLORD. If your army faction is AGENTS OF THE IMPERIUM, then during the Declare Battle Formations step, you can replace this model with a different OFFICIO ASSASSINORUM model, provided that the points value of the new model does not exceed the points value of the model it replaced. Your army cannot include duplicates of the same model (i.e. after replacing this model with this rule, your army cannot have more than 1 VINDICARE ASSASSIN, it cannot have more than 1 CULEXUS ASSASSIN, it cannot have more than 1 EVERSOR ASSASSIN and it cannot have more than 1 CALLIDUS ASSASSIN).",
+            "$text": "This model cannot be selected as your WARLORD. If your army faction is AGENTS OF THE IMPERIUM, then during the Declare Battle Formations step, you can replace this model with a different OFFICIO ASSASSINORUM model, provided that the points value of the new model does not exceed the points value of the model it replaced. Your army cannot include duplicates of the same model (i.e. after replacing this model with this rule, your army cannot have more than 1 VINDICARE ASSASSIN, it cannot have more than 1 CULEXUS ASSASSIN, it cannot have more than 1 EVERSOR ASSASSIN and it cannot have more than 1 CALLIDUS ASSASSIN).\nFAQ: In Veiled Blade Elimination Force, the replacement Assassin gains its relevant Extremis ability.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -4421,7 +4451,7 @@
       {
         "name": "Assigned Agents",
         "id": "58c1-ec7a-74f5-26b9",
-        "description": "If your army Faction is not AGENTS OF THE IMPERIUM, but every model in your army has the IMPERIUM keyword, you can include AGENTS OF THE IMPERIUM units in your army even if they do not have the Faction keyword you selected in the Select Army Faction step. In this case, the maximum number of AGENTS OF THE IMPERIUM units you can include in your army depends on the battle size, as shown below.\n\nIncursion: 1 RETINUE, 1 CHARACTER, 1 REQUISITIONED\nStrike Force: 2 RETINUE, 2 CHARACTER, 1 REQUISITIONED\nOnslaught: 3 RETINUE, 3 CHARACTER, 2 REQUISITIONED\n\n\nNote that you can include AGENTS OF THE IMPERIUM DEDICATED TRANSPORT units in such an army as normal, but each unit must start the battle with one or more units embarked within it, or it cannot be deployed for that battle and will count as having been destroyed during the first battle round.",
+        "description": "If your army faction is AGENTS OF THE IMPERIUM, select detachments as normal.\n\nIf your army Faction is not AGENTS OF THE IMPERIUM, but every model in your army has the IMPERIUM keyword, you can include AGENTS OF THE IMPERIUM units in your army even if they do not have the Faction keyword you selected in the Select Army Faction step. In this case, the maximum number of AGENTS OF THE IMPERIUM units you can include in your army depends on the battle size, as shown below.\n\nIncursion: 1 RETINUE, 1 CHARACTER, 1 REQUISITIONED\nStrike Force: 2 RETINUE, 2 CHARACTER, 1 REQUISITIONED\nOnslaught: 3 RETINUE, 3 CHARACTER, 2 REQUISITIONED\n\n\nNote that you can include AGENTS OF THE IMPERIUM DEDICATED TRANSPORT units in such an army as normal, but each unit must start the battle with one or more units embarked within it, or it cannot be deployed for that battle and will count as having been destroyed during the first battle round.",
         "hidden": false,
         "modifiers": [
           {
@@ -4447,6 +4477,12 @@
         "id": "adc1-e09a-fcd4-8d77",
         "description": "Each time an attack targets this unit, if it contains models with different Toughness characteristics, until the attacking unit has finished making its attacks, use the Toughness characteristic of the majority of the models in that unit when determining what roll is required for that attack to successfully wound. If two or more Toughness characteristics are tied for majority, use the highest value. \nFor the purposes of determining which models in this unit can embark within a TRANSPORT, Kill Team Terminator models, Kill Team Outrider models, Kill Team Biker models and models equipped with a jump pack each take up the space of 2 models, but can otherwise embark within any TRANSPORT their unit can embark within, even though similar models in other units have the TERMINATOR, MOUNTED or JUMP PACK keywords. \nFor the purposes of interacting with terrain features, all models in units with this ability are considered Infantry models, even though similar models in other units may have the Mounted or Jump Pack keywords. \n**Designer’s Note**: *While the abstractions in the above rule cause some models to behave differently to similar models in other units, they are designed to minimise complicated movement, Transport and Benefit of Cover rules.*",
         "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "d73a-c672-5b0e-503e",
+        "hidden": false,
+        "description": "At the beginning of each battle round, gain 1 CP if a model with this ability is your WARLORD."
       }
     ],
     "sharedSelectionEntries": [
@@ -4511,7 +4547,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           }
         ],
         "infoLinks": [
@@ -4585,7 +4621,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 15,
+            "value": 25,
             "conditions": [
               {
                 "childId": "b00-cd86-4b4c-97ba",
@@ -5231,7 +5267,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -5320,6 +5356,22 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
               }
             ]
           }
@@ -5808,7 +5860,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -5932,7 +5984,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 20,
             "conditions": [
               {
                 "childId": "b00-cd86-4b4c-97ba",
@@ -6409,7 +6461,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           }
         ],
         "infoLinks": [
@@ -6485,6 +6537,22 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
               }
             ]
           }
@@ -7263,22 +7331,6 @@
             ]
           },
           {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 30,
-            "conditions": [
-              {
-                "childId": "b00-cd86-4b4c-97ba",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "notInstanceOf",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "2705-c926-9c62-d954",
             "type": "set",
             "value": 2,
@@ -7291,6 +7343,22 @@
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 30,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -8761,22 +8829,6 @@
             ]
           },
           {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 20,
-            "conditions": [
-              {
-                "childId": "b00-cd86-4b4c-97ba",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "notInstanceOf",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "078a-7b98-f617-1002",
             "type": "set",
             "value": 2,
@@ -8789,6 +8841,22 @@
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 20,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -9821,7 +9889,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 80
           }
         ],
         "entryLinks": [
@@ -10074,6 +10142,22 @@
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -12119,22 +12203,6 @@
             ]
           },
           {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 15,
-            "conditions": [
-              {
-                "childId": "b00-cd86-4b4c-97ba",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "notInstanceOf",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "f991-243a-7c5c-ffd9",
             "type": "set",
             "value": 2,
@@ -12167,6 +12235,22 @@
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 15,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -12692,7 +12776,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 80
           }
         ],
         "entryLinks": [
@@ -12969,22 +13053,6 @@
             ]
           },
           {
-            "field": "51b2-306e-1021-d207",
-            "type": "decrement",
-            "value": 5,
-            "conditions": [
-              {
-                "childId": "b00-cd86-4b4c-97ba",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "notInstanceOf",
-                "value": 1
-              }
-            ]
-          },
-          {
             "affects": "self.entries.recursive.profiles.Ranged Weapons",
             "field": "7f1b-8591-2fcf-d01c",
             "join": ", ",
@@ -13000,6 +13068,22 @@
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 5,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -14550,7 +14634,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           }
         ],
         "entryLinks": [
@@ -14841,6 +14925,22 @@
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -15905,6 +16005,13 @@
             "hidden": false,
             "targetId": "730a-dcfd-f2aa-cdd6",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "659f-8e19-72d0-56ed",
+            "hidden": false,
+            "targetId": "d73a-c672-5b0e-503e",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -15939,22 +16046,6 @@
             ]
           },
           {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 35,
-            "conditions": [
-              {
-                "childId": "b00-cd86-4b4c-97ba",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "notInstanceOf",
-                "value": 1
-              }
-            ]
-          },
-          {
             "affects": "self.entries.recursive.profiles.Ranged Weapons",
             "field": "7f1b-8591-2fcf-d01c",
             "join": ", ",
@@ -15970,6 +16061,22 @@
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 35,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -16557,6 +16664,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "7a8e-9e47-a3fc-582c",
+            "hidden": false,
+            "targetId": "d73a-c672-5b0e-503e",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -16591,22 +16705,6 @@
             ]
           },
           {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 20,
-            "conditions": [
-              {
-                "childId": "b00-cd86-4b4c-97ba",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "notInstanceOf",
-                "value": 1
-              }
-            ]
-          },
-          {
             "affects": "self.entries.recursive.associations.profiles.Unit",
             "field": "55a7-5b54-c60d-11dc",
             "join": ", ",
@@ -16629,6 +16727,22 @@
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 20,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -16699,7 +16813,7 @@
             ]
           },
           {
-            "name": "Spy Network",
+            "name": "Tactical Leader",
             "id": "19cd-fd4e-a442-e532",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -16707,7 +16821,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time your opponent gains a CP as the result of an ability, roll one D6: on a 2+, you also gain 1CP.",
+                "$text": "Once per battle round per army, using a Core Stratagem targeting this unit costs 1 CP less.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17276,6 +17390,13 @@
             "id": "21ec-a2bd-f775-36ee",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "f50d-d943-c49f-5ba9",
+            "hidden": false,
+            "targetId": "d73a-c672-5b0e-503e",
             "type": "rule"
           }
         ],
@@ -18465,11 +18586,18 @@
             "type": "rule"
           },
           {
-            "name": "Power of the Rosette",
+            "name": "Tactical Leader",
             "id": "e20-46fe-896a-6a6f",
             "hidden": false,
             "targetId": "45a6-4631-f66e-3ca2",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "8116-b134-c67d-534c",
+            "hidden": false,
+            "targetId": "d73a-c672-5b0e-503e",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -18683,22 +18811,6 @@
             ]
           },
           {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10,
-            "conditions": [
-              {
-                "childId": "b00-cd86-4b4c-97ba",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "notInstanceOf",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "9215-ba42-1569-e165",
             "type": "set",
             "value": 2,
@@ -18731,6 +18843,22 @@
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -23671,7 +23799,7 @@
             "type": "rule"
           },
           {
-            "name": "Power of the Rosette",
+            "name": "Tactical Leader",
             "id": "dae2-efb8-471b-ec22",
             "hidden": false,
             "targetId": "45a6-4631-f66e-3ca2",
@@ -25136,10 +25264,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Ordo Xenos Alien Hunters",
+                    "id": "bcef-22fd-7d45-58d4",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+                  },
+                  {
                     "name": "Deathwatch Mission Tactics",
                     "id": "e9d9-5b1a-3377-bf4f",
                     "description": "At the start of your Command phase, you can select one of the Mission Tactics found below. Until the start of your next Command phase, that Mission Tactic is active and its effects apply to all ^^Deathwatch^^ units in your army. Each Mission Tactic can only be selected once per battle.\n\n\n**Furor Tactics**\nWhile this Mission Tactic is active, weapons equipped by ^^Deathwatch^^ units from your army have the [SUSTAINED HITS 1] ability.\n\n\n**Malleus Tactics**\nWhile this Mission Tactic is active, weapons equipped by ^^Deathwatch^^ units from your army have the [LETHAL HITS] ability.\n\n\n**Purgatus Tactics**\nWhile this Mission Tactic is active, each time a ^^Deathwatch^^ model from your army makes an attack, on a Critical Wound, that attack has the [PRECISION] ability.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Armour Of Contempt (1 CP)",
+                    "id": "c170-77a3-eeff-5a0a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 DEATHwATCH unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Incoming AP worsens by 1 until attacker finishes."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Rapid Tactical Relocation (1 CP)",
+                    "id": "2e39-eb24-1ea0-5bf8",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "End of enemy Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 INQUISITOR or DEATHwATCH INFANTRy unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Remove unit; next friendly Movement reinforcements, return anywhere more than 8\" horizontally from enemies."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "You cannot select a unit that is engaged with at least one enemy units."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Adaptive Tactics (1 CP)",
+                    "id": "fed0-b137-350f-5cd4",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Your Command phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 DEATHwATCH unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Choose Furor, Malleus or Purgatus for unit until next friendly Command phase, replacing other active tactic even if already used."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Kraken Rounds (1 CP)",
+                    "id": "21c4-e3f1-798f-5f88",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 DEATHwATCH INFANTRy unit (friendly) that has not been selected to shoot this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Ranged AP improves by 1 and range +6\" this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "You cannot select any units that have already been targeted with either the Dragonfire Rounds or Hellfire Rounds Stratagems this phase."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Dragonfire Rounds (1 CP)",
+                    "id": "dbde-c4d9-6344-503a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 DEATHwATCH INFANTRy unit (friendly) that has not been selected to shoot this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Ranged Assault and Ignores Cover this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "You cannot select any units that have already been targeted with either the Kraken Rounds or Hellfire Rounds Stratagems this phase."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hellfire Rounds (1 CP)",
+                    "id": "e9fa-c7c2-4227-5aec",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 DEATHwATCH INFANTRy unit (friendly) that has not been selected to shoot this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Ranged non-Devastating Wounds weapons gain Anti-Infantry 2+ and Anti-Monster 5+ this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "You cannot select any units that have already been targeted with either the Kraken Rounds or Dragonfire Rounds Stratagems this phase."
+                      }
+                    ]
                   }
                 ]
               },
@@ -25213,10 +25583,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Ordo Hereticus Purgation Force",
+                    "id": "e227-92b8-5de4-549a",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Take and Hold."
+                  },
+                  {
                     "name": "Root Out Heresy",
                     "id": "9e60-00d6-ecf7-929f",
                     "description": "Ranged weapons equipped by ^^Adeptus Arbites, Inquisitor, Inquisitorial Agents^^ and ^^Ordo Hereticus^^ models from your army have the [IGNORES COVER] ability.\n\n\nEach time an ^^Adeptus Arbites, Inquisitor, Inquisitorial Agents^^ or ^^Ordo Hereticus^^ model from your army makes an attack that targets a ^^Chaos^^ unit containing 5 or more models, that attack has the [SUSTAINED HITS 1] ability.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Dispense Justice (1 CP)",
+                    "id": "f81f-c501-90b1-5417",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Your Shooting phase or the Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS unit (friendly) that has not been selected to shoot or fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Weapons gain Lethal Hits this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Execution Order (2 CP)",
+                    "id": "3b40-b76d-f02a-5214",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Your Command phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS INFANTRy unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Choose enemy Character unit; weapons gain Precision against it until next friendly Command phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Inviolate Jurisdiction (1 CP)",
+                    "id": "5400-3950-7076-5c9a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS INFANTRy unit (friendly) within range of an objective marker and that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "FNP 5+ this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Exact Punishment (1 CP)",
+                    "id": "cde3-830b-6d0f-5ab3",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Enemy Shooting phase, after an AGENTS OF THE IMpERIUM unit (friendly) is destroyed as the result of an enemy unit's attacks."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS unit (friendly) that was within 6\" of the destroyed unit (you cannot target the destroyed unit with the Stratagem)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Return fire exclusively against triggering enemy if eligible."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Line Of Fire (1 CP)",
+                    "id": "f0d0-1720-e54b-5e80",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS unit (friendly) that has not been selected to shoot this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Non-Blast ranged weapons can target enemies engaged by friendly units within 12\" this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Stun Grenades (1 CP)",
+                    "id": "c35e-8a98-8f35-5ecf",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Start of any phase (excluding the Command phase)."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS GRENADES unit (friendly) that is not engaged with at least one enemy units."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Visible non-Monster/non-Vehicle enemy within 8\" tests battle-shock and suffers -1 hit this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -25290,10 +25902,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Ordo Malleus Daemon Hunters",
+                    "id": "7814-26fd-d666-5a8b",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Priority Assets."
+                  },
+                  {
                     "name": "Destroy the Daemonic",
                     "id": "e6e1-7189-70a5-f53b",
                     "description": "Each time an ^^Inquisitor, Inquisitorial Agents^^ or ^^Ordo Malleus^^ model from your army makes an attack, re-roll a Hit roll of 1 and, if the target is a ^^Daemon^^ unit, re-roll a Wound roll of 1 as well.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Steel Heart (1 CP)",
+                    "id": "8118-34df-8d21-59c5",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Your Movement phase, after a GREy KNIGHTS TERMINATOR SQUAD unit (friendly) Falls Back."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "That GREY KNIGHTS TERMINATOR SQUAD unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Shoot and charge after Falling Back this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Rites Of Exorcism (1 CP)",
+                    "id": "cd76-69bb-d092-5208",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Your Shooting phase or the Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 INQUISITOR, INQUISITORIAl AGENTS or ORDO MAllEUS unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Visible daemon within 12\" tests battle-shock; if failed, Agents attacks against it gain Devastating Wounds this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ritual Of Warding (1 CP)",
+                    "id": "62f3-afca-c930-5298",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Start of any Command phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 INQUISITOR, INQUISITORIAl AGENTS or ORDO MAllEUS unit (friendly) that is within range of an objective marker you control."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Ward objective; retain control until enemy controls at start/end of turn. While controlled, no enemy daemon set-up within 6\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hexagrammic Wards (1 CP)",
+                    "id": "5ac4-2984-2254-52c4",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 ORDO MAllEUS unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Attacker's Psychic weapons gain Hazardous this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Truesilver Armour (1 CP)",
+                    "id": "e90a-ae28-4cc6-55cb",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Enemy Shooting phase orthe Fight phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 GREy KNIGHTS TERMINATOR SQUAD unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Incoming AP worsens by 1 through enemy attacks."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Psybolt Ammunition (1 CP)",
+                    "id": "ac96-8858-bd62-5850",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 GREy KNIGHTS TERMINATOR SQUAD unit (friendly) that has not been selected to shoot this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Ranged weapons gain Lethal Hits and Psychic this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -25367,10 +26221,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Imperialis Fleet",
+                    "id": "0d3b-624b-684e-5535",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Reconnaissance."
+                  },
+                  {
                     "name": "At All Costs",
                     "id": "dd5f-5aac-a976-1d59",
                     "description": "At the start of your Command phase, you can select one of the following to apply:\n\n\n**Eliminate At All Costs**\nSelect one enemy unit on the battlefield. Until the start of your next Command phase, each time an ^^Agents of the Imperium^^ model from your army makes an attack that targets that enemy unit, add 1 to the Hit roll.\n\n\n**Acquire At All Costs**\nSelect one objective marker on the battlefield. Until the start of your next Command phase, while an ^^Agents of the Imperium^^ unit from your army is within range of that objective marker, improve the Leadership and Objective Control characteristics of models in that unit by 1 and models in that unit have a 5+ invulnerable save.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Close-Quarters Barrage (1 CP)",
+                    "id": "09f9-b931-a892-5da7",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 VOIDFARERS unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Ranged attacks within 12\" improve S and AP by 1 this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Masters Of The Void (1 CP)",
+                    "id": "180a-0e1e-cb09-553c",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Your Movement phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 VOIDFARERS CHARACTER unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Friendly Agents arriving from Strategic Reserves this turn may enter enemy deployment zone; other restrictions remain."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Selfless Bodyguard (1 CP)",
+                    "id": "afdc-60c0-a485-5645",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 AGENTS OF THE IMpERIUM Attached unit that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Precision attacks allocated to Characters are redirected to chosen Bodyguard on 2+ if any remain, this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Emperor’s Will (1 CP)",
+                    "id": "1cc5-f3af-5eea-5c21",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Your Movement phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 AGENTS OF THE IMpERIUM unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Shoot after advance or fall back this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Violent Acquisition (2 CP)",
+                    "id": "c7c0-4e52-1d5a-5295",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Your Shooting phase or the Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 AGENTS OF THE IMpERIUM unit (friendly)."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Attacks against enemies on objectives gain Sustained Hits 1, Lance and Ignores Cover this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Displacer Field (1 CP)",
+                    "id": "aa89-5957-52dd-5f9e",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Enemy Shooting phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 AGENTS OF THE IMpERIUM CHARACTER unit (friendly) (excluding OFFICIO ASSASSINORUM units) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "4++ this phase; after attacker finishes, if unengaged, normal move up to 6\" as if Fly."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -25444,10 +26540,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Veiled Blade Elimination Force",
+                    "id": "67c8-9440-bd29-5b3b",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Disruption."
+                  },
+                  {
                     "name": "Extremis Sanction",
                     "id": "1da6-2e09-b9c2-9504",
                     "description": "^^Officio Assassinorum^^ units from your army can use the Overkill, Soulless Horror and Shieldbreaker abilities twice per battle, instead of once per battle (but cannot use such an ability more than once in the same battle round). \n\nWhen mustering your army, each ^^Officio Assassinorum^^ unit from your army has the relevant Extremis ability, and you must increase the points cost of each of those units by the amount shown. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Hyperstimms (2 CP)",
+                    "id": "2e90-dcaa-8355-57a8",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 Agents of the Imperium Character unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "+1 T this phase; Eversor also gains FNP 4+."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Prime Target (1 CP)",
+                    "id": "6c61-625e-6a2f-53c4",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Your Shooting phase or the Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 Agents of the Imperium unit (friendly) that has not been selected to shoot or fight this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Reroll wound rolls of 1 against Character units; Assassin models reroll all wounds against enemy Warlord this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ensnaring Trap (1 CP)",
+                    "id": "04e5-7eed-f735-5a94",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "End of enemy Charge phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 Agents of the Imperium Infantry unit (friendly) that is within 6\" of at least one enemy units and would be eligible to declare a charge against at least one of those enemy units."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Charge only triggering enemies; Callidus successfully charging gains +1 melee wound rolls through turn end."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Blind Grenades (1 CP)",
+                    "id": "fb65-8018-50bd-53eb",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Enemy Charge phase, after an enemy unit has declared a charge."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 Agents of the Imperium Grenades or Vindicare Assassin unit (friendly) that was selected as one of the targets of that charge and is not engaged with at least one enemy units."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Enemy charge -1 this phase, or -2 for Vindicare target."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Orbital Oversight (1 CP)",
+                    "id": "b2ed-b4f1-aa45-5759",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Enemy Shooting phase, after an enemy unit selects targets."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 Agents of the Imperium Infantry unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Enemy shooters must be within 18\", or 6\" if chosen unit has Lone Operative, this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Will‑Sapping Salvo (1 CP)",
+                    "id": "cc30-5cf4-56e2-554d",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "a0a3-8043-5eab-5013",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "0b9a-0ce5-b520-5099",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "695e-ce3e-b6fa-5fcd",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4ac0-baad-01d9-5828",
+                        "$text": "Your Shooting phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "3ca1-d286-92fa-5b67",
+                        "$text": "1 Agents of the Imperium Infantry unit (friendly) that has not been selected to shoot this phase."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "45f8-5b22-c9e7-56b7",
+                        "$text": "Ranged Sustained Hits 1 this phase; Culexus ranged D becomes 3."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "d510-de96-ff21-515f",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               }
@@ -25867,22 +27205,6 @@
             ]
           },
           {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 15,
-            "conditions": [
-              {
-                "childId": "b00-cd86-4b4c-97ba",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "notInstanceOf",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "b389-7afe-f538-f805",
             "type": "set",
             "value": 2,
@@ -25895,6 +27217,22 @@
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 15,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -27459,22 +28797,6 @@
         ],
         "modifiers": [
           {
-            "field": "51b2-306e-1021-d207",
-            "type": "multiply",
-            "value": 2,
-            "conditions": [
-              {
-                "childId": "model",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "4469-7239-717e-9abd",
-                "shared": true,
-                "type": "atLeast",
-                "value": 7
-              }
-            ]
-          },
-          {
             "field": "hidden",
             "type": "set",
             "value": true,
@@ -27517,23 +28839,6 @@
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "set",
-            "value": 60,
-            "conditions": [
-              {
-                "childId": "b00-cd86-4b4c-97ba",
-                "childName": "Imperium - Agents of the Imperium",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -27582,6 +28887,81 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 100,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              },
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 7
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 60,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              },
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "lessThan",
+                "value": 7
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 120,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              },
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 7
               }
             ]
           }
@@ -29490,22 +30870,6 @@
         ],
         "modifiers": [
           {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 15,
-            "conditions": [
-              {
-                "childId": "b00-cd86-4b4c-97ba",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "notInstanceOf",
-                "value": 1
-              }
-            ]
-          },
-          {
             "comment": "Agents visibility",
             "field": "hidden",
             "type": "set",
@@ -29567,6 +30931,22 @@
                 "scope": "6d21-f616-901f-6546",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 15,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -30070,7 +31450,7 @@
                               },
                               {
                                 "name": "Keywords",
-                                "$text": "Psychic, Sustained Hits 1",
+                                "$text": "Precision, Psychic, Sustained Hits 1",
                                 "typeId": "7f1b-8591-2fcf-d01c"
                               }
                             ]
@@ -32673,7 +34053,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           }
         ],
         "entryLinks": [
@@ -32884,22 +34264,6 @@
         ],
         "modifiers": [
           {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10,
-            "conditions": [
-              {
-                "childId": "b00-cd86-4b4c-97ba",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "notInstanceOf",
-                "value": 1
-              }
-            ]
-          },
-          {
             "comment": "Agents visibility",
             "field": "hidden",
             "type": "set",
@@ -32943,6 +34307,22 @@
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 20,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -33465,12 +34845,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "0",
+                            "$text": "-1",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -35005,7 +36385,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -35267,22 +36647,6 @@
         ],
         "modifiers": [
           {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 15,
-            "conditions": [
-              {
-                "childId": "b00-cd86-4b4c-97ba",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "notInstanceOf",
-                "value": 1
-              }
-            ]
-          },
-          {
             "comment": "Agents visibility",
             "field": "hidden",
             "type": "set",
@@ -35386,6 +36750,22 @@
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 15,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -43695,7 +45075,7 @@
                             "characteristics": [
                               {
                                 "name": "Range",
-                                "$text": "12\"",
+                                "$text": "18\"",
                                 "typeId": "9896-9419-16a1-92fc"
                               },
                               {
@@ -49554,7 +50934,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "4",
+                        "$text": "2",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
@@ -49579,7 +50959,8 @@
                       },
                       {
                         "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c"
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Twin-Linked"
                       }
                     ]
                   }
@@ -56963,6 +58344,13 @@
             "hidden": false,
             "targetId": "676c-ecb5-d24d-3540",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "a9a1-08a7-7251-5481",
+            "hidden": false,
+            "targetId": "d73a-c672-5b0e-503e",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -57442,6 +58830,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Captain",
+            "id": "bba2-2af7-01ad-59c6",
+            "hidden": false,
+            "primary": false,
+            "targetId": "2d7f-1892-2fd0-e29c"
           }
         ],
         "constraints": [
@@ -57541,6 +58936,13 @@
             "id": "d899-ff9d-6071-010e",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "b0d9-d8a1-221e-5c8b",
+            "hidden": false,
+            "targetId": "d73a-c672-5b0e-503e",
             "type": "rule"
           }
         ],
@@ -58219,7 +59621,7 @@
               },
               {
                 "name": "A",
-                "$text": "2",
+                "$text": "1",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -58738,7 +60140,7 @@
               },
               {
                 "name": "BS",
-                "$text": "4+",
+                "$text": "3+",
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
@@ -59002,7 +60404,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Pistol",
+                "$text": "Close-Quarters",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -59048,7 +60450,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Hazardous, Pistol",
+                "$text": "Close-Quarters, Hazardous",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -61085,7 +62487,7 @@
                           },
                           {
                             "name": "BS",
-                            "$text": "3+",
+                            "$text": "4+",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
@@ -61131,7 +62533,7 @@
                           },
                           {
                             "name": "BS",
-                            "$text": "3+",
+                            "$text": "4+",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
@@ -62173,7 +63575,7 @@
               },
               {
                 "name": "BS",
-                "$text": "4+",
+                "$text": "3+",
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
@@ -62183,7 +63585,7 @@
               },
               {
                 "name": "AP",
-                "$text": "-1",
+                "$text": "-2",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -63094,7 +64496,7 @@
                   },
                   {
                     "name": "Sv",
-                    "$text": "3+",
+                    "$text": "4+",
                     "typeId": "450-a17e-9d5e-29da"
                   },
                   {
@@ -64401,7 +65803,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Blast 1, Heavy, Lethal Hits, Rapid Fire 1",
+                        "$text": "Blast, Heavy, Lethal Hits, Rapid Fire 1",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -68394,6 +69796,13 @@
             "hidden": false,
             "targetId": "58c1-ec7a-74f5-26b9",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "b3de-a658-a24a-5d81",
+            "hidden": false,
+            "targetId": "d73a-c672-5b0e-503e",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -70621,7 +72030,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of the Declare Battle Formations step, you can select up to three AGENTS OF THE IMPERIUM INFANTRY units from your army (excluding GREY KNIGHTS TERMINATOR SQUAD units) - those units gain the Infiltrators ability.",
+                    "$text": "At the start of the Declare Battle Formations step, you can select up to three AGENTS OF THE IMPERIUM INFANTRY units from your army (excluding GREY KNIGHTS TERMINATOR SQUAD units) - those units gain the Infiltrators ability.\nFAQ: A CHARACTER attached to the selected unit also gains the ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -70821,7 +72230,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of the Declare Battle Formations step, you can select up to three VOIDFARERS units from your army - those units gain the Deep Strike ability.",
+                    "$text": "At the start of the Declare Battle Formations step, you can select up to three VOIDFARERS units from your army - those units gain the Deep Strike ability.\nFAQ: A CHARACTER attached to the selected unit also gains the ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

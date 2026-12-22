@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 22,
+    "revision": 23,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -921,6 +921,12 @@
         "id": "7a21-a958-e47d-5c0d",
         "description": "At the start of the battle round, you can select one of the Doctrina Imperatives below. Until the end of the battle round, that Doctrina Imperative is active for your army, and all units from your army that have the Doctrina Imperatives ability gain the relevant abilities shown below.\n\nPROTECTOR IMPERATIVE\n■ Ranged weapons equipped by models in this unit have the [HEAVY] ability.\n■ Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n■ Each time a melee attack targets this unit, if this unit has the ^^**Battleline**^^ keyword and/or it is within 6\" of one or more friendly **^^Adeptus Mechanicus Battleline**^^ units, subtract 1 from the Hit roll.\n\nCONQUEROR IMPERATIVE\n■ Ranged weapons equipped by models in this unit have the [ASSAULT] ability.\n■ Improve the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n■ Each time a model in this unit makes an attack, if this unit has the **^^Battleline**^^ keyword and/or it is within 6\" of one or more friendly **^^Adeptus Mechanicus Battleline**^^ units, improve the Armour Penetration characteristic of that attack by 1.",
         "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "aa51-c754-ac60-50cc",
+        "hidden": false,
+        "description": "At the beginning of each battle round, gain 1 CP if a model with this ability is your WARLORD."
       }
     ],
     "sharedSelectionEntries": [
@@ -3008,7 +3014,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 220
+            "value": 245
           },
           {
             "name": "Crusade Points",
@@ -3143,6 +3149,13 @@
             "hidden": false,
             "targetId": "2645-89b9-6b5a-b032",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "3115-ae72-0608-53c8",
+            "hidden": false,
+            "targetId": "aa51-c754-ac60-50cc",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -3720,7 +3733,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 60
+            "value": 50
           },
           {
             "name": "Crusade Points",
@@ -4057,7 +4070,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 120,
+            "value": 100,
             "conditions": [
               {
                 "childId": "model",
@@ -4458,7 +4471,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 55
           },
           {
             "name": "Crusade Points",
@@ -4762,7 +4775,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 130,
+            "value": 110,
             "conditions": [
               {
                 "childId": "model",
@@ -5094,7 +5107,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -5422,7 +5435,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 80,
+            "value": 85,
             "conditions": [
               {
                 "childId": "model",
@@ -5439,7 +5452,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 90,
+            "value": 95,
             "conditions": [
               {
                 "childId": "model",
@@ -5450,25 +5463,6 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 3
-              }
-            ]
-          },
-          {
-            "affects": "group",
-            "field": "add-info",
-            "scope": "root-entry",
-            "type": "add",
-            "value": "bec5-4288-34a6-ccfa",
-            "conditions": [
-              {
-                "childId": "48bd-eeae-171d-a10a",
-                "childName": "Skitarii Hunter Cohort",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
               }
             ]
           }
@@ -5882,7 +5876,7 @@
                           {
                             "name": "pts",
                             "typeId": "51b2-306e-1021-d207",
-                            "value": 10
+                            "value": 5
                           },
                           {
                             "name": "Crusade Points",
@@ -6357,7 +6351,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 300,
+            "value": 320,
             "conditions": [
               {
                 "childId": "model",
@@ -7413,7 +7407,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 130
           },
           {
             "name": "Crusade Points",
@@ -7703,7 +7697,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 290,
+            "value": 260,
             "conditions": [
               {
                 "childId": "model",
@@ -9028,7 +9022,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -17505,7 +17499,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 35
+            "value": 30
           }
         ],
         "entryLinks": [
@@ -18446,25 +18440,6 @@
               {
                 "childId": "d62d-db22-4893-4bc0",
                 "childName": "1. Incursion (1000 Point limit)",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "affects": "group",
-            "field": "add-info",
-            "scope": "root-entry",
-            "type": "add",
-            "value": "bec5-4288-34a6-ccfa",
-            "conditions": [
-              {
-                "childId": "48bd-eeae-171d-a10a",
-                "childName": "Skitarii Hunter Cohort",
                 "field": "selections",
                 "includeChildSelections": true,
                 "scope": "force",
@@ -19882,7 +19857,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -20177,25 +20152,6 @@
               {
                 "childId": "d62d-db22-4893-4bc0",
                 "childName": "1. Incursion (1000 Point limit)",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "affects": "group",
-            "field": "add-info",
-            "scope": "root-entry",
-            "type": "add",
-            "value": "bec5-4288-34a6-ccfa",
-            "conditions": [
-              {
-                "childId": "48bd-eeae-171d-a10a",
-                "childName": "Skitarii Hunter Cohort",
                 "field": "selections",
                 "includeChildSelections": true,
                 "scope": "force",
@@ -21638,7 +21594,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 170
           },
           {
             "name": "Crusade Points",
@@ -24301,6 +24257,13 @@
             "hidden": false,
             "targetId": "2645-89b9-6b5a-b032",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "bfd8-fce0-4649-5cb7",
+            "hidden": false,
+            "targetId": "aa51-c754-ac60-50cc",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -25329,7 +25292,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -26313,6 +26276,13 @@
             "hidden": false,
             "targetId": "2645-89b9-6b5a-b032",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "2e44-874c-6a6c-5da6",
+            "hidden": false,
+            "targetId": "aa51-c754-ac60-50cc",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -29120,12 +29090,12 @@
                       },
                       {
                         "name": "A",
-                        "$text": "4",
+                        "$text": "3",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
                         "name": "WS",
-                        "$text": "4",
+                        "$text": "4+",
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
@@ -35275,7 +35245,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 50
           },
           {
             "name": "Crusade Points",
@@ -35538,7 +35508,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 95,
+            "value": 90,
             "conditions": [
               {
                 "childId": "model",
@@ -35554,7 +35524,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 130,
             "conditions": [
               {
                 "childId": "model",
@@ -41598,7 +41568,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 180
+            "value": 205
           },
           {
             "name": "Crusade Points",
@@ -41733,6 +41703,13 @@
             "hidden": false,
             "targetId": "2645-89b9-6b5a-b032",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "b750-7c21-89d9-5c9d",
+            "hidden": false,
+            "targetId": "aa51-c754-ac60-50cc",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -41794,7 +41771,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "**Fanatical Devotion:** You can select one friendly **^^Skitarii^^** or **^^Thulia Ghuld^^** unit within 6\" of this model; until the start of your next Command phase, that unit is eligible to shoot and declare a charge in a turn in which it Advanced.\n\n**Adaptive Tactics:** You can select one friendly **^^Skitarii^^** or **^^Thulia Ghuld^^** unit within 6\" of this model; until the start of your next Command phase, that unit is eligible to shoot and declare a charge in a turn in which it Fell Back.\n\n**The Fires of Mars:** You can select one friendly **^^Skitarii^^** or **^^Thulia Ghuld^^** unit within 6\" of this model; until the start of your next Command phase, the Conqueror Imperative and Protector Imperative are both active for that unit.",
+                "$text": "**Fanatical Devotion:** You can select one friendly **^^Skitarii^^** or **^^Thulia Ghuld^^** unit within 6\" of this model; until the start of your next Command phase, that unit is eligible to shoot and declare a charge in a turn in which it Advanced.\n\n**Adaptive Tactics:** You can select one friendly **^^Skitarii^^** or **^^Thulia Ghuld^^** unit within 6\" of this model; until the start of your next Command phase, that unit is eligible to shoot and declare a charge in a turn in which it Fell Back.\n\n**The Fires of Mars:** You can select one friendly **^^Skitarii^^** or **^^Thulia Ghuld^^** unit within 6\" of this model; until the start of your next Command phase, the Conqueror Imperative and Protector Imperative are both active for that unit.\nFAQ: Choose the affected unit after choosing the Icon of War ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -42245,7 +42222,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -44887,7 +44864,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "After both players have deployed their armies, you can select up to three SKITARII INFANTRY units from your army and redeploy all of those units. When doing so, any of those units can be placed into Strategic Reserves, regardless of how many units are already in Strategic Reserves.",
+                    "$text": "SKITARII MARSHAL only. After both players have deployed their armies, you can select up to three SKITARII INFANTRY units from your army and redeploy all of those units. When doing so, any of those units can be placed into Strategic Reserves, regardless of how many units are already in Strategic Reserves.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -46610,7 +46587,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 40
               },
               {
                 "name": "Crusade Points",
@@ -56872,10 +56849,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Rad-zone Corps",
+                "id": "60cc-3c72-9456-555c",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Take and Hold."
+              },
+              {
                 "name": "Rad-bombardment",
                 "id": "4981-c675-821-f9f1",
                 "description": "BOMBARDMENT\nAt the start of the first battle round, for each enemy unit within your opponent’s deployment zone, your opponent must decide whether that unit will take cover or stand firm. You then roll one D6 for each of those enemy units and apply the relevant result below:\n- Unit Standing Firm: On a 3+, that unit suffers D3 mortal wounds.\n- Unit Taking Cover: That unit is battle-shocked. On a 5+, that unit suffers D3 mortal wounds.\n\nFALLOUT\nAt the start of your Command phase during the second, third, fourth and fifth battle rounds, roll one D6 for each enemy unit within your opponent’s deployment zone. On a 3+, that unit suffers 1 mortal wound and must take a Battle-shock test.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Bulwark Imperative (2 CP)",
+                "id": "f4e7-84e1-6ea2-53d5",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Enemy Shooting phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 SKITARII unit (friendly) that was selected as the target of at least one of the attacking unit's attacks. If the unit is BATTLELINE, you can also target 1 friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "All chosen units gain 4++ this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Pre-Calibrated Purge Solution (1 CP)",
+                "id": "697c-758b-0848-578a",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 ADEPTUS MECHANICUS unit (friendly) that has not been selected to shoot this phase. If the unit is BATTLELINE, you can also target 1 friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Reroll ranged hits against enemies in enemy deployment zone this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Baleful Halo (2 CP)",
+                "id": "f16d-5dd3-b082-5f6b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Fight phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 ADEPTUS MECHANICUS unit (friendly) (excluding Vehicle units) that was selected as the target of at least one of the triggering enemy's attacks. If the unit is BATTLELINE, you can also target 1 friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Incoming attacks against chosen units suffer -1 wound this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Aggressor Imperative (1 CP)",
+                "id": "e56f-78f3-7965-56de",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 SKITARII unit (friendly) that has not been selected to move this phase. If the unit is BATTLELINE, you can also target 1 friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Chosen units advance 6\" rather than rolling this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Extinction Order (1 CP)",
+                "id": "6de5-76d8-880d-55f3",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 Tech-Priest model (friendly) and one objective marker within 24\" of that model."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "D6 per enemy on chosen objective; 4+ deals 1 MW and forces battle-shock test."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Lethal Dosage (1 CP)",
+                "id": "6e38-9d9d-ea14-5b21",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 ADEPTUS MECHANICUS unit (friendly) that has not been selected to shoot this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Ranged weapons gain Lethal Hits this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -56958,10 +57177,252 @@
             ],
             "rules": [
               {
-                "name": "Skitarii Hunter Cohort",
+                "name": "Force Disposition — Skitarii Hunter Cohort",
+                "id": "a889-0e81-c24d-5f48",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Reconnaissance."
+              },
+              {
+                "name": "Stealth Optimisation",
                 "id": "66a8-d10b-deee-fe42",
-                "description": "Friendly SKITARII INFANTRY, SKITARII MOUNTED and IRONSTRIDER BALLISTARII units have Stealth.",
+                "description": "In the enemy Shooting phase, whenever an enemy unit is selected to shoot, friendly SKITARII INFANTRY, SKITARII MOUNTED and IRONSTRIDER BALLISTARII units over 12\" away from that enemy gain Stealth until it finishes shooting.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Isolate And Destroy (1 CP)",
+                "id": "ba72-e1ae-8a3c-5468",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 SICARIAN, PTERAXII, SYDONIAN, IRONSTRIDER BALLISTARII or SKITARII MOUNTED unit (friendly) that has not been selected to shoot this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "+1 wound against enemies with no other enemy units within 6\", this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Expedited Purge Protocol (1 CP)",
+                "id": "e9bc-dcb6-1dfb-5564",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Charge phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 SKITARII unit (friendly)."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Charge after advance this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Bionic Endurance (1 CP)",
+                "id": "04ad-7255-a097-5e6a",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 SICARIAN, PTERAXII or SYDONIAN unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "FNP 5+ this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Programmed Withdrawal (1 CP)",
+                "id": "2d59-f34d-0475-5611",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "End of enemy Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "Up to 2 SICARIAN units (friendly), or one SKITARII INFANTRY or SKITARII MOUNTED unit (friendly)."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Remove selected units to Strategic Reserves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "Each unit targeted with this Stratagem must be more than 3\" away from all enemy units."
+                  }
+                ]
+              },
+              {
+                "name": "Shroud Protocols (1 CP)",
+                "id": "fac6-e019-cf74-5eb0",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Enemy Shooting phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 SKITARII INFANTRY unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Ranged attackers must be within 18\" of chosen unit this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Binharic Offence (2 CP)",
+                "id": "254f-a5ac-34f1-5763",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "The start of your Shooting phase or start of the Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "Two SKITARII units (friendly) that have not been selected to shoot or fight this phase, and one enemy unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Both units improve weapon AP by 1 this phase; attack only selected eligible enemy."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "Until phase end, when a model in either of chosen units makes an attack, it can only target the triggering enemy (and only if it is an eligible target]."
+                  }
+                ]
               }
             ]
           },
@@ -57035,10 +57496,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Explorator Maniple",
+                "id": "70d1-e5ee-8b6f-5113",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Priority Assets."
+              },
+              {
                 "name": "Acquisition at any cost",
                 "id": "1bc3-7b38-21d2-2d73",
                 "description": "At the start of your Command phase, select one objective marker. Until the start of your next Command phase, that objective marker is your Acquisition objective marker. Each time an ADEPTUS MECHANICUS model from your army makes an attack, if that model’s  unit is within range of your Acquisition objective marker, or if the target of that attack is within range of your Acquisition objective marker, re-roll a Wound roll of 1.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Priority Reclamation (1 CP)",
+                "id": "d065-8945-c964-5687",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Fight phase, just before an ADEPTUS MECHANICUS unit (friendly) Consolidates."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "That ADEPTUS MECHANICUS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Consolidate up to 6\" if ending on Acquisition objective, this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "You cannot target a unit with this Stratagem if it is within 3\" of at least one enemy units."
+                  }
+                ]
+              },
+              {
+                "name": "Auto-Oracular Retrieval (2 CP)",
+                "id": "9150-a092-d9a1-5fa4",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 ADEPTUS MECHANICUS unit (friendly) that disembarked from a TRANSPORT this turn."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "+1 ranged wound rolls against enemies on Acquisition objective this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Cached Acquisition (1 CP)",
+                "id": "c34f-5b25-6e2d-59cd",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Any phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 ADEPTUS MECHANICUS unit (friendly) that was just destroyed while it was within range of an objective marker you controlled. You can use this Stratagem on the unit even though it was just destroyed."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Retain control of objective until enemy control exceeds yours at phase end."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Reactive Safeguard (1 CP)",
+                "id": "acb5-1e99-6f8b-5f30",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Enemy Charge phase, after an enemy unit has declared a charge."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 ADEPTUS MECHANICUS INFANTRY unit (friendly) within range of your Acquisition objective marker that was selected as a target of that charge, and 1 friendly ADEPTUS MECHANICUS TRANSPORT."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Embark in specified transport."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "Every model in chosen unit must be within 3\" of that TRANSPORT and there must be sufficient transport capacity to embark the entire unit."
+                  }
+                ]
+              },
+              {
+                "name": "Incense Exhausts (1 CP)",
+                "id": "152b-a6aa-6334-5141",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Enemy Shooting phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 ADEPTUS MECHANICUS INFANTRY unit (friendly) that was selected as the target of at least one of the attacking unit's attacks, and 1 friendly ADEPTUS MECHANICUS SMOKE unit within 6\" of it."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Both units gain Stealth and Benefit of Cover this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Infoslave Skull (1 CP)",
+                "id": "3ab7-0079-632c-5ef2",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 TECH-PRIEST model (friendly) and one objective marker within 24\" of that model (excluding your Acquisition objective marker]."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Chosen objective also counts as Acquisition objective until next friendly Command phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -57119,10 +57822,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Data-psalm Conclave",
+                "id": "2ab6-cf42-0d0d-5e42",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Disruption."
+              },
+              {
                 "name": "Benediction of the Omnissiah",
                 "id": "650a-c3b2-3606-f927",
                 "description": "At the start of the first battle round, select one of the following Benedictions of the Omnissiah to be active for **^^Cult Mechanicus^^** units from your army until the end of the battle:\n\nPanegyric Procession:\n\nEach time a **^^Cult Mechanicus^^** model from your army makes a ranged attack that targets a unit within half range, improve the Armour Penetration characteristic of that attack by 1.\n\nCitation in Savagery:\n\nEach time a **^^Cult Mechanicus^^** unit from your army is selected to fight, if that unit made a Charge move this turn, until the end of the phase, add 1 to the Strength and Attacks characteristics of melee weapons equipped by models in that unit.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Chant Of The Remorseless Fist (1 CP)",
+                "id": "4fdd-bb5c-ceb0-5820",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 CULT MECHANICUS unit (friendly) that has not been selected to fight this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Cult Mechanicus models gain +1 melee wound rolls this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Luminescent Blessing (1 CP)",
+                "id": "1c9b-9076-ef49-59a4",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Enemy Shooting phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 CULT MECHANICUS unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Cult Mechanicus models gain 4++ this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Incantation Of The Iron Soul (1 CP)",
+                "id": "94f1-5bed-6a9a-5b80",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Any phase, after you allocate a mortal wound to a CULT MECHANICUS model (friendly)."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "That CULT MECHANICUS model's unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Cult Mechanicus models gain FNP 4+ vs MW this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Verse Of Vengeance (1 CP)",
+                "id": "4c09-ea26-6b35-5499",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Fight phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 CULT MECHANICUS unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Killed unfought Cult Mechanicus models fight after attacker on 4+, then remove, this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Tribute Of Emphatic Veneration (1 CP)",
+                "id": "df3b-1ee2-905a-5d87",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Start of your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 CULT MECHANICUS unit (friendly) and one enemy unit within 18\" of it."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Enemy tests battle-shock; failure imposes -1 to hit until next friendly Command phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Litany Of The Electromancer (1 CP)",
+                "id": "7b74-9822-9dfe-5076",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 CULT MECHANICUS unit (friendly)."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "D6 per enemy within 6\" of Cult Mechanicus model, +1 if Electro-Priest; 5+ deals D3 MW."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -57212,10 +58157,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Cohort Cybernetica",
+                "id": "0a83-4749-b3fd-5d12",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Take and Hold."
+              },
+              {
                 "name": "Cyber Psalm-Programming",
                 "id": "6cd2-7fa1-3feb-5b8b",
                 "description": "Add 2\" to the Move characteristic of models in ^^**Legio Cybernetica**^^ units from your army. In addition, unless that unit is Battle‑shocked, add 1 to the Objective Control characteristic of models in that unit.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Benevolence Of The Omnissiah (1 CP)",
+                "id": "255e-cede-be3d-52eb",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit (friendly)."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "FNP 6+ (5+ vs MW) until next friendly Command phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Auto-Divinatory Targeting (1 CP)",
+                "id": "fa7b-f533-915e-5ff7",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit (friendly), and one objective marker."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "BS becomes 3+ with Ignores Cover, targeting only enemies on selected objective until next friendly Command phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "FAQ: Set BS to 3+ first; Protector then improves it to 2+ unless other modifiers apply."
+                  }
+                ]
+              },
+              {
+                "name": "Motive Imperative (1 CP)",
+                "id": "274a-e033-f786-55ca",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 ADEPTUS MECHANICUS VEHICLE unit (friendly)."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "+3\" M and +1 advance/charge rolls until next friendly Command phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Machine Superiority (1 CP)",
+                "id": "a7e8-a7b2-ddf1-5c0f",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit (friendly)."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Shoot after Falling Back and ignore characteristic/roll/test modifiers except saving throws until turn end."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Machine Spirit Resurgent (1 CP)",
+                "id": "a56c-f18f-071f-532e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit (friendly) that is below its Starting Strength."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Reroll hits, and also wounds if below half strength, until next friendly Command phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Transcendent Cogitation (1 CP)",
+                "id": "5ace-788e-a664-5fbe",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit (friendly)."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Both Protector and Conqueror active until next friendly Command phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -57303,10 +58490,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Haloscreed Battleclade",
+                "id": "a34c-fdfe-102e-50bd",
+                "hidden": false,
+                "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Priority Assets, Purge the Foe."
+              },
+              {
                 "name": "Noospheric Transference",
                 "id": "d8b4-a13d-c7da-cfb7",
                 "description": "In your Command phase, select one or more ADEPTUS MECHANICUS units from your army (including units that are embarked within TRANSPORTS). The maximum number of units you can select depends on the battle size, as follows:\n\n\nINCURSION: 1 UNIT\nSTRIKE FORCE: 2 UNITS\nONSLAUGHT: 3 UNITS\n\nUntil the start of your next Command phase, those units gain the HALO OVERRIDE keyword. Then, select one of the Override abilities below. Until the start of your next Command phase, units from your army with the HALO OVERRIDE keyword have the selected Override ability:\n\nElectromotive Energisation\nAdd 2\" to the Move characteristic of models in this unit.\n\nMicroactuator Bracing\nAdd 1 to the Toughness characteristic of models in this unit.\n\nPredation Protocols\nThis unit is eligible to declare a charge in a turn in which it Advanced.\n\nMuted Servomotors\nModels in this unit have the Stealth ability.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Targeting Override (1 CP)",
+                "id": "bfd8-91d5-29e5-58e3",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Shooting phase or the Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 ADEPTUS MECHANICUS unit (friendly) that has not been selected to shoot or fight this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Unmodified hits of 5+ count as critical this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Eradication Protocols (1 CP)",
+                "id": "0f63-bd98-7cfb-5210",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Shooting phase or the Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 ADEPTUS MECHANICUS unit (friendly) that has not been selected to shoot or fight this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Reroll wound rolls of 1; Halo Override units also reroll hit rolls of 1 this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Analytical Divination (1 CP)",
+                "id": "b89e-5c82-d267-5897",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Enemy Movement phase, after an enemy unit ends a Normal, Advance or Fall Back move."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 Adeptus Mechanicus Infantry unit (excluding Kataphron units) (friendly) that is within 8\" of the triggering enemy and not engaged with at least one enemy units."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Normal move up to D6\", or 6\" for Halo Override."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Guided Retreat (1 CP)",
+                "id": "a782-9334-0c79-56fd",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Movement phase, when a friendly ADEPTUS MECHANICUS unit is selected to make a fall-back move."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "That ADEPTUS MECHANICUS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Shoot and charge after Fall Back; Halo Override unit rerolls hazard rolls."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Neural Overload (1 CP)",
+                "id": "a284-dbb4-5b1d-518c",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 ADEPTUS MECHANICUS unit (friendly)."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Choose Override ability until next friendly Command phase; Halo Override unit takes D3 MW and adds chosen ability, otherwise chosen ability alone."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Aggressive Impulse (1 CP)",
+                "id": "3c36-4eb0-68dd-526b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 Skorpius Dunerider model (friendly) that has not been selected to move this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Until turn end, friendly AdMech units disembarking from specified transport after normal move use assault disembark."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -57380,10 +58809,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Eradication Cohort",
+                "id": "1d8d-dd35-9a5b-5073",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+              },
+              {
                 "name": "Murderous Imperative",
                 "id": "dc09-cb01-528e-56d9",
                 "description": "Each time a model in a **^^Skitarii^^** unit from your army makes an attack: \n- If the Protector Imperative is active for that unit, re‑roll a Hit roll of 1.\n- If the Conqueror Imperative is active for that unit, re‑roll a Wound roll of 1.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Precision Onslaught (1 CP)",
+                "id": "99ff-81af-3bb1-5aab",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Charge phase, after a Sicarian unit (friendly) declares a charge."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "That SICARIAN unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "After charge ends, choose engaged enemy; D6 per friendly model engaged with it, 1 MW per 4+."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Unrelenting Aggression (1 CP)",
+                "id": "177f-7caa-3866-5b8b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Movement phase, after an ADEPTUS MECHANICUS unit (friendly) Falls Back."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "That ADEPTUS MECHANICUS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Shoot after falling back; Skitarii also charge, through turn end."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Analytic Reprisals (1 CP)",
+                "id": "33a6-7128-4c95-525e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Enemy Shooting phase, after an enemy unit has shot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 Skitarii Infantry unit (friendly) that lost at least 1 models as a result of the attacking unit's attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Return fire exclusively against triggering enemy if eligible."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Unshackled Wrath (1 CP)",
+                "id": "b2ed-7871-7a1b-5847",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 Skitarii unit (friendly) that has not been selected to shoot this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Choose Sustained Hits 1 or Lethal Hits on ranged weapons, or both plus Hazardous, for this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Servo‑Driven Charge (1 CP)",
+                "id": "17cf-021c-f6a3-53c6",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 ADEPTUS MECHANICUS unit (friendly) that has not been selected to fight this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Melee gains Lance this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Threat‑Cogitation Targeters (1 CP)",
+                "id": "f965-6881-7094-55a8",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Wargear Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Friendly Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 friendly SKITARII VEHICLE not yet selected to shoot."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Reroll damage on ranged attacks allocated to Monster/Vehicle models this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -57457,10 +59128,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Cohort Acquisitus",
+                "id": "77d4-4f69-0a1d-57e0",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+              },
+              {
                 "name": "Noospheric Recon",
                 "id": "1651-2f8e-81c9-b135",
                 "description": "- Friendly **PTERAXII/INFILTRATORS/RANGERS/SERBERYS RAIDERS/ SERBERYS SULPHURHOUNDS** units have **RECON AUGURY**. \n- Friendly **RECON AUGURY** units have the following ability: **Enhanced Augurs**: In your Shooting phase, this unit can select one **visible** enemy unit within 12\". That enemy unit is **analysed**: \n- While a unit is **analysed**, that unit has +3\" **detection range**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Defect Scrutiny (1 CP)",
+                "id": "1721-2b6b-7132-5b9b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Cohort Acquisitus Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Shooting phase, when a friendly ADEPTUS MECHANICUS unit is selected to shoot ."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "That ADEPTUS MECHANICUS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Choose visible enemy within 12\" of friendly Recon Augury unit; ranged attacks against it gain Ignores Cover."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Clandestine Reposition (1 CP)",
+                "id": "08bf-3939-5ff7-55a3",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Cohort Acquisitus Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "End of enemy Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 friendly unengaged INFILTRATORS/PTERAXII unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Move unit into Strategic Reserves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Repolarised Augurs (1 CP)",
+                "id": "34f6-2c7f-0479-51b4",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Cohort Acquisitus Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Start of enemy Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "1 friendly unengaged RECON AUGURY unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Detection range -3\" through turn end."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -57543,10 +59339,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Lords of the Forge",
+                "id": "ddc4-92de-ad73-5a75",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Priority Assets."
+              },
+              {
                 "name": "War-form Mantles",
                 "id": "d07d-594b-cc77-344c",
                 "description": "Friendly TECH-PRIEST models have: \n- 4+ InSv. \n- Feel No Pain 5+. \n\nFriendly TECH-PRIEST models have the following ability:\n**Baffling Data Screed**: In your Shooting phase, when this unit is **selected to shoot**, if this unit is not **battle-shocked**, you can use this ability. If you do, roll one D6: \n- On a 2+, select one enemy **VEHICLE** unit within 12\" of this unit. That enemy unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**. A unit cannot be selected for this ability more than once per turn. \n- Or: On 2+, those ranged attacks do not prevent this unit from being **hidden**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Overloaded Safeguards (1 CP)",
+                "id": "4418-a639-076f-5211",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Lords of the Forge Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Movement phase, when a friendly TECH-PRIEST unit is selected to make a fall-back move ."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "That TECH-PRIEST unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Move does not prevent shooting or charging."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Holy Avarice (1 CP)",
+                "id": "7f59-ec72-4512-57fe",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Lords of the Forge Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Shooting phase, when a friendly TECH-PRIEST unit starts an action ."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "That TECH-PRIEST unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Action does not prevent shooting."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Scriptural Prognosis (1 CP)",
+                "id": "9bb8-20f8-d1e9-599b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Lords of the Forge Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "In enemy Shooting phase or the Fight phase, when an enemy unit targets a friendly TECH-PRIEST unit that is within range of an objective ."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "That TECH-PRIEST unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Incoming AP worsens by 1 through triggering enemy attacks."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -57627,10 +59548,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Luminen Auto-choir",
+                "id": "8498-07b6-28fe-5faa",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Disruption."
+              },
+              {
                 "name": "Cyber-static Canticles",
                 "id": "91a7-62dc-3c81-cebb",
                 "description": "- Friendly CORPUSCARII units’ ranged attacks have [LETHAL HITS]. \n- When a friendly FULGURITE unit has fought, that unit heals D3 wounds. \nThis detachment has the DATA-PSALM tag and cannot be taken with another DATA-PSALM detachment.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Chant Of Electrotraction (1 CP)",
+                "id": "6a92-0622-271b-5a48",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Luminen Auto-choir Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Movement phase, when a friendly ELECTRO-PRIESTS unit is selected to make an advance move ."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "That ELECTRO-PRIESTS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Move does not prevent charging."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Echoes Of The Conduit Wars (1 CP)",
+                "id": "c700-0c71-046a-5dc5",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Luminen Auto-choir Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Your Shooting phase or the Fight phase, when a friendly ELECTRO-PRIESTS unit is selected to attack ."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "That ELECTRO-PRIESTS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Reroll hit and wound rolls of 1 against enemies on objectives."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Momentum Feedback (1 CP)",
+                "id": "c641-06a3-043b-555c",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "0b91-f2e5-4de6-5850",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "a369-d4fa-17ae-5858",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "0b27-87c8-4736-51dd",
+                    "$text": "Luminen Auto-choir Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "cbd1-e41a-403d-55b3",
+                    "$text": "Enemy Shooting phase, when an enemy unit that targeted a friendly unengaged ELECTRO-PRIESTS unit has shot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "5806-6fb3-ad9e-5d34",
+                    "$text": "That ELECTRO-PRIESTS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "b6bf-56be-cfbe-519c",
+                    "$text": "Surge move up to D6\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "568d-c83c-5ee8-5fe2",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           }
@@ -57657,6 +59703,38 @@
             "import": true,
             "targetId": "b678-4a99-210e-931f",
             "type": "selectionEntryGroup"
+          }
+        ]
+      }
+    ],
+    "profileTypes": [
+      {
+        "name": "Stratagems",
+        "id": "0b91-f2e5-4de6-5850",
+        "characteristicTypes": [
+          {
+            "name": "CP",
+            "id": "a369-d4fa-17ae-5858"
+          },
+          {
+            "name": "Type",
+            "id": "0b27-87c8-4736-51dd"
+          },
+          {
+            "name": "When",
+            "id": "cbd1-e41a-403d-55b3"
+          },
+          {
+            "name": "Target",
+            "id": "5806-6fb3-ad9e-5d34"
+          },
+          {
+            "name": "Effect",
+            "id": "b6bf-56be-cfbe-519c"
+          },
+          {
+            "name": "Restrictions / FAQ",
+            "id": "568d-c83c-5ee8-5fe2"
           }
         ]
       }

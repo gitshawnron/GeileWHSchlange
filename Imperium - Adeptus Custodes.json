@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 28,
+    "revision": 29,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -781,6 +781,36 @@
             "id": "4fec-69c5-da3b-7ffa"
           }
         ]
+      },
+      {
+        "name": "Stratagems",
+        "id": "164e-4478-5391-5b85",
+        "characteristicTypes": [
+          {
+            "name": "CP",
+            "id": "469f-ae19-a712-5775"
+          },
+          {
+            "name": "Type",
+            "id": "50e1-18a1-8a0b-57cb"
+          },
+          {
+            "name": "When",
+            "id": "f060-1f65-6403-58b0"
+          },
+          {
+            "name": "Target",
+            "id": "1574-a434-018d-581f"
+          },
+          {
+            "name": "Effect",
+            "id": "6c0f-9b1d-9109-596e"
+          },
+          {
+            "name": "Restrictions / FAQ",
+            "id": "a528-7a17-11a2-5513"
+          }
+        ]
       }
     ],
     "selectionEntries": [
@@ -887,7 +917,7 @@
               },
               {
                 "name": "Effect",
-                "$text": "Your unit's melee attacks that target an enemy unit (excluding ^^**Monster/Vehicle**^^ units) can re-roll **hit rolls\" of 1.",
+                "$text": "Your unit's melee attacks that target an enemy unit (excluding ^^**Monster/Vehicle**^^ units) can re-roll **hit rolls** of 1.",
                 "typeId": "4fec-69c5-da3b-7ffa"
               }
             ]
@@ -1047,7 +1077,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "(Once per battle round, per unit)\nIf this unit is not **readied**, you can use this ability. If you do, this unit is **readied**.",
+            "$text": "(Once per battle round, per unit)\nIf this unit is not **readied**, you can use this ability. If you do, this unit is **readied**.\nFAQ: This ability allows Dacatarai and Kaptaris to be used in the same Fight phase.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -1148,7 +1178,7 @@
       {
         "name": "Martial Ka'tah",
         "id": "e348-7090-3aff-ee2c",
-        "description": "At the start of your Command phase, friendly ^^**Adeptus Custodes**^^ units with this ability are **readied**. While a friendly unit is **readied**, you can select one of the **ka-tah abilities** for that unit to use. If you do, that unit is no longer **readied**.\n\nEach **ka-tah ability** will tell you when that **ka-tah ability** can be used and the effects that **ka-tah ability** has on the unit using it.",
+        "description": "At the start of your Command phase, friendly ^^**Adeptus Custodes**^^ units with this ability are **readied**. While a friendly unit is **readied**, you can select one of the **ka-tah abilities** for that unit to use. If you do, that unit is no longer **readied**.\n\nEach **ka-tah ability** will tell you when that **ka-tah ability** can be used and the effects that **ka-tah ability** has on the unit using it.\n\nFavoured ka’tah: If your detachment specifies a favoured ka’tah, apply its additional effect when using that ka’tah. A unit without Martial Ka’tah cannot use these abilities.",
         "hidden": false,
         "modifiers": [
           {
@@ -3288,7 +3318,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 165
           },
           {
             "name": "Crusade Points",
@@ -4087,7 +4117,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 240
+            "value": 230
           },
           {
             "name": "Crusade Points",
@@ -4846,7 +4876,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 200
+            "value": 190
           },
           {
             "name": "Crusade Points",
@@ -5143,7 +5173,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 295,
+            "value": 285,
             "conditions": [
               {
                 "childId": "model",
@@ -5190,7 +5220,7 @@
                     "repeats": 1,
                     "scope": "parent",
                     "type": "atLeast",
-                    "value": 1,
+                    "value": 2,
                     "conditions": [
                       {
                         "childId": "any",
@@ -6995,6 +7025,72 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 50,
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 5
+              },
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atMost",
+                "value": 5
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 80,
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 6
+              },
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atMost",
+                "value": 9
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 90,
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 10
+              }
+            ]
           }
         ],
         "profiles": [
@@ -7959,7 +8055,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 25
+                    "value": 35
                   },
                   {
                     "name": "Crusade Points",
@@ -8464,7 +8560,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 185
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -9961,7 +10057,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 265
+            "value": 280
           },
           {
             "name": "Crusade Points",
@@ -12357,7 +12453,7 @@
               },
               {
                 "name": "OC",
-                "$text": "5",
+                "$text": "1",
                 "typeId": "bef7-942a-1a23-59f8"
               },
               {
@@ -13266,7 +13362,7 @@
                     "repeats": 1,
                     "scope": "parent",
                     "type": "atLeast",
-                    "value": 1,
+                    "value": 2,
                     "conditions": [
                       {
                         "childId": "any",
@@ -13320,6 +13416,22 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 330,
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 3
               }
             ]
           }
@@ -14096,6 +14208,72 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 55,
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 5
+              },
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atMost",
+                "value": 5
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 90,
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 6
+              },
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atMost",
+                "value": 9
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 100,
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 10
+              }
+            ]
           }
         ],
         "profiles": [
@@ -14837,6 +15015,72 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 60,
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 5
+              },
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atMost",
+                "value": 5
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 100,
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 6
+              },
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atMost",
+                "value": 9
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 110,
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "unit-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 10
+              }
+            ]
           }
         ],
         "profiles": [
@@ -15523,7 +15767,7 @@
                   },
                   {
                     "name": "OC",
-                    "$text": "2",
+                    "$text": "3",
                     "typeId": "bef7-942a-1a23-59f8"
                   },
                   {
@@ -16522,7 +16766,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 260
+            "value": 250
           },
           {
             "name": "Crusade Points",
@@ -16826,7 +17070,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 20,
+            "value": 30,
             "conditionGroups": [
               {
                 "type": "and",
@@ -16838,7 +17082,7 @@
                     "repeats": 1,
                     "scope": "parent",
                     "type": "atLeast",
-                    "value": 1,
+                    "value": 2,
                     "conditions": [
                       {
                         "childId": "any",
@@ -17489,7 +17733,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 255
+            "value": 230
           },
           {
             "name": "Crusade Points",
@@ -18211,7 +18455,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 220
+            "value": 230
           },
           {
             "name": "Crusade Points",
@@ -19935,7 +20179,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 125
           },
           {
             "name": "Crusade Points",
@@ -20272,6 +20516,46 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "06df-2fb2-8dfa-2fce",
+                        "childName": "Pallas Grav-attack",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -21390,7 +21674,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 280
+            "value": 290
           },
           {
             "name": "Crusade Points",
@@ -21742,7 +22026,7 @@
                     "repeats": 1,
                     "scope": "parent",
                     "type": "atLeast",
-                    "value": 1,
+                    "value": 2,
                     "conditions": [
                       {
                         "childId": "any",
@@ -22655,7 +22939,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 225
+            "value": 210
           },
           {
             "name": "Crusade Points",
@@ -24761,7 +25045,7 @@
                       },
                       {
                         "name": "AP",
-                        "$text": "-4",
+                        "$text": "-3",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
@@ -25077,10 +25361,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Null Maiden Vigil",
+                    "id": "d30c-5d75-9443-5137",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Disruption."
+                  },
+                  {
                     "name": "Silent Sisterhood",
                     "id": "bda3-9533-2380-a4e1",
                     "description": "- When mustering your army, you can select a friendly ^^**Anathema Psykana Character**^^ model to be your ^^**Warlord**^^.\n- Friendly ^^**Prosecutor Squad**^^ units have ^^**Battleline**^^.\n- Friendly ^^**Anathema Psykana**^^ units have the Creeping Dread ability.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Purgation Sweep (1 CP)",
+                    "id": "c7d4-6a58-aed7-5d06",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Null Maiden Vigil Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Your Shooting phase, when a friendly Witchseeker squad unit is selected to shoot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That WITCHSEEKER SQUAD unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Torrent attacks +1 A, or +2 A against Psyker or battle-shocked units."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Psy-Chaff Volley (1 CP)",
+                    "id": "c16a-6ebc-4598-535c",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Null Maiden Vigil Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Your Shooting phase, when a friendly Prosecutor squad unit has shot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That PROSECUTOR SQUAD unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Select enemy hit; it becomes prosecuted through turn end, improving AP of attacks against it by 1."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Anathema Blademastery (1 CP)",
+                    "id": "e3e2-f7ea-6e5d-5c0f",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Null Maiden Vigil Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Fight phase, when a friendly Vigilator squad unit is selected to fight."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That VIGILATOR SQUAD unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Choose Sustained Hits 1 or Lethal Hits for attacks."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -25155,10 +25564,96 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Auric Champions",
+                    "id": "8aa4-213f-eb59-5744",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Purge the Foe."
+                  },
+                  {
                     "name": "Assemblage of Might",
                     "id": "9eb2-2cdd-3df7-a94e",
                     "description": "In your Command phase, you can select one enemy unit to be a **dreadful foe** unit until the start of your next Command phase. Friendly ^^**Adeptus Custodes Character** models' attacks that target a **dreadful foe** unit have +1 to **wound rolls**.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Duty Unto Death (1 CP)",
+                    "id": "3794-3ea8-2daf-5acc",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Auric Champions Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Fight phase, when an enemy unit targets a friendly Adeptus Custodes unit."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That ADEPTUS CUSTODES unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "If a model dies before its unit is selected to fight, retain it on 3+ (add 1 for Characters). Remove after unit fights or phase ends, whichever comes first."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Gilded Champion (1 CP)",
+                    "id": "2a8f-fc9c-9961-50ab",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Auric Champions Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Any phase, when a friendly Adeptus Custodes Character model has used a (Once per battle, per unit) datasheet ability."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That ADEPTUS CUSTODES CHARACTER model."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Reuse the spent once-per-battle-per-unit datasheet ability once more, but in a later phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "You cannot use this stratagem on the same ADEPTUS CUSTODES CHARACTER model more than once per battle."
+                      }
+                    ]
                   }
                 ]
               },
@@ -25233,10 +25728,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Lions of the Emperor",
+                    "id": "595e-9659-1cae-5708",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Disruption."
+                  },
+                  {
                     "name": "On Gilded Wings",
                     "id": "ddd9-c874-560d-1edf",
                     "description": "At the end of your opponent's Fight phase, if a friendly ^^**Adeptus Custodes Terminator**^^ unit is **unengaged**, you can place that unit in **strategic reserves**.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Fury Of The Emperor (1 CP)",
+                    "id": "520e-eac2-3fc3-59d1",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Lions of the Emperor Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Your Charge phase, when a friendly Adeptus Custodes Terminator unit that made an ingress move this turn is selected to declare a charge."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That ADEPTUS CUSTODES TERMINATOR unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "+2 charge rolls."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Vigil Unending (2 CP)",
+                    "id": "db33-5a10-8ab1-5eb5",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Lions of the Emperor Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Enemy Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Custodes Terminator unit."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That ADEPTUS CUSTODES TERMINATOR unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Incoming damage -1 through triggering enemy attacks."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Unleash The Lions (1 CP)",
+                    "id": "22bf-2448-2ffc-5c78",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Lions of the Emperor Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Your Command phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "1 friendly Adeptus Custodes Terminator unit that has 2+ models."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Split into single-model units of starting strength 1, keeping one model (a Character if attached) in original unit. Used once-per-battle abilities remain spent; persisting effects stay only on original unit. Wounds, enhancements and Warlord status are unchanged."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -25311,10 +25931,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Might of the Moritoi",
+                    "id": "221b-35bb-02ec-5a23",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Take and Hold."
+                  },
+                  {
                     "name": "Moritoi Ancients",
                     "id": "364e-dc9e-6d15-e3a8",
                     "description": "- While a friendly ^^**Adeptus Custodes Dreadnought**^^ unit is at **starting strength**, that unit has +2 OC.\n- While a friendly ^^**Adeptus Custodes Dreadnought**^^ unit is below **starting strength**, that unit's attacks can re-roll **hit rolls** of 1.\nWhile a friendly ^^**Adeptus Custodes Dreadnought**^^ unit is **below half-strength**, that unit's attacks can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Honoured Interred (1 CP)",
+                    "id": "d62a-c74c-94c7-54c8",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Might of the Moritoi Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Your Shooting phase or the Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "1 friendly Adeptus Custodes Dreadnought unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Gain Honoured Interred (Aura): friendly Custodes within 6\" reroll hit rolls of 1."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Unstoppable Momentum (1 CP)",
+                    "id": "c213-954e-ed3f-56b2",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Might of the Moritoi Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Your Movement/Charge phase, when a friendly Adeptus Custodes Dreadnought unit is selected to move or declares a charge."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That ADEPTUS CUSTODES DREADNOUGHT unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Gain Mobile."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Unceasing Onslaught (1 CP)",
+                    "id": "93c1-f44d-b571-5175",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Might of the Moritoi Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Your Movement phase, when a friendly Adeptus Custodes Dreadnought unit ends an advance move."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That ADEPTUS CUSTODES DREADNOUGHT unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Ranged Assault this turn; movement does not prevent charging."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -25403,10 +26148,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Guardians of the Throne",
+                    "id": "1ef1-d7ea-9250-5891",
+                    "hidden": false,
+                    "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Priority Assets, Purge the Foe."
+                  },
+                  {
                     "name": "Martial Mastery",
                     "id": "758f-0503-c9ac-db2f",
                     "description": "In the Fight phase, when a friendly ^^**Adeptus Custodes**^^ unit is **selected to fight**, that unit's melee attacks have:\n- [SUSTAINED HITS 1]\n- Or: [LETHAL HITS]",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Superhuman Focus (1 CP)",
+                    "id": "5837-ed21-a1dc-5f37",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Guardians of the Throne Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "End of any phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "1 friendly Adeptus Custodes unit that is not readied."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Unit becomes readied."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "You cannot select the same unit as the target of this Stratagem more than once per battle round."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Shield Of Honour (1 CP)",
+                    "id": "fbd4-1807-7893-5dff",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Guardians of the Throne Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Start of the Fight phase."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "1 friendly Adeptus Custodes Infantry/Mounted unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Engaged enemy models not directing all attacks at this unit suffer -1 hit and wound rolls on their attacks."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "In Auramite Clad (1 CP)",
+                    "id": "adb6-338c-1c66-5e6f",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Guardians of the Throne Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Enemy Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Custodes unit (excluding Custodian Wardens units)."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That ADEPTUS CUSTODES unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Incoming AP worsens by 1 until triggering attacker finishes."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Swift As The Eagle (1 CP)",
+                    "id": "a62b-bbfc-0f6c-5b1e",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Guardians of the Throne Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Enemy Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Trusted Sentinel unit."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That TRUSTED SENTINEL unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Normal move up to D3+3\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Unlimited Endurance (1 CP)",
+                    "id": "6614-312a-a389-5024",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Guardians of the Throne Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Your Movement phase, when a friendly Adeptus Custodes unit ends an advance move."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That ADEPTUS CUSTODES unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Ranged Assault and may charge after advancing this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Prime Target (1 CP)",
+                    "id": "fbd4-349c-756f-54a0",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Guardians of the Throne Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Your Shooting phase, when a friendly Adeptus Custodes unit is selected to shoot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That ADEPTUS CUSTODES unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Reroll one hit, one wound and one damage roll for ranged attacks."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -25481,10 +26468,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Honoured Companions",
+                    "id": "e6a0-60b3-bb0e-594b",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Take and Hold."
+                  },
+                  {
                     "name": "Companion's Watch",
                     "id": "b96e-763e-ecc7-e9eb",
                     "description": "While a friendly ^^**Trusted Sentinel**^^ unit is within range of an **objective**, that unit's attacks can re-roll **wound rolls** of 1.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Swift As The Eagle (1 CP)",
+                    "id": "5c70-4540-7053-56b3",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Honoured Companions Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Enemy Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Trusted Sentinel unit."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That TRUSTED SENTINEL unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Normal move up to D3+3\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Avenge The Fallen (1 CP)",
+                    "id": "ab10-9a0b-5f16-5c0b",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Honoured Companions Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Fight phase, when a friendly Trusted Sentinel unit that is below starting strength is selected to fight."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That TRUSTED SENTINEL unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Non-Character models gain +2 melee attacks."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Emperor's Domain (1 CP)",
+                    "id": "13f2-9ecf-d570-5f75",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Honoured Companions Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Fight phase, when a friendly Trusted Sentinel unit is selected to make a consolidation move."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That TRUSTED SENTINEL unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "May choose objective consolidation regardless of pre-move restrictions; can leave engagement if objective consolidation requirements are met."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -25559,10 +26671,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Grav-Assault Force",
+                    "id": "9493-e8c0-ac9c-51ff",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+                  },
+                  {
                     "name": "Flare Shields",
                     "id": "af31-35de-fdc6-1850",
                     "description": "Friendly ^^**Grav-Assault**^^ units have 4+ **InSv** against ranged attacks.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Inevitable Annihilation (1 CP)",
+                    "id": "d1eb-c47b-f12c-5ce8",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Grav-Assault Force Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Your Shooting phase, when a friendly grav-assault unit is selected to shoot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That GRAV-ASSAULT unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Ignore BS and hit modifiers."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Victory Before Death (1 CP)",
+                    "id": "d7e8-eb16-c2e4-557f",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Grav-Assault Force Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Any phase, when a friendly grav-assault unit within range of an objective is destroyed."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That GRAV-ASSAULT unit. You can target the unit with this stratagem even though it is destroyed ."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Secure an objective controlled at destruction, provided no enemy non-Aircraft units are on it."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Advanced Stabilisers (1 CP)",
+                    "id": "a2fd-ba31-b0c8-55db",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "164e-4478-5391-5b85",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "469f-ae19-a712-5775",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "50e1-18a1-8a0b-57cb",
+                        "$text": "Grav-Assault Force Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "f060-1f65-6403-58b0",
+                        "$text": "Your Shooting phase, when a friendly grav-assault unit is selected to shoot."
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "1574-a434-018d-581f",
+                        "$text": "That GRAV-ASSAULT unit."
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "6c0f-9b1d-9109-596e",
+                        "$text": "Ranged attacks gain Assault."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a528-7a17-11a2-5513",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               }
@@ -25663,10 +26900,135 @@
                     ],
                     "rules": [
                       {
+                        "name": "Force Disposition — Aquilan Shield",
+                        "id": "c77c-4694-d20b-549c",
+                        "hidden": false,
+                        "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Take and Hold."
+                      },
+                      {
                         "name": "Gilded Guardians",
                         "id": "5b87-bb5a-0d26-0109",
                         "description": "While a friendly ^^**Adeptus Custodes**^^ unit (excluding ^^**Monster/Vehicle**^^ units) is within range of an objective, ranged attacks that target that unit with a S greater than that unit's T have -1 to **wound rolls**.\n\n**Favoured Ka'tah**: SALVUS\nAdditional Effect: Your unit's ranged attacks have +6\" R.",
                         "hidden": false
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Tip Of The Talon (1 CP)",
+                        "id": "f235-2ac8-fece-5399",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Aquilan Shield Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "Your Shooting phase, when a friendly Adeptus Custodes unit is selected to shoot."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "That ADEPTUS CUSTODES unit."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "Ranged attacks against enemies within 9\" gain +1 S."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Rapid Reactions (1 CP)",
+                        "id": "1add-16d2-63d2-51d5",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Aquilan Shield Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "Enemy Movement phase, when an enemy unit ends a fall-back move."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "1 friendly Adeptus Custodes Infantry unit that was engaged with the triggering enemy at start of the phase."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "Shoot normally, exclusively at the triggering enemy."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Manoeuvre And Fire (1 CP)",
+                        "id": "130b-3634-5d23-5ba4",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Aquilan Shield Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "Your Movement phase, when a friendly Adeptus Custodes unit is selected to make a fall-back move."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "That ADEPTUS CUSTODES unit."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "Movement does not prevent shooting or charging."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
                       }
                     ]
                   },
@@ -25748,10 +27110,135 @@
                     ],
                     "rules": [
                       {
+                        "name": "Force Disposition — Dread Host",
+                        "id": "fa13-6001-8cdb-55b0",
+                        "hidden": false,
+                        "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Purge the Foe."
+                      },
+                      {
                         "name": "Instruments of the Emperor's Wrath",
                         "id": "7a55-6e33-3670-9c81",
                         "description": "Friendly ^^**Adeptus Custodes**^^ units can re-roll **charge rolls**.\n\n**Favoured Ka'tah**: DACATARAI\nAdditional Effect: When an enemy unit **engaged** with your unit makes a **pile in/consolidation move**, -2\" from that **pile in/consolidation move**.",
                         "hidden": false
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Lightning Wrath (1 CP)",
+                        "id": "ee32-f91a-f064-528e",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Dread Host Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "Fight phase, when a friendly Adeptus Custodes unit is selected to make a pile-in move."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "That ADEPTUS CUSTODES unit."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "Pile-in distance up to D3+3\"."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Golden Light Of The Moiraides (2 CP)",
+                        "id": "6827-1b4a-8a1e-5039",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Dread Host Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "Your Movement phase, when a friendly Adeptus Custodes unit is selected to make an ingress move."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "That ADEPTUS CUSTODES Unit."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "Incoming attacks suffer -1 to hit; no enemy snap shooting against unit until your next turn begins."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Preternatural Rapidity (1 CP)",
+                        "id": "f911-14b9-f147-5146",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Dread Host Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "Your Movement phase, when a friendly Adeptus Custodes unit ends an advance move."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "That ADEPTUS CUSTODES unit."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "May charge after advancing."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
                       }
                     ]
                   },
@@ -25833,10 +27320,135 @@
                     ],
                     "rules": [
                       {
+                        "name": "Force Disposition — Emissaries Imperatus",
+                        "id": "39f6-f581-23a3-5ef6",
+                        "hidden": false,
+                        "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Priority Assets."
+                      },
+                      {
                         "name": "Heralds of the Throne",
                         "id": "20ef-ce2b-28a6-67d0",
                         "description": "Friendly ^^**Adeptus Custodes**^^ units have **Fights First**.\n\n**Favoured Ka'tah**: CONSERVAI\nAdditional Effect: Until the end of the turn, being selected to make an **advance/fall-back move** does not prevent your unit from being **eligible to start an action**.",
                         "hidden": false
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Bearers Of His Light (1 CP)",
+                        "id": "6291-a7a9-5792-598c",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Emissaries Imperatus Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "Fight phase, when a friendly Adeptus Custodes unit is selected to fight."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "That ADEPTUS CUSTODES unit."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "Melee attacks ignore hit and wound modifiers."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Selfless Service (1 CP)",
+                        "id": "6295-2144-c79b-5ca1",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Emissaries Imperatus Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "End of enemy Charge phase."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "1 friendly unengaged Adeptus Custodes unit within 6\" of an enemy unit. You can only select a VEHICLE unit if it is a CHARACTER / WALKER unit."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "Declare charge against eligible targets within 6\" and maximum distance; charge roll capped at 6 after modifiers."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Slayers Of Nightmares (1 CP)",
+                        "id": "2199-8242-b241-528e",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Emissaries Imperatus Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "Fight phase, when a friendly Adeptus Custodes unit is selected to fight."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "That ADEPTUS CUSTODES unit."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "Melee +1 to wound against targets with higher T."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
                       }
                     ]
                   },
@@ -25918,10 +27530,135 @@
                     ],
                     "rules": [
                       {
+                        "name": "Force Disposition — Emperor's Chosen",
+                        "id": "eb56-7794-4c43-5d78",
+                        "hidden": false,
+                        "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Priority Assets."
+                      },
+                      {
                         "name": "Magna Imperator",
                         "id": "4e0d-9757-de02-730b",
                         "description": "When a friendly ^^**Adeptus Custodes**^^ unit is selected to attack, that unit's attacks can:\n- Re-roll one **hit roll**.\n- Re-roll one **wound roll**.\n\n**Favoured Ka'tah**: RENDAX\nAdditional Effect: You can select one enemy ^^**Monster/Vehicle**^^ unit **engaged** with your unit and roll one D6:\n- On a 1-2, that enemy unit suffers 1 **mortal wound**.\n- On a 3-5, that enemy unit suffers D3 mortal wounds**.\n- On a 6, that enemy unit suffers 3 **mortal wounds**.",
                         "hidden": false
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Superhuman Focus (1 CP)",
+                        "id": "5dc7-9132-42a5-5b5a",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Emperor's Chosen Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "End of any phase."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "1 friendly Adeptus Custodes unit that is not readied."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "Unit becomes readied."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "You cannot select the same unit as the target of this stratagem more than once per battle round."
+                          }
+                        ]
+                      },
+                      {
+                        "name": "In Auramite Clad (1 CP)",
+                        "id": "907a-6d3a-d0eb-58ae",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Emperor's Chosen Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "Enemy Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Custodes unit (excluding Custodian Wardens units)."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "That ADEPTUS CUSTODES unit."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "Incoming AP worsens by 1 through triggering enemy's attacks."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Impenetrable Bastion (1 CP)",
+                        "id": "9412-b762-4d2d-5b73",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Emperor's Chosen Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "End of your Movement phase."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "1 friendly Adeptus Custodes unit (excluding Monster/Vehicle units)."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "Secure an objective the unit controls."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
                       }
                     ]
                   },
@@ -26003,10 +27740,135 @@
                     ],
                     "rules": [
                       {
+                        "name": "Force Disposition — Shadow Keepers",
+                        "id": "36d8-254a-a9df-57d2",
+                        "hidden": false,
+                        "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Purge the Foe."
+                      },
+                      {
                         "name": "Wardens of the Dark Cells",
                         "id": "f693-707c-ec2e-a202",
                         "description": "While a friendly ^^**Adeptus Custodes**^^ unit (excluding ^^**Monster/Vehicle**^^ units) is within range of an **objective**, melee attacks that target that unit with a S greater than that unit's T have -1 to **wound rolls**.\n\n**Favoured Ka'tah**: KAPTARIS\nAdditional Effect: You can select one enemy unit **engaged** with your unit. That enemy unit must make a ^^**battle-shock roll**^^, with -1 to that ^^**battle-shock roll**^^. You cannot select the same enemy unit for this effect more than once per phase.",
                         "hidden": false
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "No Escape (2 CP)",
+                        "id": "aae1-350d-d436-5ee1",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Shadowkeepers Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "Enemy Movement phase, when an enemy unit ends a fall-back move."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "1 friendly unengaged Adeptus Custodes Infantry unit that is within 6\" of the triggering enemy."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "Declare charge exclusively against enemies that fell back this phase and are within maximum charge distance."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Grim Responsibility (1 CP)",
+                        "id": "bf9f-7f3d-ca93-5623",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Shadowkeepers Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "Fight phase, when a friendly Adeptus Custodes Infantry unit is selected to fight."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "That ADEPTUS CUSTODES unit."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "Melee gains Lethal Hits against Characters/Monsters."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Indomitable Guardians (1 CP)",
+                        "id": "2aa5-7da4-9709-571a",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Shadowkeepers Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "Enemy Fight phase, when an enemy unit has fought."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "1 friendly Adeptus Custodes unit that is within range of an objective and is eligible to fight."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "Gain Fights First; must be your next chosen unit to fight."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
                       }
                     ]
                   },
@@ -26088,10 +27950,135 @@
                     ],
                     "rules": [
                       {
+                        "name": "Force Disposition — Solar Watch",
+                        "id": "7246-1189-c615-5099",
+                        "hidden": false,
+                        "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+                      },
+                      {
                         "name": "Talon Sortie",
                         "id": "c39a-0ba0-0c34-84ee",
                         "description": "When a friendly ^^**Adeptus Custodes**^^ units makes a **fall-back move**, that **fall-back move** does not prevent that unit from being **eligible to charge**.\n\n**Favoured Ka'tah**: CALISTUS\nAdditional Effect: Your unit has +2\" M.\n",
                         "hidden": false
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Gravimetric Grenade (1 CP)",
+                        "id": "0c62-ed62-89f3-5eb4",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Solar Watch Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "Start of enemy Charge phase."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "1 friendly unengaged Adeptus Custodes unit."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "Choose visible enemy within 12\"; -1 charge rolls when it declares a charge."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Inexorable (1 CP)",
+                        "id": "a728-612b-6214-5b3a",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Solar Watch Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "Your Movement phase, when a friendly Adeptus Custodes unit is selected to move."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "That ADEPTUS CUSTODES unit."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "Ignore M, advance and charge modifiers through turn end."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "At Spear's Length (1 CP)",
+                        "id": "0f19-c704-affc-5aed",
+                        "hidden": false,
+                        "typeName": "Stratagems",
+                        "typeId": "164e-4478-5391-5b85",
+                        "characteristics": [
+                          {
+                            "name": "CP",
+                            "typeId": "469f-ae19-a712-5775",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Type",
+                            "typeId": "50e1-18a1-8a0b-57cb",
+                            "$text": "Solar Watch Stratagem"
+                          },
+                          {
+                            "name": "When",
+                            "typeId": "f060-1f65-6403-58b0",
+                            "$text": "Your Movement phase, when a friendly Adeptus Custodes unit is selected to make a fall-back move."
+                          },
+                          {
+                            "name": "Target",
+                            "typeId": "1574-a434-018d-581f",
+                            "$text": "That ADEPTUS CUSTODES unit."
+                          },
+                          {
+                            "name": "Effect",
+                            "typeId": "6c0f-9b1d-9109-596e",
+                            "$text": "May shoot after Falling Back."
+                          },
+                          {
+                            "name": "Restrictions / FAQ",
+                            "typeId": "a528-7a17-11a2-5513",
+                            "$text": "—"
+                          }
+                        ]
                       }
                     ]
                   }
@@ -29242,7 +31229,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 240
+            "value": 230
           },
           {
             "name": "Crusade Points",
@@ -30339,7 +32326,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 285
+            "value": 270
           },
           {
             "name": "Crusade Points",
@@ -31037,7 +33024,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 275
+            "value": 260
           },
           {
             "name": "Crusade Points",
@@ -32156,24 +34143,6 @@
           }
         ],
         "modifiers": [
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "set",
-            "value": 300,
-            "conditions": [
-              {
-                "childId": "model",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "5ebc-7aca-d7c4-1c4d",
-                "shared": true,
-                "type": "atLeast",
-                "value": 4
-              }
-            ]
-          },
           {
             "field": "7419-e4eb-8b55-225f",
             "type": "set",
@@ -34324,7 +36293,7 @@
                   },
                   {
                     "name": "OC",
-                    "$text": "2",
+                    "$text": "3",
                     "typeId": "bef7-942a-1a23-59f8"
                   },
                   {
@@ -37092,7 +39061,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 30
+                    "value": 35
                   },
                   {
                     "name": "Crusade Points",
@@ -37555,7 +39524,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 30
+                    "value": 40
                   },
                   {
                     "name": "Crusade Points",

@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 4,
+    "revision": 5,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -2381,17 +2381,17 @@
                           },
                           {
                             "name": "AP",
-                            "$text": "-4",
+                            "$text": "-3",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
                             "name": "D",
-                            "$text": "D6",
+                            "$text": "D3+2",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Melta 2",
+                            "$text": "Melta 3",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -2595,12 +2595,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "0",
+                            "$text": "-1",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -2610,7 +2610,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Twin-linked",
+                            "$text": "Twin-Linked, Rapid Fire 1",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -12946,7 +12946,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "2",
+                        "$text": "1",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
@@ -12956,12 +12956,12 @@
                       },
                       {
                         "name": "S",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
                         "name": "AP",
-                        "$text": "0",
+                        "$text": "-1",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
@@ -12971,7 +12971,8 @@
                       },
                       {
                         "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c"
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Rapid Fire 1"
                       }
                     ]
                   }
@@ -13148,7 +13149,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6",
+                            "$text": "3",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -13173,7 +13174,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Anti-Vehicle 2+, Blast, Heavy",
+                            "$text": "Blast 2, Anti-Vehicle 2+, Heavy",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -13216,12 +13217,12 @@
                         "characteristics": [
                           {
                             "name": "Range",
-                            "$text": "36\"",
+                            "$text": "72\"",
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
                             "name": "A",
-                            "$text": "3",
+                            "$text": "2",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -13236,12 +13237,12 @@
                           },
                           {
                             "name": "AP",
-                            "$text": "-4",
+                            "$text": "-3",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
                             "name": "D",
-                            "$text": "D6+1",
+                            "$text": "D6+3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
@@ -13333,7 +13334,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Heavy, Twin-linked, Sustained Hits 1",
+                            "$text": "Sustained Hits 1, Rapid Fire 2, Twin-Linked, Heavy",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -13449,7 +13450,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6+4",
+                            "$text": "D3+6",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -13474,7 +13475,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Blast, Heavy, Indirect Fire",
+                            "$text": "Indirect Fire, Heavy, Blast 1",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -14710,7 +14711,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Anti-VEHICLE 3+",
+                        "$text": "",
                         "typeId": "893f-9000-ccf7-648e"
                       }
                     ]
@@ -14800,12 +14801,12 @@
                       },
                       {
                         "name": "AP",
-                        "$text": "-4",
+                        "$text": "-3",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
                         "name": "D",
-                        "$text": "D6",
+                        "$text": "D3+2",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
@@ -17299,12 +17300,12 @@
                       },
                       {
                         "name": "D",
-                        "$text": "D6",
+                        "$text": "D3+3",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Blast",
+                        "$text": "Blast 1",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -17794,12 +17795,12 @@
                       },
                       {
                         "name": "AP",
-                        "$text": "-4",
+                        "$text": "-3",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
                         "name": "D",
-                        "$text": "D6+3",
+                        "$text": "D3+6",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
@@ -19885,7 +19886,7 @@
                       },
                       {
                         "name": "AP",
-                        "$text": "-5",
+                        "$text": "-4",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
@@ -19895,7 +19896,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Blast, Twin-linked",
+                        "$text": "Blast 1, Twin-Linked",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -20162,7 +20163,7 @@
                               },
                               {
                                 "name": "D",
-                                "$text": "D6+1",
+                                "$text": "D3+3",
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
@@ -20236,12 +20237,12 @@
                             "characteristics": [
                               {
                                 "name": "Range",
-                                "$text": "36\"",
+                                "$text": "72\"",
                                 "typeId": "9896-9419-16a1-92fc"
                               },
                               {
                                 "name": "A",
-                                "$text": "3",
+                                "$text": "2",
                                 "typeId": "3bb-c35f-f54-fb08"
                               },
                               {
@@ -20256,12 +20257,12 @@
                               },
                               {
                                 "name": "AP",
-                                "$text": "-4",
+                                "$text": "-3",
                                 "typeId": "9ead-8a10-520-de15"
                               },
                               {
                                 "name": "D",
-                                "$text": "D6+1",
+                                "$text": "D6+3",
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
@@ -20611,22 +20612,22 @@
                       },
                       {
                         "name": "S",
-                        "$text": "9",
+                        "$text": "10",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
                         "name": "AP",
-                        "$text": "-4",
+                        "$text": "-3",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
                         "name": "D",
-                        "$text": "D6",
+                        "$text": "D3+2",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Melta 2",
+                        "$text": "Melta 3",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -25785,7 +25786,7 @@
             "characteristics": [
               {
                 "name": "M",
-                "$text": "20\"+",
+                "$text": "20\"",
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
               {
@@ -25810,7 +25811,7 @@
               },
               {
                 "name": "OC",
-                "$text": "0",
+                "$text": "-",
                 "typeId": "bef7-942a-1a23-59f8"
               },
               {
@@ -26296,7 +26297,7 @@
               },
               {
                 "name": "A",
-                "$text": "2",
+                "$text": "4",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -26321,7 +26322,8 @@
               },
               {
                 "name": "Keywords",
-                "typeId": "7f1b-8591-2fcf-d01c"
+                "typeId": "7f1b-8591-2fcf-d01c",
+                "$text": "Rapid Fire 2"
               }
             ]
           }
