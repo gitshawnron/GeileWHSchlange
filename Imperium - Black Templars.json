@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 6,
+    "revision": 7,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -424,7 +424,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -557,7 +557,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "- If this unit’s Chaplain Grimaldus model is destroyed, this unit’s remaining Cenobyte Servitor models are also destroyed.\n- Each Cenobyte Servitor model in this unit takes up 0 transport capacity.",
+                "$text": "Each Cenobyte Servitor occupies zero transport capacity.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -816,7 +816,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Close-quarters, Pistol",
+                        "$text": "Close-Quarters, Hazardous",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -1191,6 +1191,13 @@
             "id": "c35c-2593-c89d-1f8a",
             "primary": false,
             "targetId": "1556-9b56-fba6-4370"
+          },
+          {
+            "name": "Explosives",
+            "id": "7b02-f10d-d00b-5e27",
+            "hidden": false,
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           }
         ],
         "constraints": [
@@ -1207,7 +1214,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 115
           },
           {
             "name": "Crusade Points",
@@ -3496,6 +3503,13 @@
             "id": "d1fa-1e6c-acfa-022d",
             "primary": false,
             "targetId": "f790-2929-6951-c241"
+          },
+          {
+            "name": "Explosives",
+            "id": "6de8-c8b2-ce72-50a3",
+            "hidden": false,
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           }
         ],
         "constraints": [
@@ -3573,7 +3587,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -3849,7 +3863,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 130,
             "conditions": [
               {
                 "id": "8c55-cc1f-8b59-6cc0",
@@ -3866,7 +3880,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 250,
+            "value": 235,
             "conditionGroups": [
               {
                 "type": "and",
@@ -3896,7 +3910,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 275,
+            "value": 260,
             "conditions": [
               {
                 "id": "296d-05da-c4b1-b708",
@@ -6953,7 +6967,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Devastating Wounds: Non-Monster/Vehicle, Sustained Hits 2: Non-Monster/Vehicle Twin-linked",
+                        "$text": "Devastating Wounds: Non-Monster/Vehicle, Sustained Hits 2: Non-Monster/Vehicle, Twin-Linked",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -7953,7 +7967,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -8474,6 +8488,13 @@
                         "targetId": "f9da-852a-d7f0-92e9",
                         "type": "selectionEntryGroup"
                       }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 5
+                      }
                     ]
                   }
                 ],
@@ -8928,7 +8949,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 190
+            "value": 200
           },
           {
             "name": "Crusade Points",
@@ -9741,7 +9762,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 265
+            "value": 270
           },
           {
             "name": "Crusade Points",
@@ -10475,7 +10496,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 0
+                        "value": 10
                       },
                       {
                         "name": "Crusade Points",
@@ -10815,7 +10836,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -12269,7 +12290,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Pistol",
+                            "$text": "Close-Quarters",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -12313,7 +12334,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Hazardous, Pistol",
+                            "$text": "Close-Quarters, Hazardous",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -12675,6 +12696,13 @@
             "id": "fbb6-2546-4206-7080",
             "primary": false,
             "targetId": "1556-9b56-fba6-4370"
+          },
+          {
+            "name": "Explosives",
+            "id": "dd7c-7e30-9c73-5a8d",
+            "hidden": false,
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           }
         ],
         "constraints": [

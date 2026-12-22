@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 16,
+    "revision": 17,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1601,7 +1601,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 170
           },
           {
             "name": "Crusade Points",
@@ -1790,7 +1790,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "(Once per battle round, per unit)\nIn your Movement phase, select up to one friendly ^^**Space Wolves**^^ unit in strategic reserves. If you do, when that unit makes an ingress move, treat the current battle round number as being one higher than it actually is.",
+                "$text": "(Once per battle round, per unit)\nIn your Movement phase, select up to one friendly ^^**Adeptus Astartes**^^ unit in strategic reserves. If you do, when that unit makes an ingress move, treat the current battle round number as being one higher than it actually is.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -3569,7 +3569,7 @@
                       },
                       {
                         "name": "BS",
-                        "$text": "3+",
+                        "$text": "2+",
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
@@ -14341,7 +14341,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Hazardous, Pistol",
+                "$text": "Close-Quarters, Hazardous",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -14385,7 +14385,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Pistol",
+                "$text": "Close-Quarters",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -15163,7 +15163,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 365,
+            "value": 385,
             "conditions": [
               {
                 "id": "f400-1fa2-8969-b370",
@@ -15697,7 +15697,7 @@
                           {
                             "name": "pts",
                             "typeId": "51b2-306e-1021-d207",
-                            "value": 5
+                            "value": 10
                           }
                         ]
                       },
@@ -18991,7 +18991,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In the Fight phase, each time an attack targets a friendly WULFEN unit within 6\" of In the Fight phase, when a friendly ^^**Wulfen**^^ model within 6\" of this unit is destroyed, if that model's unit has not been selected to fight this phase, roll one D6:\n\n\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
+                "$text": "In the Fight phase, whenever a friendly WULFEN model within 6\" dies before its unit has been selected to fight, roll D6. On 4+, keep that model on the battlefield until its unit fights or the phase ends, whichever is first.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -19176,6 +19176,13 @@
             "id": "3768-38de-e622-4f5f",
             "primary": false,
             "targetId": "c6da-5578-9ad5-94ef"
+          },
+          {
+            "name": "Explosives",
+            "id": "d6da-709d-71c2-5235",
+            "hidden": false,
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           }
         ],
         "constraints": [
@@ -19496,7 +19503,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 230,
+            "value": 240,
             "conditions": [
               {
                 "id": "75dd-2178-4086-f46e",
@@ -19920,7 +19927,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 5
+                        "value": 10
                       }
                     ]
                   }
@@ -30712,7 +30719,7 @@
                       },
                       {
                         "name": "BS",
-                        "$text": "-",
+                        "$text": "7+",
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
@@ -31545,6 +31552,20 @@
             "id": "c099-5104-c7bd-12b3",
             "primary": false,
             "targetId": "be72-390b-33b7-d52d"
+          },
+          {
+            "name": "Phobos",
+            "id": "77fb-a2c0-0048-578f",
+            "hidden": false,
+            "primary": false,
+            "targetId": "7295-ed65-8ff4-7a5f"
+          },
+          {
+            "name": "Explosives",
+            "id": "fdf6-1229-5e34-51ba",
+            "hidden": false,
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           }
         ],
         "constraints": [
@@ -31580,7 +31601,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -31843,7 +31864,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 160,
+            "value": 190,
             "conditions": [
               {
                 "id": "7811-a191-ebc5-392d",
@@ -31976,7 +31997,7 @@
                 "characteristics": [
                   {
                     "name": "M",
-                    "$text": "6\"",
+                    "$text": "8\"",
                     "typeId": "e703-ecb6-5ce7-aec1"
                   },
                   {
@@ -31986,7 +32007,7 @@
                   },
                   {
                     "name": "Sv",
-                    "$text": "4+",
+                    "$text": "3+",
                     "typeId": "450-a17e-9d5e-29da"
                   },
                   {
@@ -33039,7 +33060,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "3",
+                            "$text": "4",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -33649,7 +33670,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 140
           },
           {
             "name": "Crusade Points",
@@ -38032,7 +38053,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 130
           },
           {
             "name": "Crusade Points",
@@ -38315,7 +38336,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 250,
+            "value": 275,
             "conditions": [
               {
                 "id": "8078-7a71-8c1a-2887",
@@ -38349,7 +38370,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 20,
+            "value": 30,
             "conditionGroups": [
               {
                 "type": "and",
@@ -38787,6 +38808,46 @@
                 "shared": true,
                 "type": "lessThan",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "0f93-6850-8f14-a351",
+                        "childName": "Wolf Guard Headtakers",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -41244,7 +41305,7 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {

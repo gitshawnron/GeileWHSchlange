@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 7,
+    "revision": 8,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -336,6 +336,14 @@
         "import": true,
         "targetId": "bcfe-f4fb-5c44-652d",
         "type": "selectionEntry"
+      },
+      {
+        "name": "Blood Angels Chaplain with Jump Pack",
+        "id": "a2d4-5708-f100-3222",
+        "hidden": false,
+        "import": true,
+        "targetId": "55f4-d35f-57f9-7102",
+        "type": "selectionEntry"
       }
     ],
     "sharedProfiles": [
@@ -506,6 +514,13 @@
             "id": "1bf5-b212-1482-9f18",
             "primary": false,
             "targetId": "1556-9b56-fba6-4370"
+          },
+          {
+            "name": "Tacticus",
+            "id": "45ad-5950-aadf-5f84",
+            "hidden": false,
+            "primary": false,
+            "targetId": "5179-8ede-45e3-49a2"
           }
         ],
         "constraints": [
@@ -916,7 +931,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 145
           },
           {
             "name": "Crusade Points",
@@ -3495,7 +3510,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -4069,7 +4084,7 @@
                   },
                   {
                     "name": "Keywords",
-                    "$text": "Assault, Close-quarters",
+                    "$text": "Assault, Close-Quarters, Hazardous",
                     "typeId": "7f1b-8591-2fcf-d01c"
                   }
                 ]
@@ -4245,7 +4260,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 130
           },
           {
             "name": "Crusade Points",
@@ -7604,7 +7619,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -7908,7 +7923,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 260,
+            "value": 240,
             "conditions": [
               {
                 "id": "4a95-a7bd-d401-9728",
@@ -10423,6 +10438,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Tacticus",
+            "id": "b838-7163-3493-535f",
+            "hidden": false,
+            "primary": false,
+            "targetId": "5179-8ede-45e3-49a2"
           }
         ],
         "constraints": [
@@ -12202,7 +12224,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 275,
+            "value": 290,
             "conditions": [
               {
                 "id": "91f1-bb67-e1ee-4bad",
@@ -12236,7 +12258,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 15,
+            "value": 20,
             "conditionGroups": [
               {
                 "type": "and",
@@ -13548,7 +13570,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -15723,6 +15745,13 @@
             "id": "c74e-5aad-50e3-1933",
             "primary": false,
             "targetId": "1556-9b56-fba6-4370"
+          },
+          {
+            "name": "Explosives",
+            "id": "35cf-b87e-32a9-5f84",
+            "hidden": false,
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           }
         ],
         "constraints": [
@@ -16479,7 +16508,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Pistol",
+                            "$text": "Close-Quarters",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -18225,7 +18254,7 @@
                           },
                           {
                             "name": "S",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
@@ -18240,7 +18269,8 @@
                           },
                           {
                             "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c"
+                            "typeId": "7f1b-8591-2fcf-d01c",
+                            "$text": "Close-Quarters"
                           }
                         ]
                       }
@@ -19713,6 +19743,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "7278-781b-ce6c-d23c"
+          },
+          {
+            "name": "Explosives",
+            "id": "0b38-ec78-3746-542e",
+            "hidden": false,
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           }
         ],
         "constraints": [
@@ -22091,7 +22128,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Sustained Hits 1, Twin-linked",
+                            "$text": "Rapid Fire 2, Sustained Hits 1, Twin-Linked",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -23071,6 +23108,638 @@
                 "name": "Keywords",
                 "$text": "Lance",
                 "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Blood Angels Chaplain with Jump Pack",
+        "id": "55f4-d35f-57f9-7102",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "d028-cba3-258f-7f94",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Led by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "6c92-4e9d-b5e5-1287",
+                    "childName": "Assault Intercessors with Jump Packs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "bd17-5cbb-7db8-e23a",
+                    "childName": "Death Company Marines with Jump Packs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "17c0-599-955a-bdab",
+                    "childName": "Vanguard Veteran Squad with Jump Packs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Character",
+            "id": "ff98-f62b-7de7-f915",
+            "primary": true,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Infantry",
+            "id": "12e3-dfec-f02e-d1d2",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Imperium",
+            "id": "7950-505f-41f6-9f2c",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Chaplain",
+            "id": "b881-4cd0-38c2-37ef",
+            "primary": false,
+            "targetId": "1fb1-3603-a4bd-485"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "e937-c336-4636-c429",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Fly",
+            "id": "1c98-958b-7c27-2fd5",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Jump Pack",
+            "id": "c2a2-f4e1-eefb-2505",
+            "primary": false,
+            "targetId": "dda2-bb0a-215e-ad9c"
+          },
+          {
+            "name": "Leader",
+            "id": "82f3-5e7c-13df-e027",
+            "primary": false,
+            "targetId": "1556-9b56-fba6-4370"
+          },
+          {
+            "name": "Tacticus",
+            "id": "c466-6d3e-d782-c508",
+            "hidden": false,
+            "primary": false,
+            "targetId": "5179-8ede-45e3-49a2"
+          },
+          {
+            "name": "Explosives",
+            "id": "cc31-8436-af7d-3c39",
+            "hidden": false,
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Faction: Blood Angels",
+            "id": "bba6-d8ea-af9a-a9d7",
+            "targetId": "62ac-ef42-27b4-ae7",
+            "primary": false
+          }
+        ],
+        "constraints": [
+          {
+            "id": "0cfd-d777-3b21-9ccc",
+            "field": "75bb-ded1-c86d-bdf0",
+            "includeChildSelections": false,
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 6
+          },
+          {
+            "id": "7720-5a34-738d-3bb3",
+            "field": "716d-91b7-d55a-1022",
+            "includeChildSelections": true,
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 0
+          },
+          {
+            "id": "4931-a4c1-8862-23cf",
+            "field": "716d-91b7-d55a-1022",
+            "includeChildSelections": true,
+            "scope": "self",
+            "shared": true,
+            "type": "min",
+            "value": 0
+          },
+          {
+            "id": "cf2c-1b54-6670-eeed",
+            "field": "selections",
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 3
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 75
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "035d-3899-4c9e-1723",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "caa-f869-3cbd-b48e",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "d2fe-4d1c-954c-2b44",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Enhancements",
+            "id": "23e9-d20b-6578-0a6e",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "9e5d-de4c-c5d1-1d3e",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Crusade",
+            "id": "a319-22cd-73cf-84f9",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "9a99-f13c-a667-e698",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deep Strike",
+            "id": "3d8b-b515-1ab6-282a",
+            "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule"
+          },
+          {
+            "name": "Litany of Hate",
+            "id": "d64c-1dee-368e-9662",
+            "hidden": false,
+            "targetId": "3b72-1499-de01-95bb",
+            "type": "profile"
+          },
+          {
+            "name": "Leader",
+            "id": "789c-a03a-0df3-770d",
+            "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
+          },
+          {
+            "name": "Combat Doctrines",
+            "id": "4862-ff14-c3bd-89d6",
+            "hidden": false,
+            "targetId": "3b76-4053-ece9-6e7d",
+            "type": "rule"
+          }
+        ],
+        "modifierGroups": [
+          {
+            "comment": "Crusade modifiers",
+            "type": "and",
+            "modifiers": [
+              {
+                "field": "7720-5a34-738d-3bb3",
+                "type": "increment",
+                "value": 2,
+                "repeats": [
+                  {
+                    "childId": "d1a5-4297-168b-11cd",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "self",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "4931-a4c1-8862-23cf",
+                "type": "increment",
+                "value": 2,
+                "repeats": [
+                  {
+                    "childId": "d1a5-4297-168b-11cd",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "self",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Battle-ready)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 5
+                      },
+                      {
+                        "childId": "cac3-71d1-ea4b-795d",
+                        "field": "forces",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Blooded)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 5
+                      },
+                      {
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 15
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Battle-hardened)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 15
+                      },
+                      {
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 30
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Heroic)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 30
+                      },
+                      {
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 50
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Legendary)",
+                "conditions": [
+                  {
+                    "childId": "2dbf-4d49-5d74-85c9",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "greaterThan",
+                    "value": 50
+                  }
+                ]
+              },
+              {
+                "field": "0cfd-d777-3b21-9ccc",
+                "type": "increment",
+                "value": 1,
+                "conditions": [
+                  {
+                    "childId": "8dbe-9f09-d44d-07d6",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "cf2c-1b54-6670-eeed",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "d62d-db22-4893-4bc0",
+                "childName": "1. Incursion (1000 Point limit)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "affects": "self.entries.group.recursive.profiles.Melee Weapons",
+            "field": "893f-9000-ccf7-648e",
+            "join": ", ",
+            "skipIfPresent": "Lance",
+            "type": "append",
+            "value": "Lance"
+          },
+          {
+            "affects": "group",
+            "field": "add-info",
+            "type": "add",
+            "value": "2ebc-abdf-8129-6c57"
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Blood Angels Chaplain with Jump Pack",
+            "id": "9147-13cc-56df-9917",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {
+                "name": "M",
+                "$text": "12\"",
+                "typeId": "e703-ecb6-5ce7-aec1"
+              },
+              {
+                "name": "T",
+                "$text": "5",
+                "typeId": "d29d-cf75-fc2d-34a4"
+              },
+              {
+                "name": "Sv",
+                "$text": "3+",
+                "typeId": "450-a17e-9d5e-29da"
+              },
+              {
+                "name": "W",
+                "$text": "4",
+                "typeId": "750a-a2ec-90d3-21fe"
+              },
+              {
+                "name": "LD",
+                "$text": "5+",
+                "typeId": "58d2-b879-49c7-43bc"
+              },
+              {
+                "name": "OC",
+                "$text": "1",
+                "typeId": "bef7-942a-1a23-59f8"
+              },
+              {
+                "name": "InSv",
+                "$text": "4+",
+                "typeId": "55a7-5b54-c60d-11dc"
+              },
+              {
+                "name": "Base",
+                "$text": "32mm",
+                "typeId": "nr-base-size"
+              }
+            ]
+          },
+          {
+            "name": "Exhortation of Rage",
+            "id": "8362-6db9-eb7d-2743",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While this unit is at or below half-strength, this unit's melee attacks can re-roll wound rolls.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Leader",
+            "id": "6cb8-45d5-5494-afed",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Can lead: Assault Intercessors with Jump Packs; Death Company Marines with Jump Packs; Vanguard Veteran Squad with Jump Packs.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Wargear",
+            "id": "7b84-fc4e-8ac5-c0f0",
+            "hidden": false,
+            "sortIndex": 4,
+            "entryLinks": [
+              {
+                "name": "Crozius arcanum",
+                "id": "7727-f892-14fc-ec70",
+                "hidden": false,
+                "import": true,
+                "targetId": "871-d25c-e7b3-5dfc",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "0311-ad92-0174-f123",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "184f-d194-de8c-0342",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Weapon Upgrades",
+                    "id": "ed3c-0c94-1c48-1c0c",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "8cf2-a48c-58d2-cb4e",
+                    "type": "selectionEntryGroup"
+                  }
+                ]
+              },
+              {
+                "name": "Inferno Pistol",
+                "id": "2808-0182-074b-467e",
+                "hidden": false,
+                "import": true,
+                "targetId": "d8bf-e17f-d6fa-b7e8",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "4a5a-f80d-3bdb-5a53",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "be6c-0c8b-e185-1afa",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Weapon Upgrades",
+                    "id": "6155-0b1c-5567-be71",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "8cf2-a48c-58d2-cb4e",
+                    "type": "selectionEntryGroup"
+                  }
+                ]
               }
             ]
           }

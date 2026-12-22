@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 6,
+    "revision": 7,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -603,7 +603,7 @@
     ],
     "sharedProfiles": [
       {
-        "name": "Warrior Strategist",
+        "name": "Tactical Leader",
         "id": "cb03-8115-df85-19ac",
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
@@ -611,7 +611,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+            "$text": "Once per battle round per army, using a Core Stratagem targeting this unit costs 1 CP less.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -818,6 +818,12 @@
         "id": "5622-43f1-c599-8ec7",
         "description": "Units from your army with the Teleport Assault ability replace that ability with this one.\n\nEach time you target this unit with a Stratagem, roll one D6, adding 1 to the result if this unit is within range of an objective marker you control: on a 5+, you gain 1CP.",
         "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "935d-edad-c024-59ff",
+        "hidden": false,
+        "description": "At the beginning of each battle round, gain 1 CP if a model with this ability is your WARLORD."
       }
     ],
     "sharedSelectionEntries": [
@@ -915,6 +921,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "1556-9b56-fba6-4370"
+          },
+          {
+            "name": "Grenades",
+            "id": "f226-448e-13b6-5cd9",
+            "hidden": false,
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           }
         ],
         "constraints": [
@@ -2385,6 +2398,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "1556-9b56-fba6-4370"
+          },
+          {
+            "name": "Grenades",
+            "id": "d3dd-457d-8e2c-5e84",
+            "hidden": false,
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           }
         ],
         "constraints": [
@@ -3359,7 +3379,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -4138,7 +4158,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -5170,6 +5190,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "1556-9b56-fba6-4370"
+          },
+          {
+            "name": "Grenades",
+            "id": "1095-9bb7-6784-5eb7",
+            "hidden": false,
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           }
         ],
         "constraints": [
@@ -7566,6 +7593,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "1556-9b56-fba6-4370"
+          },
+          {
+            "name": "Grenades",
+            "id": "5a5b-abf5-ad6c-5105",
+            "hidden": false,
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           }
         ],
         "constraints": [
@@ -7683,6 +7717,13 @@
             "id": "da48-4b10-c657-533e",
             "hidden": false,
             "targetId": "6a5e-1316-2d87-93c5",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "83b1-e293-0971-54b6",
+            "hidden": false,
+            "targetId": "935d-edad-c024-59ff",
             "type": "rule"
           }
         ],
@@ -8426,7 +8467,7 @@
             "type": "rule"
           },
           {
-            "name": "Warrior Strategist",
+            "name": "Tactical Leader",
             "id": "2b7b-2f15-5798-f6e3",
             "hidden": false,
             "targetId": "cb03-8115-df85-19ac",
@@ -8437,6 +8478,13 @@
             "id": "a6ea-add8-13fd-a179",
             "hidden": false,
             "targetId": "6a5e-1316-2d87-93c5",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "5b6b-9509-b9c9-571c",
+            "hidden": false,
+            "targetId": "935d-edad-c024-59ff",
             "type": "rule"
           }
         ],
@@ -9256,11 +9304,18 @@
             "type": "rule"
           },
           {
-            "name": "Warrior Strategist",
+            "name": "Tactical Leader",
             "id": "ddc4-b362-78bd-b163",
             "hidden": false,
             "targetId": "cb03-8115-df85-19ac",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "1b62-53ad-6b80-569e",
+            "hidden": false,
+            "targetId": "935d-edad-c024-59ff",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -10019,7 +10074,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -10119,6 +10174,13 @@
             "id": "2857-22f3-c3ce-fb64",
             "hidden": false,
             "targetId": "6a5e-1316-2d87-93c5",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "a757-e148-9f8d-5a53",
+            "hidden": false,
+            "targetId": "935d-edad-c024-59ff",
             "type": "rule"
           }
         ],
@@ -10325,7 +10387,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "- This unit has **Stealth**.\n- Melee attacks that target this unit have -1 to **hit rolls**.",
+                "$text": "This unit has Stealth; melee attacks against it suffer -1 to hit.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -11058,7 +11120,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                "$text": "After this transport makes a normal move, disembarking units use assault disembarkation.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -11803,7 +11865,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                "$text": "After this transport makes a normal move, disembarking units use assault disembarkation.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -12557,7 +12619,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                "$text": "After this transport makes a normal move, disembarking units use assault disembarkation.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -12917,7 +12979,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -13615,7 +13677,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -14803,7 +14865,7 @@
                         "characteristics": [
                           {
                             "name": "Range",
-                            "$text": "36\"",
+                            "$text": "24\"",
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
@@ -19338,7 +19400,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 205
+            "value": 195
           },
           {
             "name": "Crusade Points",
@@ -20536,7 +20598,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 385,
+            "value": 370,
             "conditions": [
               {
                 "childId": "model",
@@ -20552,7 +20614,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 490,
+            "value": 460,
             "conditions": [
               {
                 "childId": "model",
@@ -25986,6 +26048,13 @@
             "id": "e973-f71f-d183-3600",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Frame",
+            "id": "313c-8dae-5924-5170",
+            "hidden": false,
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           }
         ],
         "constraints": [
@@ -26430,7 +26499,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a unit with the Deep Strike ability disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                "$text": "After this transport makes a normal move, a disembarking unit with Deep Strike uses assault disembarkation.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -36773,7 +36842,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "^^**Grey Knights^^** model only. Once per battle, in your opponent's Shooting phase, when the bearer's unit is selected as the target of a ranged attack, you can remove the bearer's unit from the battlefield and then set it back up again anywhere on the battlefield that is more than 8\" horizontally away from all enemy units. If the bearer's unit is no longer an eligible target, your opponent can then select new targets for any attacks that had targeted the bearer's unit.",
+                        "$text": "^^**Grey Knights^^** model only. Once per battle, in your opponent's Shooting phase, when the bearer's unit is selected as the target of a ranged attack, you can remove the bearer's unit from the battlefield and then set it back up again anywhere on the battlefield that is more than 8\" horizontally away from all enemy units. If the bearer's unit is no longer an eligible target, your opponent can then select new targets for any attacks that had targeted the bearer's unit.\nFAQ: May also be used during your opponent’s first turn.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -39172,10 +39241,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Hallowed Conclave",
+                "id": "bb89-e57f-25c1-5470",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Take and Hold."
+              },
+              {
                 "name": "Duty Before All",
                 "id": "e00e-7255-398a-d7fc",
                 "description": "^^**Grey Knights Terminator**^^ units from your army are eligible to shoot and declare a charge in a turn in which they Fell Back.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Giants Of The Battlefield (1 CP)",
+                "id": "712a-8b74-c4c4-5023",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Terminator unit (friendly) that has not been selected to fight this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Melee: +1 A for this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Grind Them Underfoot (1 CP)",
+                "id": "f21c-18d3-08fc-5ea2",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Charge phase, after a Grey Knights Terminator unit (friendly) ends a Charge move."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "That GREY KNIGHTS unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Choose an engaged enemy; D6 per friendly model engaged with it. Each 4+ deals 1 mortal wound, capped at 6."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Point-Blank Purgation (1 CP)",
+                "id": "b2e2-69ba-e091-531c",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Infantry unit (friendly) that has not been selected to shoot this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Storm bolters gain Pistol and Twin-linked for this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Unending Fidelity (1 CP)",
+                "id": "c570-cef4-ed44-5de6",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Infantry unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "For the phase, if a destroyed model has not shot or fought, on D6 4+ delay removal until the attacker finishes; it may shoot/fight, then dies."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Shining Resolve (1 CP)",
+                "id": "6fbb-2fdb-37ed-54f6",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Enemy Shooting phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Infantry unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "For this phase, incoming attacks with S>T suffer -1 to wound."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Precognitive Strategies (1 CP)",
+                "id": "7a17-937c-df60-5dff",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Enemy Movement phase, after an enemy unit ends a Normal, Advance or Fall Back move."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Infantry unit (friendly) that is within 8\" of the triggering enemy and not engaged with at least one enemy units."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Normal move up to D6\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -39286,10 +39597,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Warpbane Task Force",
+                "id": "d84c-073b-eb53-5677",
+                "hidden": false,
+                "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Take and Hold, Purge the Foe."
+              },
+              {
                 "name": "Hallowed Ground",
                 "id": "9872-36bc-6295-dd34",
                 "description": "Certain areas of the battlefield are within your army's Hallowed Ground, as follows:\n\n- Your deployment zone is always within your army's Hallowed Ground.\n\n- The area of the battlefield within 6\" of one or more **^^Purifier Squad^^** units from your army is within your army’s Hallowed Ground.\n\n- At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Hallowed Ground.\n\n- At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Hallowed Ground.\n\nEach time a model in a **^^Grey Knights^^** unit from your army makes a ranged attack that targets a visible target or makes a melee attack, re roll a Hit roll of 1. If that unit is a **^^Purifier Squad^^** and/or is wholly within your army’s Hallowed Ground, you can re roll the Hit roll instead.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Repelling Sphere (1 CP)",
+                "id": "02f2-9839-b283-5861",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Start of enemy Charge phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Infantry unit (friendly)."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "For the phase, enemy charges targeting this unit take -1 to charge; -2 instead if wholly in Hallowed Ground."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Sanctified Kill Zone (1 CP)",
+                "id": "61ad-84e5-523e-51dd",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Shooting phase or the Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 GREY KNIGHTS unit (friendly) that has not been selected to shoot or fight this phase and that is wholly within your army's Hallowed Ground."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "For the phase, re-roll wound rolls of 1; Purifiers instead re-roll all wounds."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Hallowed Beacon (1 CP)",
+                "id": "3a93-600c-75e1-5142",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Reinforcements step of your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Infantry unit (excluding Terminator units) that is arriving using the Deep Strike ability this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Setup wholly within Hallowed Ground and over 6\" horizontally from enemies."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Aegis Eternal (1 CP)",
+                "id": "ba73-7e6e-8e32-5bfb",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Enemy Shooting phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Infantry unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Models wholly within Hallowed Ground gain 4+ InSv for the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Fires Of Covenant (1 CP)",
+                "id": "b3a9-45c7-7bd7-5071",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Start of enemy Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Infantry unit (friendly)."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "This phase, whenever an enemy arrives or ends a normal/advance/fall-back move within 6\", roll D6 (+2 if your unit is wholly in Hallowed Ground); on 4+, inflict D3 mortal wounds."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Flames Of Sanctity (1 CP)",
+                "id": "849a-4d45-d736-5f4a",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "End of the Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Purifier Squad unit (friendly) that was eligible to fight this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "D6 per enemy unit within 6\", +1 if Crowe is in the chosen unit. On 4+, deal D3 mortal wounds."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -39386,10 +39939,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Brotherhood Strike",
+                "id": "2177-a84c-27ce-5aaa",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+              },
+              {
                 "name": "Fury of Titan",
                 "id": "5845-81f6-ba0d-3357",
                 "description": "Each time a unit from your army is set up using the Deep Strike rule, until the end of the turn, each time a model in that unit makes an attack, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Purgation Pattern (1 CP)",
+                "id": "f108-d723-a4a6-547e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights unit (friendly) that was set up using the Deep Strike ability this turn and has not been selected to shoot this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "All weapons: Sustained Hits 1 for the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Shining Veil (1 CP)",
+                "id": "503d-982a-db9e-59d7",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Enemy Shooting phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights unit that was selected as the target of at least one of the attacking unit's attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Stealth for the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Combat Manifestation (1 CP)",
+                "id": "3be0-b540-3316-58d4",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights unit (friendly) that is arriving using the Deep Strike ability this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Setup more than 6\" horizontally from all enemies; no charge this turn."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Truesilver Channelling (2 CP)",
+                "id": "1cfb-c07b-c944-559e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Infantry unit (friendly) that has not been selected to fight this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Psychic weapons gain Devastating Wounds for the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Expeditious Exit (2 CP)",
+                "id": "cb43-8c9f-9fb6-5ae6",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "End of enemy Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Psyker Infantry unit (friendly)."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "If all models have Deep Strike, enter Strategic Reserves, even if engaged; additional to Gate of Infinity."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Duty Unending (1 CP)",
+                "id": "a5b9-96af-8e6c-5675",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Enemy Movement phase, after an enemy unit engaged with at least one Grey Knights units (friendly) Falls Back."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 of those GREY KNIGHTS units that is not engaged with at least one enemy units."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Deep Strike unit may enter Strategic Reserves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -39486,10 +40281,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Augurium Task Force",
+                "id": "b8e9-3c75-06eb-5031",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Reconnaissance."
+              },
+              {
                 "name": "Prescient Redeployment",
                 "id": "ff5f-b5a9-1735-6b1d",
                 "description": "From the second battle round onwards, at the start of your Movement phase, if you did not select the maximum number of ^^**Grey Knights^^** units from your army using the Gate of Infinity ability at the end of your opponent's previous turn, you can select one ^^**Grey Knights^^** unit from your army that is on the battlefield that could have been selected using the Gate of Infinity ability. Remove that unit from the battlefield and place it into Strategic Reserves.\n\n\n**Designer's Note**: *This means that your unit can retain its position on the battlefield at the end of your Command phase, and then be placed into Strategic Reserves at the start of your Movement phase, to set it up again in your Reinforcements step in another position.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Aggressive Anticipation (1 CP)",
+                "id": "b2e6-e7bc-6073-5c52",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Shooting phase or the Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 GREY KNIGHTS PSYKER unit (friendly) that has not been selected to shoot or fight this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "All attacks: full hit re-rolls."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Appointed Hour (1 CP)",
+                "id": "41dc-47af-a1d5-5d06",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Shooting phase or the Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Psyker unit (friendly) that has not been selected to shoot or fight this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "For this phase, natural hit rolls of 5+ are critical."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Redirected Strike (1 CP)",
+                "id": "8d43-7efa-6ccc-5fcb",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "End of your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Psyker unit (friendly) that is not engaged with at least one enemy units."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Deep Strike unit may enter Strategic Reserves; this works with objective-control retention."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Forewarned Evasion (1 CP)",
+                "id": "bfc8-9c0d-a721-5903",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Walker unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Incoming attacks: -1 to hit for the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Necessary End (1 CP)",
+                "id": "ed52-522e-119c-5ae8",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Fight phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Infantry unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "For the phase, if a slain model has not fought, roll D6. If greater than the round number, delay removal; the model fights after the attacker finishes, then dies."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Mirage Of Echoes (1 CP)",
+                "id": "84cf-d835-e454-585b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "The Reinforcements step of enemy Movement phase, after an enemy unit is set up."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Psyker unit (friendly) that is within 12\" of the triggering enemy and is not engaged with at least one enemy units."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Deep Strike unit may enter Strategic Reserves."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -39586,10 +40623,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Sanctic Spearhead",
+                "id": "0508-5f51-2e19-57f5",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Priority Assets."
+              },
+              {
                 "name": "Mailed Fist",
                 "id": "7b7c-44a0-ccbd-ecaf",
                 "description": "Each time a ^^**Grey Knights Vehicle**^^ unit from your army Advances, do not make an Advance roll for it; until the end of the phase, add 6\" to the Move characteristic of models in that unit and, until the end of the turn, ranged weapons equipped by models in that unit have the [**^^Assault**^^] ability.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Abominus-Class Targets (1 CP)",
+                "id": "a3f9-a061-7f9a-5b0e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Battle Tactic Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Shooting phase or the Fight phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights unit (friendly) that has not been selected to shoot or fight this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "For this phase, +1 to wound Monsters/Vehicles."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Truesilver Will (1 CP)",
+                "id": "831a-64be-6d29-5080",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Any phase, after a Grey Knights Psyker Vehicle unit (friendly) suffers a mortal wound."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "That GREY KNIGHTS PSYKER VEHICLE unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "FNP 4+ against mortal wounds for this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Armoured Aegis (1 CP)",
+                "id": "6d90-8b4a-0668-5348",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Command phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Psyker Vehicle unit (friendly)."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Heal one model for up to 3 wounds."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Redoubled Assault (1 CP)",
+                "id": "20f0-65d8-b21b-5265",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Movement phase, after a Grey Knights Vehicle unit (friendly) Falls Back."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "That GREY KNIGHTS VEHICLE unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "May shoot and charge after falling back this turn."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Force Wave (1 CP)",
+                "id": "d5a8-bb2c-5945-5a47",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Movement phase or your Charge phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Vehicle unit (friendly) that has not been selected to move or charge this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Normal, advance and charge moves may pass horizontally through terrain this phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Argent Wrath (1 CP)",
+                "id": "7086-e370-7a70-5ddc",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Strategic Ploy Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Charge phase, after a Grey Knights Vehicle unit (friendly) ends a Charge move."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "That GREY KNIGHTS VEHICLE unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "All enemies within 3\" test Battle-shock at -1."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -39686,10 +40965,252 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Banishers",
+                "id": "6552-1e9c-6b12-54f3",
+                "hidden": false,
+                "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Disruption."
+              },
+              {
                 "name": "Channelled Force",
                 "id": "c4f2-c8d1-6e71-08bb",
                 "description": "Each time a **^^Grey Knights**^^ unit from your army is selected to fight, that unit can take a Leadership test. If that test is passed, select one of the following rules. Until the end of the phase, that unit has that rule.\n- Melee weapons equipped by models in this unit with the [**^^Psychic**^^] ability also have the [**^^Sustained Hits 1**^^] ability.\n- Melee weapons equipped by models in this unit with the [**^^Psychic**^^] ability also have the [**^^Lethal Hits**^^] ability.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Hexwrought Reprisal (1 CP)",
+                "id": "6d79-7bd6-e980-5aff",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "End of any phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Psyker unit (friendly) that is on the battlefield and suffered at least one mortal wounds this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Choose an enemy that inflicted mortal wounds on the unit this phase. Roll D6 per mortal wound suffered this phase: each 2+ inflicts a psychic mortal wound on that enemy (maximum 6)."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Warding Chant (1 CP)",
+                "id": "371e-5f64-c8b4-5025",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Enemy Shooting phase or the Fight phase, after an enemy unit selects targets."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Psyker unit (friendly) that was selected as the target of at least one of the attacking unit's attacks."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "FNP 5+ versus Damage 1 attacks for this phase (unmodified D)."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Chaos Bane (1 CP)",
+                "id": "755b-02cf-e354-56f7",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Shooting phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Psyker unit (friendly) that has not been selected to shoot this phase."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Ranged: Anti-Chaos 4+ for the phase."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Celerity (1 CP)",
+                "id": "7c45-fddd-daa8-5eab",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Charge phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Psyker Infantry unit (friendly)."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "May charge after advancing this turn."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Circle Of Sanctuary (1 CP)",
+                "id": "cf9b-22e5-0f68-5488",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Start of enemy Movement phase."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Character model (friendly)."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "This phase, block enemy reinforcement setup within 12\" horizontally of the model."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Shadow Of Anarch (1 CP)",
+                "id": "8c7d-a908-f076-5d5e",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Epic Deed Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Enemy Movement phase, after an enemy unit ends a Normal, Advance or Fall Back move."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "1 Grey Knights Psyker unit (friendly) that is within 8\" of the triggering enemy and is not engaged with at least one enemy units."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Normal move up to 6\", or enter Strategic Reserves if the unit has Deep Strike."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -39918,10 +41439,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Argent Assault",
+                "id": "32ae-d507-7fc7-52eb",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Priority Assets."
+              },
+              {
                 "name": "Dauntless Champions",
                 "id": "f384-6949-1926-d54d",
                 "description": "When a friendly **PALADIN SQUAD** unit is **selected to fight**, if the **S** of those attacks is lower than the **T** of the target, those attacks have +1 to **wound rolls**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Truesilver Aegis (1 CP)",
+                "id": "cb82-9036-5420-5c3b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Argent Assault Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Any phase, when a friendly PALADIN SQUAD unit suffers a mortal wound."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "That PALADIN SQUAD unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "FNP 4+ versus mortal wounds."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "A Threat Ended (1 CP)",
+                "id": "9a46-9264-b128-5dee",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Argent Assault Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Fight phase, when a friendly PALADIN SQUAD unit is selected to fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "That PALADIN SQUAD unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Melee: Precision."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Aura Of Vengeance (1 CP)",
+                "id": "b459-32cb-d537-5a07",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Argent Assault Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Fight phase, when an enemy unit targets a friendly PALADIN SQUAD unit."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "That PALADIN SQUAD unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Triggering enemy's melee: Hazardous."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -40018,10 +41664,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Fires of Purgation",
+                "id": "6947-804b-ca4b-5d49",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Disruption."
+              },
+              {
                 "name": "Searing Soulflame",
                 "id": "5ed8-b76b-eadc-a7a8",
                 "description": "When you select a unit to be **pinned** by a friendly **PURGATION SQUAD** unit’s **Righteous Persecution** ability, that enemy unit makes a **battle‑shock roll**, with -1 to that **battle‑shock roll**.",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Spiritsear (1 CP)",
+                "id": "5497-d94b-c52c-502c",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Fires of Purgation Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Shooting phase, when a friendly PURGATION SQUAD unit has shot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "That PURGATION SQUAD unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "One battle-shocked enemy hit suffers D3+1 mortal wounds."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Focused Immolation (1 CP)",
+                "id": "deb5-29b7-54eb-545c",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Fires of Purgation Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Shooting phase, when a friendly PURGATION SQUAD unit is selected to shoot."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "That PURGATION SQUAD unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Choose one enemy. Ranged attacks against it gain Devastating Wounds and Sustained Hits 1."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Soul-Locked (1 CP)",
+                "id": "9ce2-527e-8648-5946",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Fires of Purgation Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Movement phase, when a friendly PURGATION SQUAD unit is selected to make a fall-back move."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "That PURGATION SQUAD unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "May shoot despite that move."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           },
@@ -40118,10 +41889,135 @@
             ],
             "rules": [
               {
+                "name": "Force Disposition — Immaterial Interdiction",
+                "id": "aa22-d042-3d63-52cf",
+                "hidden": false,
+                "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+              },
+              {
                 "name": "Echojump",
                 "id": "c1ea-9cd3-5556-e2a3",
                 "description": "In your Shooting phase, when a friendly **INTERCEPTOR SQUAD** unit has shot, you can use this ability. If you do:\n- That unit <ins>cannot</ins> use its **Personal Teleporters** ability.\n- That unit can make a **surge move** of up to D6+1\".",
                 "hidden": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Responsive Displacement (1 CP)",
+                "id": "1846-26f7-f239-53a6",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Immaterial Interdiction Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Enemy Movement phase, when an enemy unit that was engaged with a friendly INTERCEPTOR SQUAD unit ends a fall-back move, if that INTERCEPTOR SQUAD unit is unengaged."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "That INTERCEPTOR SQUAD unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Normal move up to D3+3\"."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "By Thought Alone (1 CP)",
+                "id": "6139-1f91-0490-561b",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Immaterial Interdiction Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Your Shooting phase, when a friendly INTERCEPTOR SQUAD unit starts an action."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "That INTERCEPTOR SQUAD unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "May shoot despite the action."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
+              },
+              {
+                "name": "Blades From The Beyond (1 CP)",
+                "id": "b10c-49da-a135-5f12",
+                "hidden": false,
+                "typeName": "Stratagems",
+                "typeId": "14c2-e15a-5542-5f47",
+                "characteristics": [
+                  {
+                    "name": "CP",
+                    "typeId": "299c-9060-e992-53b4",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Type",
+                    "typeId": "31c5-ee82-ea41-5d03",
+                    "$text": "Immaterial Interdiction Stratagem"
+                  },
+                  {
+                    "name": "When",
+                    "typeId": "7643-b538-648d-5aa8",
+                    "$text": "Fight phase, when a friendly INTERCEPTOR SQUAD unit that made a charge move this turn is selected to fight."
+                  },
+                  {
+                    "name": "Target",
+                    "typeId": "40a4-d2e1-2165-51a4",
+                    "$text": "That INTERCEPTOR SQUAD unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "61cf-1415-d323-5bf3",
+                    "$text": "Melee: Lance."
+                  },
+                  {
+                    "name": "Restrictions / FAQ",
+                    "typeId": "6385-e48d-e51a-564e",
+                    "$text": "—"
+                  }
+                ]
               }
             ]
           }
@@ -48138,7 +50034,7 @@
             "type": "upgrade",
             "profiles": [
               {
-                "name": "Warrior Strategist",
+                "name": "Tactical Leader",
                 "id": "fd99-c92b-3649-0ac7",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -48146,7 +50042,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+                    "$text": "Once per battle round per army, using a Core Stratagem targeting this unit costs 1 CP less.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -48926,6 +50822,38 @@
                 ]
               }
             ]
+          }
+        ]
+      }
+    ],
+    "profileTypes": [
+      {
+        "name": "Stratagems",
+        "id": "14c2-e15a-5542-5f47",
+        "characteristicTypes": [
+          {
+            "name": "CP",
+            "id": "299c-9060-e992-53b4"
+          },
+          {
+            "name": "Type",
+            "id": "31c5-ee82-ea41-5d03"
+          },
+          {
+            "name": "When",
+            "id": "7643-b538-648d-5aa8"
+          },
+          {
+            "name": "Target",
+            "id": "40a4-d2e1-2165-51a4"
+          },
+          {
+            "name": "Effect",
+            "id": "61cf-1415-d323-5bf3"
+          },
+          {
+            "name": "Restrictions / FAQ",
+            "id": "6385-e48d-e51a-564e"
           }
         ]
       }

@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 10,
+    "revision": 11,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -3477,7 +3477,7 @@
                   },
                   {
                     "name": "BS",
-                    "$text": "3+",
+                    "$text": "2+",
                     "typeId": "94d-8a98-cf90-183e"
                   },
                   {
@@ -3734,7 +3734,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 415
+            "value": 385
           },
           {
             "name": "Crusade Points",
@@ -3838,13 +3838,6 @@
             "hidden": false,
             "targetId": "c6cc-c38c-dfe6-dbb8",
             "type": "rule"
-          },
-          {
-            "name": "Feel No Pain 4+*",
-            "id": "1cf4-7a71-4134-c57c",
-            "hidden": false,
-            "targetId": "699c-55ed-7fee-65ab",
-            "type": "rule"
           }
         ],
         "profiles": [
@@ -3888,7 +3881,7 @@
               },
               {
                 "name": "InSv",
-                "$text": "3+",
+                "$text": "4+",
                 "typeId": "55a7-5b54-c60d-11dc"
               },
               {
@@ -3968,7 +3961,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls.",
+                "$text": "Incoming attacks with Strength greater than this unit’s Toughness suffer -1 to wound. Once per battle per army, when attacks are allocated to this model, it can use a 3+ invulnerable save.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -3998,20 +3991,6 @@
               {
                 "name": "Description",
                 "$text": "In your Command phase, you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase, in addition to any other combat doctrine.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
-            "name": "The Watchers",
-            "id": "6c7e-c758-1a8c-429e",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "This unit has Feel No Pain 4+ against psychic attacks and mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -4475,6 +4454,13 @@
             "id": "2332-7182-2ce7-3636",
             "primary": false,
             "targetId": "1556-9b56-fba6-4370"
+          },
+          {
+            "name": "Explosives",
+            "id": "8f22-75ef-6899-52dd",
+            "hidden": false,
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           }
         ],
         "constraints": [
@@ -4971,7 +4957,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 200
+            "value": 210
           },
           {
             "name": "Crusade Points",
@@ -6511,7 +6497,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -6825,7 +6811,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 15,
             "conditionGroups": [
               {
                 "type": "and",
@@ -7255,7 +7241,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -7781,6 +7767,13 @@
             "id": "d94d-c996-687f-dc2b",
             "primary": false,
             "targetId": "e9c7-1590-1bda-bf7f"
+          },
+          {
+            "name": "Explosives",
+            "id": "0713-0730-7b71-5ef1",
+            "hidden": false,
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           }
         ],
         "constraints": [
@@ -8399,12 +8392,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "0",
+                            "$text": "-1",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -8414,7 +8407,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Pistol",
+                            "$text": "Close-Quarters",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -8603,12 +8596,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "0",
+                            "$text": "-1",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -8618,7 +8611,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Pistol",
+                            "$text": "Close-Quarters",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -8856,12 +8849,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "0",
+                            "$text": "-1",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -8871,7 +8864,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Pistol",
+                            "$text": "Close-Quarters",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -9066,7 +9059,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 135
           },
           {
             "name": "Crusade Points",
@@ -9346,7 +9339,7 @@
                     "repeats": 1,
                     "scope": "parent",
                     "type": "atLeast",
-                    "value": 2,
+                    "value": 1,
                     "conditions": [
                       {
                         "childId": "any",
@@ -9739,14 +9732,14 @@
                       {
                         "name": "S",
                         "id": "4711-f8f-b95e-9bee",
-                        "$text": "4",
+                        "$text": "5",
                         "hidden": false,
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
                         "name": "AP",
                         "id": "85fb-5320-ac24-a1c4",
-                        "$text": "0",
+                        "$text": "-1",
                         "hidden": false,
                         "typeId": "9ead-8a10-520-de15"
                       },
@@ -9760,7 +9753,7 @@
                       {
                         "name": "Keywords",
                         "id": "bf32-5e45-5675-d7ea",
-                        "$text": "Pistol",
+                        "$text": "Close-Quarters",
                         "hidden": false,
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -10012,14 +10005,14 @@
                           {
                             "name": "S",
                             "id": "2f47-1bd9-4baa-c887",
-                            "$text": "4",
+                            "$text": "5",
                             "hidden": false,
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
                             "id": "6af7-8389-61e-348d",
-                            "$text": "0",
+                            "$text": "-1",
                             "hidden": false,
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -10033,7 +10026,7 @@
                           {
                             "name": "Keywords",
                             "id": "1a15-f97f-7c3e-3864",
-                            "$text": "Pistol",
+                            "$text": "Close-Quarters",
                             "hidden": false,
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -11662,7 +11655,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 380,
+            "value": 400,
             "conditions": [
               {
                 "childId": "model",
@@ -11943,7 +11936,14 @@
                         "hidden": false,
                         "import": true,
                         "targetId": "5a2-c6a5-9b4b-605f",
-                        "type": "selectionEntry"
+                        "type": "selectionEntry",
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          }
+                        ]
                       },
                       {
                         "name": "Power fist",
@@ -11986,7 +11986,7 @@
                               },
                               {
                                 "name": "A",
-                                "$text": "4",
+                                "$text": "5",
                                 "typeId": "2337-daa1-6682-b110"
                               },
                               {
@@ -12175,6 +12175,13 @@
                         "shared": true,
                         "type": "max",
                         "value": 1
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 5
                       }
                     ]
                   }
@@ -12443,7 +12450,14 @@
                         "hidden": false,
                         "import": true,
                         "targetId": "5a2-c6a5-9b4b-605f",
-                        "type": "selectionEntry"
+                        "type": "selectionEntry",
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          }
+                        ]
                       },
                       {
                         "name": "Power fist",

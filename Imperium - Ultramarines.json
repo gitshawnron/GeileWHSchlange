@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1328,6 +1328,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Tacticus",
+            "id": "4e63-45be-a2cd-53cb",
+            "hidden": false,
+            "primary": false,
+            "targetId": "5179-8ede-45e3-49a2"
           }
         ],
         "constraints": [
@@ -2429,7 +2436,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 415
+            "value": 430
           },
           {
             "name": "Crusade Points",
@@ -6912,7 +6919,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 180
+            "value": 200
           },
           {
             "name": "Crusade Points",
@@ -7924,7 +7931,7 @@
                   },
                   {
                     "name": "S",
-                    "$text": "5",
+                    "$text": "6",
                     "typeId": "ab33-d393-96ce-ccba"
                   },
                   {
@@ -7983,7 +7990,7 @@
                   },
                   {
                     "name": "Keywords",
-                    "$text": "Sustained Hits 1",
+                    "$text": "Sustained Hits 1: Infantry",
                     "typeId": "893f-9000-ccf7-648e"
                   }
                 ]
@@ -10275,7 +10282,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 135
           },
           {
             "name": "Crusade Points",
