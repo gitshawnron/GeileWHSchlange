@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 10,
+    "revision": 11,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -1129,7 +1129,7 @@
       {
         "name": "Harbingers of Dread",
         "id": "d71a-a59f-aafd-3723",
-        "description": "If your Army Faction is ^^**Chaos Knights^^**, each model from your army with this ability gains Dread abilities, depending which are active for your army. The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, third and fifth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to apply by rolling two D6 and applying the results rolled, from those numbered 1-6 below.\n\nAny Dread abilities that have been selected are active until the end of the battle. You cannot select the same Dread ability more than once, and any duplicated Dread abilities (as a result of randomly selecting them) have no additional effect.\n\n\n**N/A - Deathly Terror (Aura)**\nWhile an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.\n\n**1 - Despair (Aura)**\nWhile an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1. This is cumulative with the Deathly Terror ability (see above).\n\n**2 - Doom**\nEach time this model makes an attack, if the target is Battle-shocked, add 1 to the Wound roll.\n\n**3 - Darkness**\nThis model has **Stealth**.\n\n**4 - Dismay (Aura)**\nIn the Battle-shock step of your opponent's Command phase, for each enemy unit that is below its Starting Strength and within 9\" of this model, that enemy unit must take a Battle-shock test.\n\n**5 - Delirium (Aura)**\nWhile an enemy unit that is Below Half-strength is within 9\" of this model, each time that model fails a Battle-shock test, it suffers D3 mortal wounds.\n\n**6 - Dominion**\nAdd 3\" to the range of this model's Aura abilities.",
+        "description": "Deathly Terror is always active for a CHAOS KNIGHTS army. At the start of rounds 1, 2 and 4, choose one unused Dread ability or randomly roll two D6 for two abilities (reroll duplicate results). Selected abilities last for the battle.\n\nDeathly Terror (Aura): Enemy Ld worsens by 1 within 9\".\n1 — Despair: In your Command phase, choose one enemy within 12\" of a friendly Character with this ability to roll battle-shock.\n2 — Doom: +1 wound against battle-shocked units.\n3 — Darkness: In enemy shooting, when an enemy is selected to shoot, friendly Knights more than 12\" away gain Stealth until those attacks finish.\n4 — Dismay (Aura): Enemy units below starting strength within 9\" test battle-shock in opponent’s battle-shock step.\n5 — Delirium (Aura): An enemy within 9\" which fails a battle-shock test suffers D3 MW.\n6 — Dominion: Aura range +3\".",
         "hidden": false,
         "modifiers": [
           {
@@ -1148,6 +1148,35 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "090b-0124-e03f-5fee",
+        "hidden": false,
+        "description": "At the beginning of each battle round, gain 1 CP if a model with this ability is your WARLORD.",
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "46d8-abc8-ef3a-9f85",
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Super-heavy Walker",
+        "id": "d572-c31d-b475-5480",
+        "hidden": false,
+        "description": "Normal, advance and fallback moves may pass through enemy models other than Titanic, and horizontally through terrain sections up to 4\" high. Before moving, optionally give all models Mobile for that move; if chosen, roll D6 at its end, suffering D3 MW on 1."
       }
     ],
     "sharedSelectionEntries": [
@@ -1500,6 +1529,30 @@
             "hidden": false,
             "targetId": "4e9b-b002-b008-6077",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "052e-7085-afc4-5d12",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "9cfd-1c32-585f-7d5c",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -2925,6 +2978,30 @@
             "hidden": false,
             "targetId": "4e9b-b002-b008-6077",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "e954-868d-a9e6-56b9",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "9cfd-1c32-585f-7d5c",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -3687,6 +3764,30 @@
             "hidden": false,
             "targetId": "4e9b-b002-b008-6077",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "36bd-eb7e-1352-5e2c",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "9cfd-1c32-585f-7d5c",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -4499,6 +4600,30 @@
             "hidden": false,
             "targetId": "4e9b-b002-b008-6077",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "dadb-c3a6-ce3e-50da",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "9cfd-1c32-585f-7d5c",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -4822,7 +4947,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Ranged weapons equipped by this model have the [Ignores Cover] ability while targeting enemy units in range of one or more objective markers.",
+                "$text": "Heroic Intervention can target this unit even if already used this phase. This use costs 1 CP less and does not prevent other units from using it that phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -5381,6 +5506,30 @@
             "hidden": false,
             "targetId": "4e9b-b002-b008-6077",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "ce9e-96ac-ca6c-53ab",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "9cfd-1c32-585f-7d5c",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -6078,7 +6227,7 @@
             "name": "Super-Heavy Walker",
             "id": "31a0-b1e6-1ecb-3c7c",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "d572-c31d-b475-5480",
             "type": "rule"
           },
           {
@@ -6115,6 +6264,13 @@
             "hidden": false,
             "targetId": "4e9b-b002-b008-6077",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "9069-0d3f-2758-5b3b",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -7602,7 +7758,7 @@
               },
               {
                 "name": "A",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -7645,7 +7801,7 @@
               },
               {
                 "name": "A",
-                "$text": "12",
+                "$text": "15",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -7714,7 +7870,7 @@
               },
               {
                 "name": "A",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -7757,7 +7913,7 @@
               },
               {
                 "name": "A",
-                "$text": "8",
+                "$text": "10",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -8651,7 +8807,7 @@
             "name": "Super-Heavy Walker",
             "id": "c023-0954-374a-0af7",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "d572-c31d-b475-5480",
             "type": "rule"
           },
           {
@@ -8688,6 +8844,13 @@
             "hidden": false,
             "targetId": "4e9b-b002-b008-6077",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "c2c0-957f-f24f-51e8",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -9147,6 +9310,15 @@
                       }
                     ]
                   }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Devastating Wounds",
+                    "id": "7acf-546b-2fa8-55de",
+                    "hidden": false,
+                    "targetId": "be1e-ac8e-1e2c-3528",
+                    "type": "rule"
+                  }
                 ]
               },
               {
@@ -9585,7 +9757,7 @@
             "name": "Super-Heavy Walker",
             "id": "ca19-5a88-8a4f-9bcc",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "d572-c31d-b475-5480",
             "type": "rule"
           },
           {
@@ -9629,6 +9801,13 @@
             "hidden": false,
             "targetId": "4e9b-b002-b008-6077",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "181d-31fe-7c70-522f",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -10585,7 +10764,7 @@
             "name": "Super-Heavy Walker",
             "id": "c560-9d76-7c1c-eb2c",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "d572-c31d-b475-5480",
             "type": "rule"
           },
           {
@@ -10622,6 +10801,13 @@
             "hidden": false,
             "targetId": "12ce-2a62-9fea-74bd",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "7cda-8228-182a-51fb",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -11538,7 +11724,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 390
+            "value": 400
           },
           {
             "name": "Crusade Points",
@@ -11612,7 +11798,7 @@
             "name": "Super-Heavy Walker",
             "id": "2cba-8848-b0b6-dda9",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "d572-c31d-b475-5480",
             "type": "rule"
           },
           {
@@ -11649,6 +11835,13 @@
             "hidden": false,
             "targetId": "4e9b-b002-b008-6077",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "f953-8375-2afe-5780",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -11963,7 +12156,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly ^^**War Dog^^** model is within 6\" of this model, that ^^**War Dog^^** model has the Benefit of Cover.",
+                "$text": "Friendly WAR DOG units within 6\" have Feel No Pain 6+.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -12805,7 +12998,7 @@
                               },
                               {
                                 "name": "S",
-                                "$text": "8",
+                                "$text": "9",
                                 "typeId": "2229-f494-25db-c5d3"
                               },
                               {
@@ -12849,7 +13042,7 @@
                               },
                               {
                                 "name": "S",
-                                "$text": "9",
+                                "$text": "10",
                                 "typeId": "2229-f494-25db-c5d3"
                               },
                               {
@@ -12958,13 +13151,6 @@
                         ],
                         "infoLinks": [
                           {
-                            "name": "Ignores Cover",
-                            "id": "21ae-587f-331e-dc4b",
-                            "hidden": false,
-                            "targetId": "4640-43e7-30b-215a",
-                            "type": "rule"
-                          },
-                          {
                             "name": "Torrent",
                             "id": "fa47-5b45-c66c-020d",
                             "hidden": false,
@@ -12987,7 +13173,7 @@
                               },
                               {
                                 "name": "A",
-                                "$text": "3D6",
+                                "$text": "D6+6",
                                 "typeId": "3bb-c35f-f54-fb08"
                               },
                               {
@@ -12997,12 +13183,12 @@
                               },
                               {
                                 "name": "S",
-                                "$text": "8",
+                                "$text": "10",
                                 "typeId": "2229-f494-25db-c5d3"
                               },
                               {
                                 "name": "AP",
-                                "$text": "-1",
+                                "$text": "-2",
                                 "typeId": "9ead-8a10-520-de15"
                               },
                               {
@@ -13012,7 +13198,7 @@
                               },
                               {
                                 "name": "Keywords",
-                                "$text": "Ignores Cover, Torrent",
+                                "$text": "Torrent",
                                 "typeId": "7f1b-8591-2fcf-d01c"
                               }
                             ]
@@ -13630,10 +13816,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Traitoris Lance",
+                    "id": "1158-4d98-c447-5b49",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+                  },
+                  {
                     "name": "Paragons of Terror",
                     "id": "d6b0-94f1-ee06-6fa3",
-                    "description": "At the start of the first battle round, after selecting one or more Dread abilities to be active for your army, you can select one additional Dread ability to be active for your army (this additional Dread ability cannot be randomly selected).",
+                    "description": "All Dread abilities become active at the beginning of battle round 1, replacing the normal selection mechanism.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Conquerors Without Mercy (1 CP)",
+                    "id": "8571-6bf8-ff1a-5eff",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Fight before activation, charged this turn"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Knight model"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Melee AP improves 1; if destroys enemy unit, enemies within 6\" test battle-shock."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Imperious Advance (1 CP)",
+                    "id": "0416-8c8d-159b-5f57",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Own movement or charge"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Up to two War Dogs or one Titanic Knight"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Normal/advance/fallback/charge through models and terrain; may pass within engagement, end there only on charge. Auto-pass Desperate Escape."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "Super-heavy Walker does not apply."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Storm Of Darkness (1 CP)",
+                    "id": "19fa-169a-6001-5ccc",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Enemy shooting or fight on target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Targeted Knight"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Stealth; incoming melee -1 hit."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Disdain For The Weak (1 CP)",
+                    "id": "e2d1-5c1d-931f-5d58",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Fight on target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Targeted Knight"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "FNP 6+ or 5+ vs battle-shocked attackers through phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "A Long Leash (1 CP)",
+                    "id": "8007-54b1-0dfd-5810",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Own command"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Abhorrent plus up to 2 friendly War Dogs"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Dogs count as in range of Abhorrent aura until next own command."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Pterrorshades (1 CP)",
+                    "id": "f4b4-622f-8725-53b2",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Any phase after enemy fails battle-shock"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Knight within 12\" of that enemy"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "6D6: each 4+ deals 1 MW and heals 1 wound on one Knight model."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "Once per battle round."
+                      }
+                    ]
                   }
                 ]
               },
@@ -13702,10 +14130,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Iconoclast Fiefdom",
+                    "id": "6150-f5dc-aa19-58ee",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Take and Hold."
+                  },
+                  {
                     "name": "Wretched Thralls",
                     "id": "36df-7a0b-e5b7-5f29",
                     "description": "- You can include DAMNED units in your army (see Codex: Chaos Space Marines). The combined points cost of such units cannot exceed 500 points. \n- Friendly DAMNED units can re-roll **leadership rolls**.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Coursing Thralls (1 CP)",
+                    "id": "b56e-3dad-bcba-589b",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Iconoclast Fiefdom Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Start of own shooting"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Damned unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Visible enemy within 12\" is hunted (+6\" detection range)."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Dark Sacrifice (1 CP)",
+                    "id": "d104-62d8-6134-5cd2",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Iconoclast Fiefdom Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Own command"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Damned (not Accursed Cultists) within 9\" of Knight model"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Select Knight within 9\"; roll D3+3, Damned suffer that many MW and Knight heals same amount."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Avenge The Masters! (1 CP)",
+                    "id": "9aa8-7a28-1b25-58a4",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Iconoclast Fiefdom Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Any phase when enemy destroys friendly Knight"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Enemy that destroyed Knight"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Enemy marked for battle; Damned attacks against it gain Lethal Hits."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -13783,10 +14336,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Lords of Dread",
+                    "id": "90bc-a4c1-a956-5426",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Take and Hold."
+                  },
+                  {
                     "name": "Tyrannical Court",
                     "id": "3a52-269a-4a26-f018",
                     "description": "Improve the Objective Control characteristic of ^^**Chaos Knight Character^^** models from your army by 2. In addition, once per battle round, if your ^^**Warlord^^** is on the battlefield, you can use the Claimed for the Dark Gods Stratagem for 0CP.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Claimed For The Dark Gods (1 CP)",
+                    "id": "db59-5bf2-2629-5a92",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "End of own movement"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Knight character on controlled objective"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "One such objective remains yours at control 5 minimum until enemy exceeds at phase end."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Runes Of Disdain (2 CP)",
+                    "id": "05e9-6e82-0356-59d9",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Enemy shooting or fight on target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Targeted Knight character"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Incoming damage -1 for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Spiteful Demise (1 CP)",
+                    "id": "a7da-e17c-1b38-5e54",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Any phase on destruction"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Destroyed Knight character"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Deadly Demise triggers on 4+ rather than 6."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Trophy Hunter (1 CP)",
+                    "id": "ac97-4915-0eac-5f47",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Fight before consolidation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Knight character"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Consolidate +3\" if ending engaged."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Titanic Duel (1 CP)",
+                    "id": "3317-01fb-2375-54b1",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Own shooting or fight before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Knight character"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Pick enemy monster/vehicle: reroll hit and wound 1s against it; full rerolls if Titanic."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Crushed Like Vermin (1 CP)",
+                    "id": "55c6-420f-bbcd-5501",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Own movement after normal move"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Knight character"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Pick non-monster/non-vehicle enemy moved over: 6D6, 1 MW each 4+; battle-shock test if any models killed."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -13855,10 +14650,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Houndpack Lance",
+                    "id": "dae9-f652-c4c2-5d78",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Reconnaissance."
+                  },
+                  {
                     "name": "Marked Prey",
                     "id": "012f-2864-25e8-4ff6",
-                    "description": "At the start of your Command phase, select one unit from your opponent's army. Until the start of your next Command phase, each time a ^^**War Dog^^** model from your army makes an attack that targets that enemy unit, if that unit is visible to the attacking model, that attack has the [Sustained Hits 1] ability.\n\n\n**Keywords**\nWhile using the Houndpack Lance Detachment, the following rules apply:\n\n\n- Your army must include 3 or more ^^**War Dog^^** units.\n- ^^**War Dog^^** units from your army have the ^^**Battleline^^** keyword.\n- When mustering your army, select 3 ^^**War Dog^^** units from your army. Until the end of the battle, those units have the ^^**Character^^** keyword.*\n\n\n*** Designer's Note:** *This means that the selected units can be given Enhancements and one of them can be selected as your* ^^**Warlord^^**.",
+                    "description": "In your Command phase choose up to one enemy as marked prey until turn end. When War Dogs attack it, choose Lethal Hits or Sustained Hits 1. Include at least three War Dogs; all gain Battleline, and choose three at muster to gain Character and Strategic Commander (eligible for Enhancements and Warlord).",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Vox-Howl (2 CP)",
+                    "id": "dccf-df51-3e4c-57e8",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Start of shooting or fight"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "War Dog Character"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Enemies within 6\" battle-shock test; friendly shocked War Dogs within 6\" test Ld to clear shock."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "Once per turn."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hungry For Combat (1 CP)",
+                    "id": "d195-d660-6da1-50de",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Start of fight"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "2+ War Dogs engaging same enemy"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Pick shared enemy; only attack it this phase, critical hits on natural 5+."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Animalistic Rage (1 CP)",
+                    "id": "e21b-dcda-f4de-53a1",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Enemy shooting or fight, on destruction"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "War Dog not yet activated to attack"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Before Deadly Demise, shoot or fight against killer only if eligible; then consolidate if applicable and resolve Demise."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Harrying Hounds (1 CP)",
+                    "id": "0594-0d02-87b1-5cf1",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Enemy movement after normal/advance/fallback"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "War Dog within 8\" of enemy"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Normal move up to 6\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Cunning Hunter (1 CP)",
+                    "id": "78f9-d7b9-307a-5f62",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Own movement after fallback"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "War Dog"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Can shoot and charge this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Encircling Pack (1 CP)",
+                    "id": "7763-1a8e-f6da-5b52",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "End of enemy fight"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Unengaged War Dog wholly within 12\" of edge"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Move to strategic reserves."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -13941,10 +14978,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Infernal Lance",
+                    "id": "b477-586f-66e3-5505",
+                    "hidden": false,
+                    "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Priority Assets, Purge the Foe."
+                  },
+                  {
                     "name": "Malefic Surge",
                     "id": "b671-ba7f-7668-9c08",
                     "description": "In your Command phase, one or more ^^**Chaos Knights^^** units from your army can make a Malefic Surge. Each one that does must first take a Leadership test; if that test is failed, that unit suffers D3 mortal wounds. Then, until the start of your next Command phase, that unit is Empowered. While a unit is Empowered, it can use one of the Malefic Surge abilities below. Once that unit has used a Malefic Surge ability, it is no longer Empowered.\n\n**Unholy Hunger:** When a model in this unit makes a Normal, Advance or Fall Back move, until the end of the phase, add 3\" to its Move characteristic.\n\n**Diabolic Power:** When this unit is selected to shoot or fight, select either the [Lethal Hits] or [Sustained Hits 1] ability. Until the end of the phase, weapons equipped by models in this unit have the selected ability.\n\n**Unnatural Fortitude:** When this unit is selected as the target of an attack, until the end of the phase, select one of the following:\n- Models in this unit have a 5+ invulnerable save\n- Models in this unit have the Feel No Pain 6+ ability.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Profane Symbiosis (1 CP)",
+                    "id": "615a-a638-e846-5fe9",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "End of any phase"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Non-Empowered Knight"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Make Malefic Surge."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "Same unit max once per battle round."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hellforged Construction (1 CP)",
+                    "id": "29a2-3353-d699-51e8",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Fight on enemy target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Targeted Knight"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Worsen incoming AP 1 until attacker finishes."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Corrupting Taint (1 CP)",
+                    "id": "1b6d-af3d-eb50-55a2",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Own command after Malefic Surge"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Knight character that surged"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Secure controlled objective in range until enemy control exceeds yours at phase end."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Diabolic Bulwark (1 CP)",
+                    "id": "3851-b5b4-5659-5ea7",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Enemy shooting on target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Targeted Knight"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "4+ invulnerable save for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Unleash Balefire (1 CP)",
+                    "id": "45c4-9e7b-800e-58a6",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Own shooting before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Knight"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "After shooting choose enemy hit to test battle-shock; on failure -2\" M and -2 charge until end of opponent's next turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Warp Vision (1 CP)",
+                    "id": "caef-67e5-3178-517b",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Own shooting before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Knight"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Ranged weapons Ignore Cover this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -14013,10 +15292,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Helhunt Lance",
+                    "id": "c0d4-3df6-bf12-58b6",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Disruption."
+                  },
+                  {
                     "name": "Masters of the Pack",
                     "id": "a9a1-45c1-9b4a-e8db",
-                    "description": "If a ^^**Titanic Chaos Knights^^** unit from your army has an Aura ability that affects friendly ^^**War Dog^^** units, while two or more friendly ^^**War Dog^^** models are within range of that ^^**Titanic Chaos Knights^^** unit’s Aura ability, that ^^**Titanic Chaos Knights^^** unit is affected by that Aura ability as well.",
+                    "description": "A Titanic Chaos Knights model benefits from its own War Dog aura while at least one friendly War Dog model is within that aura.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Flush The Quarry (1 CP)",
+                    "id": "2a51-192f-f7ae-560a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Start of own movement"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Titanic Knight plus up to 3 War Dogs within 9\""
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Chosen War Dogs gain Mobile."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Beasthide Manifestation (1 CP)",
+                    "id": "4d3a-dac9-a997-56b6",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Enemy shooting or fight, target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Targeted Knight"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Worsen incoming AP by 1 until attacker finishes."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Merciless Fusillade (1 CP)",
+                    "id": "435f-a95a-f4d9-5fbe",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Start of own shooting or fight"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Unactivated Titanic Knight and up to 2 War Dogs"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Pick common eligible enemy; attacks against it gain Sustained Hits 1 this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Contemptuous Volleys (1 CP)",
+                    "id": "1715-4c7c-bf10-544a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Own movement after fallback"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Knight unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "May shoot and charge after fallback this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Goaded Beast (1 CP)",
+                    "id": "fb76-a53a-a0f6-537b",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Enemy shooting, after enemy attacks"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Knight wounded by those attacks"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Surge move up to D6\"."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Feral Arrogance (1 CP)",
+                    "id": "a0aa-5598-c1fc-58b2",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Any phase on allocated MW"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Knight unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "FNP 5+ vs MW for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -14085,10 +15606,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Bastions of Tyranny",
+                    "id": "7afd-2f4b-ef3c-5a4b",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Priority Assets."
+                  },
+                  {
                     "name": "Annihilate the Unworthy",
                     "id": "eedb-a369-c603-9634",
-                    "description": "Friendly **KNIGHT TYRANT** units’ attacks that target a **battle-shocked** unit have +1 to the **hit roll**.",
+                    "description": "Knight Tyrant attacks gain +1 to hit against targets below Starting Strength.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Rune-Cursed Stronghold (1 CP)",
+                    "id": "477e-6492-3973-5a40",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Bastions of Tyranny Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Any phase, on mortal wound"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Knight Tyrant"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "FNP 5+ against mortal wounds."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Pitiless Focus (1 CP)",
+                    "id": "ff69-ab83-79e9-5d18",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Bastions of Tyranny Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Own movement, on fallback selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Knight Tyrant"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "May shoot despite fallback."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Intimidating Reminder (1 CP)",
+                    "id": "c49b-3ec7-4ab4-5c3d",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Bastions of Tyranny Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Own shooting after attacks"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "Knight Tyrant"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Pick enemy hit: suppressed (-1 hit) until next own command starts."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -14157,10 +15803,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Hunting Warpack",
+                    "id": "426e-d98a-25db-5658",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+                  },
+                  {
                     "name": "Scenting Fear",
                     "id": "c163-864f-9e86-7862",
-                    "description": "(Once per battle round, per army) In your Shooting phase, you can select one **visible** enemy unit within 12\" of a friendly **WAR DOG** unit. That enemy unit has +6\" **detection range**.\nThis detachment has the WAR DOGS tag and cannot be taken with another WAR DOGS detachment.",
+                    "description": "In your Shooting phase, a friendly War Dog can select a visible enemy within 24\". The scented unit has +3\" detection range.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Leash Of The Masters (1 CP)",
+                    "id": "dbca-27b1-757b-5ee9",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Hunting Warpack Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Own shooting after attacks"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "War Dog"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Shooting does not block starting an action."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Stalking Focus (1 CP)",
+                    "id": "08ed-e48a-d5c4-5ba0",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Hunting Warpack Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Enemy shooting when targeted"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "War Dog on objective"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "Incoming ranged AP worsens 1 until attacker finishes."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Insensate Bloodthirst  (1 CP)",
+                    "id": "d02d-ca0d-3bd3-58f3",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "1242-3044-1ca3-5f37",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "982e-ac2b-24ec-5fd9",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "c75f-0fa4-4aa8-5223",
+                        "$text": "Hunting Warpack Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "38b1-5bd6-a44d-5c36",
+                        "$text": "Fight when targeted"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "9664-d835-bc89-50ba",
+                        "$text": "War Dog"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "e97a-2729-6d77-5e8e",
+                        "$text": "FNP 5+."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "a965-2857-8fdf-551b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               }
@@ -14238,6 +16009,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Character",
+            "id": "2f52-ae84-b50c-58ed",
+            "hidden": false,
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           }
         ],
         "constraints": [
@@ -14331,6 +16109,16 @@
             "sortIndex": 1,
             "targetId": "e91b-3100-3431-e2f8",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Warlord",
+            "id": "ca14-3807-1fa7-5660",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "3bee-8c85-68f7-e54b",
+            "type": "selectionEntry"
           }
         ],
         "infoLinks": [
@@ -14359,7 +16147,7 @@
             "name": "Super-Heavy Walker",
             "id": "7536-4ece-da3f-ff96",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "d572-c31d-b475-5480",
             "type": "rule"
           },
           {
@@ -14375,6 +16163,13 @@
             "hidden": false,
             "targetId": "4e9b-b002-b008-6077",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "e8b8-9d28-7494-5bfc",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -14707,6 +16502,20 @@
                 "name": "Description",
                 "$text": "Each time this model makes an attack that targets a ^^**Vehicle^^**, improve the Strength and Damage characteristics of that attack by 1 (if that attack targets a ^^**Fortification^^**, improve the Strength and Damage characteristics of that attack by 2 instead).",
                 "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "A Class of Their Own",
+            "id": "7a18-c43d-3a66-5d57",
+            "hidden": false,
+            "typeName": "Abilities",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Enhancements are prohibited unless a rule specifically permits them."
               }
             ]
           }
@@ -15245,6 +17054,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Character",
+            "id": "aeab-88cb-6583-5ae1",
+            "hidden": false,
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           }
         ],
         "constraints": [
@@ -15338,6 +17154,16 @@
             "sortIndex": 1,
             "targetId": "e91b-3100-3431-e2f8",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Warlord",
+            "id": "d4b0-dfad-4d02-5ba1",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "3bee-8c85-68f7-e54b",
+            "type": "selectionEntry"
           }
         ],
         "infoLinks": [
@@ -15373,7 +17199,7 @@
             "name": "Super-Heavy Walker",
             "id": "a226-6784-bacd-ed18",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "d572-c31d-b475-5480",
             "type": "rule"
           },
           {
@@ -15382,6 +17208,13 @@
             "hidden": false,
             "targetId": "4e9b-b002-b008-6077",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "8752-6914-1c0a-5045",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -15716,6 +17549,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "A Class of Their Own",
+            "id": "e2c7-133e-9cd2-576e",
+            "hidden": false,
+            "typeName": "Abilities",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Enhancements are prohibited unless a rule specifically permits them."
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -15847,6 +17694,22 @@
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Blast",
+                    "id": "9197-3805-612e-541c",
+                    "hidden": false,
+                    "targetId": "6c1f-1cf7-ff25-c99e",
+                    "type": "rule"
+                  },
+                  {
+                    "name": "Twin-linked",
+                    "id": "b16e-25ee-b8fb-5d77",
+                    "hidden": false,
+                    "targetId": "cf93-ad4d-2f08-a79d",
+                    "type": "rule"
                   }
                 ]
               }
@@ -16505,7 +18368,14 @@
             "name": "Super-Heavy Walker",
             "id": "dc7b-e107-b327-4001",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "d572-c31d-b475-5480",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "3aaf-3aba-b51b-5ea4",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
             "type": "rule"
           }
         ],
@@ -17318,7 +19188,7 @@
             "name": "Super-Heavy Walker",
             "id": "a4a4-248c-a0c1-87d3",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "d572-c31d-b475-5480",
             "type": "rule"
           },
           {
@@ -17334,6 +19204,13 @@
             "hidden": false,
             "targetId": "4e9b-b002-b008-6077",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "7f90-4b43-2969-52a8",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -17729,6 +19606,13 @@
                     "hidden": false,
                     "targetId": "cf93-ad4d-2f08-a79d",
                     "type": "rule"
+                  },
+                  {
+                    "name": "Ignores Cover",
+                    "id": "c108-1ba8-74d9-5793",
+                    "hidden": false,
+                    "targetId": "4640-43e7-30b-215a",
+                    "type": "rule"
                   }
                 ],
                 "profiles": [
@@ -17771,7 +19655,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Twin-linked",
+                        "$text": "Twin-Linked, Ignores Cover",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -17866,7 +19750,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -17909,7 +19793,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "12",
+                        "$text": "15",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -18040,6 +19924,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "4462-be90-ddf7-c404"
+          },
+          {
+            "name": "Chaos",
+            "id": "0087-732a-f51a-5c08",
+            "hidden": false,
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           }
         ],
         "constraints": [
@@ -18188,7 +20079,7 @@
             "name": "Super-Heavy Walker",
             "id": "a431-ff8-a3f-a1a5",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "d572-c31d-b475-5480",
             "type": "rule"
           },
           {
@@ -18197,6 +20088,13 @@
             "hidden": false,
             "targetId": "4e9b-b002-b008-6077",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "474d-95bb-20c6-5025",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -18594,13 +20492,6 @@
                 ],
                 "infoLinks": [
                   {
-                    "name": "Ignores Cover",
-                    "id": "12bd-65ea-e9da-e23b",
-                    "hidden": false,
-                    "targetId": "4640-43e7-30b-215a",
-                    "type": "rule"
-                  },
-                  {
                     "name": "Torrent",
                     "id": "5e65-6320-5c66-c3bf",
                     "hidden": false,
@@ -18623,7 +20514,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "2D6",
+                        "$text": "D6+6",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
@@ -18633,12 +20524,12 @@
                       },
                       {
                         "name": "S",
-                        "$text": "8",
+                        "$text": "10",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
                         "name": "AP",
-                        "$text": "-1",
+                        "$text": "-2",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
@@ -18648,7 +20539,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Ignores Cover, Torrent",
+                        "$text": "Torrent",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -18743,7 +20634,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -18786,7 +20677,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "12",
+                        "$text": "15",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -19219,7 +21110,14 @@
             "name": "Super-Heavy Walker",
             "id": "8fb2-c7cc-fd8-f9ea",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "d572-c31d-b475-5480",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "5a92-2722-ecb5-5595",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
             "type": "rule"
           }
         ],
@@ -20269,7 +22167,7 @@
             "name": "Super-Heavy Walker",
             "id": "c204-d4e2-a47e-ed16",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "d572-c31d-b475-5480",
             "type": "rule"
           },
           {
@@ -20278,6 +22176,13 @@
             "hidden": false,
             "targetId": "73ac-6b3a-8480-d08a",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "b81b-8abc-57d9-5386",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -21484,7 +23389,14 @@
             "name": "Super-Heavy Walker",
             "id": "5b52-a7e7-e494-ce42",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "d572-c31d-b475-5480",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "6da1-fa50-7bf9-5b2f",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
             "type": "rule"
           }
         ],
@@ -22672,6 +24584,30 @@
             "hidden": false,
             "targetId": "4e9b-b002-b008-6077",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "7cc1-ac1d-0cf3-5192",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "9cfd-1c32-585f-7d5c",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -23035,7 +24971,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "You can target this unit with the Heroic Intervention Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
+                "$text": "Heroic Intervention can target this unit even if already used this phase. This use costs 1 CP less and does not prevent other units from using it that phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -23982,7 +25918,7 @@
             "name": "Super-Heavy Walker",
             "id": "d8a4-595d-9e4d-de38",
             "hidden": false,
-            "targetId": "5e13-1624-d280-418d",
+            "targetId": "d572-c31d-b475-5480",
             "type": "rule"
           },
           {
@@ -24019,6 +25955,13 @@
             "hidden": false,
             "targetId": "4e9b-b002-b008-6077",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "af0e-cf32-0059-5b56",
+            "hidden": false,
+            "targetId": "090b-0124-e03f-5fee",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -24416,13 +26359,6 @@
                 ],
                 "infoLinks": [
                   {
-                    "name": "Ignores Cover",
-                    "id": "9822-22a1-dbf9-af72",
-                    "hidden": false,
-                    "targetId": "4640-43e7-30b-215a",
-                    "type": "rule"
-                  },
-                  {
                     "name": "Torrent",
                     "id": "5052-6ce8-bf4b-c7aa",
                     "hidden": false,
@@ -24460,7 +26396,7 @@
                       },
                       {
                         "name": "AP",
-                        "$text": "-1",
+                        "$text": "-2",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
@@ -24470,7 +26406,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Ignores Cover, Torrent",
+                        "$text": "Torrent",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -24574,7 +26510,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -24628,7 +26564,7 @@
                       },
                       {
                         "name": "S",
-                        "$text": "9",
+                        "$text": "10",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
                       {
@@ -24736,7 +26672,7 @@
                     "characteristics": [
                       {
                         "name": "Range",
-                        "$text": "36\"",
+                        "$text": "18\"",
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
@@ -24751,7 +26687,7 @@
                       },
                       {
                         "name": "S",
-                        "$text": "8",
+                        "$text": "10",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
@@ -24852,7 +26788,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 30
+                "value": 20
               },
               {
                 "name": "Crusade Points",
@@ -24949,7 +26885,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time you roll dice to randomly select which Dread abilities are active for your army, if the bearer is on the battlefield, you can re-roll one or both results rolled.",
+                    "$text": "Enemy units within 9\" of the bearer have their Leadership characteristic worsened by 1.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -25516,7 +27452,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 35
+                "value": 25
               },
               {
                 "name": "Crusade Points",
@@ -25934,7 +27870,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 30
               },
               {
                 "name": "Crusade Points",
@@ -26464,7 +28400,7 @@
             ]
           },
           {
-            "name": "Panoply of the Cursed Knights",
+            "name": "Panoply of the Cursed Knight",
             "id": "fb26-6d89-aa65-fb7e",
             "comment": "Houndpack Lance",
             "hidden": false,
@@ -26592,7 +28528,7 @@
             ],
             "profiles": [
               {
-                "name": "Panoply of the Cursed Knights",
+                "name": "Panoply of the Cursed Knight",
                 "id": "fa94-a50a-bf65-10c7",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -26673,7 +28609,7 @@
                 "name": "Super-Heavy Walker",
                 "id": "e695-a14c-5a20-5840",
                 "hidden": false,
-                "targetId": "5e13-1624-d280-418d",
+                "targetId": "d572-c31d-b475-5480",
                 "type": "rule"
               }
             ],
@@ -26917,7 +28853,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 35
+                "value": 25
               },
               {
                 "name": "Crusade Points",
@@ -28073,7 +30009,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of your Command phase, select one Dread ability to be active for the bearer until the start of your next Command phase, in addition to the Dread abilities active for your army.",
+                    "$text": "Aura: Friendly WAR DOG units within 9\" of the bearer can re-roll wound rolls of 1 for their attacks.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -32712,6 +34648,38 @@
                 ]
               }
             ]
+          }
+        ]
+      }
+    ],
+    "profileTypes": [
+      {
+        "name": "Stratagems",
+        "id": "1242-3044-1ca3-5f37",
+        "characteristicTypes": [
+          {
+            "name": "CP",
+            "id": "982e-ac2b-24ec-5fd9"
+          },
+          {
+            "name": "Type",
+            "id": "c75f-0fa4-4aa8-5223"
+          },
+          {
+            "name": "When",
+            "id": "38b1-5bd6-a44d-5c36"
+          },
+          {
+            "name": "Target",
+            "id": "9664-d835-bc89-50ba"
+          },
+          {
+            "name": "Effect",
+            "id": "e97a-2729-6d77-5e8e"
+          },
+          {
+            "name": "Restrictions / FAQ",
+            "id": "a965-2857-8fdf-551b"
           }
         ]
       }

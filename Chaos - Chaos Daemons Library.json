@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 23,
+    "revision": 24,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1623,6 +1623,36 @@
             "id": "2836-de36-3046-b7ea"
           }
         ]
+      },
+      {
+        "name": "Stratagems",
+        "id": "ef71-cbfa-7e50-5eb0",
+        "characteristicTypes": [
+          {
+            "name": "CP",
+            "id": "4816-4f0b-4620-58b5"
+          },
+          {
+            "name": "Type",
+            "id": "4aa6-1dec-7a5d-5cde"
+          },
+          {
+            "name": "When",
+            "id": "b5c2-3beb-38e1-554f"
+          },
+          {
+            "name": "Target",
+            "id": "968f-3330-02a0-560b"
+          },
+          {
+            "name": "Effect",
+            "id": "a241-c38f-c936-5a2b"
+          },
+          {
+            "name": "Restrictions / FAQ",
+            "id": "4957-c58c-9c77-5f6b"
+          }
+        ]
       }
     ],
     "publications": [
@@ -1969,7 +1999,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": " This unit has **Stealth**. Each time a melee attack targets this unit, subtract 1 from the Hit roll.",
+            "$text": "In enemy shooting, friendly Shadow Legion Tzeentch units more than 12\" away from a selected enemy shooter gain Stealth through its attacks. Incoming melee attacks suffer -1 to hit.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ],
@@ -2035,7 +2065,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Enemy units cannot use the Fire Overwatch Stratagem to shoot at this unit.",
+            "$text": "Enemy units cannot use snap shooting attacks against this unit.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ],
@@ -2112,7 +2142,7 @@
       {
         "name": "The Shadow of Chaos",
         "id": "a312-a2f1-e1c0-30ed",
-        "description": "If your Army Faction is LEGIONES DAEMONICA, certain areas of the battlefield are considered to be within your army’s Shadow of Chaos, as follows: \n■ Your deployment zone is always within your army’s Shadow of Chaos.\n■ At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Shadow of Chaos.\n■ At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Shadow of Chaos.\n\nDAEMONIC MANIFESTATION\nWhile a friendly LEGIONES DAEMONICA unit is within your army’s Shadow of Chaos, each time that unit makes a battle-shock roll, that unit has +1 to that battle-shock roll and, if that roll is successful, one model in that unit heals D3 wounds (if that unit is a BATTLELINE unit and that roll is successful, up to D3 destroyed models (excluding CHARACTER models) can be returned to that unit instead).\n\nDAEMONIC TERROR\nWhile an enemy unit is within your army’s Shadow of Chaos and/or it is within 6\" of one or more BLOODTHIRSTER, GREAT UNCLEAN ONE, KAIROS FATEWEAVER, KEEPER OF SECRETS, LORD OF CHANGE, ROTIGUS, SHALAXI HELBANE or SKARBRAND units from your army, each time that unit takes a Battle-shock test, subtract 1 from that test and, if that test is failed, that enemy unit suffers D3 mortal wounds.",
+        "description": "If your Army Faction is LEGIONES DAEMONICA, certain areas of the battlefield are considered to be within your army’s Shadow of Chaos, as follows: \n■ Your deployment zone is always within your army’s Shadow of Chaos.\n■ At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Shadow of Chaos.\n■ At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Shadow of Chaos.\n\nDAEMONIC MANIFESTATION\nWhile a friendly LEGIONES DAEMONICA unit is within your army’s Shadow of Chaos, each time that unit makes a battle-shock roll, that unit has +1 to that battle-shock roll and, if that roll is successful, one model in that unit heals D3 wounds (if that unit is a BATTLELINE unit and that roll is successful, up to D3 destroyed models (excluding CHARACTER models) can be returned to that unit instead).\n\nDAEMONIC TERROR\nWhile an enemy unit is within your army’s Shadow of Chaos and/or it is within 6\" of one or more BLOODTHIRSTER, GREAT UNCLEAN ONE, KAIROS FATEWEAVER, KEEPER OF SECRETS, LORD OF CHANGE, ROTIGUS, SHALAXI HELBANE or SKARBRAND units from your army, each time that unit takes a Battle-shock test, subtract 1 from that test and, if that test is failed, that enemy unit suffers D3 mortal wounds.\n\nFAQ: A neutral or enemy zone with no objectives is not automatically in the Shadow. Allied Daemons taken through Daemonic Pact do not benefit from Shadow of Chaos.",
         "hidden": false,
         "page": 1,
         "publicationId": "e3ec-7a32-ae62-8727",
@@ -2170,6 +2200,29 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "3ac8-601a-3aaf-50f4",
+        "hidden": false,
+        "description": "At the beginning of each battle round, gain 1 CP if a model with this ability is your WARLORD.",
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "d265-877b-e03d-30ca",
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
               }
             ]
           }
@@ -2392,6 +2445,250 @@
                     "targetId": "877e-cc0c-8a1d-be46",
                     "type": "rule"
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Force Disposition — Daemonic Incursion",
+                    "id": "3d0f-5415-f44e-59a8",
+                    "hidden": false,
+                    "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Take and Hold, Disruption."
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Draught Of Terror (1 CP)",
+                    "id": "3d94-691d-c702-5e5a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own shooting or fight, before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Daemon unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "AP improves by 1; reroll wounds versus battle-shocked units for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "The Realm Of Chaos (1 CP)",
+                    "id": "ba91-1f74-687b-5fc7",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "End of enemy turn"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Two daemon units in Shadow, or one outside; not engaged"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Put targets into strategic reserves; mandatory ingress in next own movement, including turn 1."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Daemonic Invulnerability (1 CP)",
+                    "id": "5215-af5a-9a2b-590f",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Enemy shooting, after selecting targets"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Targeted daemon unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Reroll invulnerable saves of 1 for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Corrupt Realspace (1 CP)",
+                    "id": "6a45-c23c-4fab-5c19",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Start of either command phase"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Daemons on controlled objective"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Corrupt objective: control persists until enemy controls at start/end of turn; while controlled, extend Shadow 6\" around marker."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Denizens Of The Warp (1 CP)",
+                    "id": "b269-257e-a91b-599b",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own movement"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Daemons arriving by Deep Strike"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Deploy >6\" horizontally from enemies."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Warp Surge (1 CP)",
+                    "id": "e686-0bea-1cf9-5bb2",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own charge"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Daemons within Shadow"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Can charge after advancing."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  }
                 ]
               },
               {
@@ -2459,10 +2756,258 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Legion of Excess",
+                    "id": "9fac-0b0a-a8bf-5b5a",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Priority Assets."
+                  },
+                  {
                     "name": "Beguiling Aura",
                     "id": "39be-93e1-e33d-c052",
                     "description": "LEGIONES DAEMONICA SLAANESH units from your army are eligible to declare a charge in a turn in which they Fell Back.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Seductive Gambit",
+                    "id": "2fab-43fc-6d1b-5ee0",
+                    "hidden": false,
+                    "description": "After charging, a Slaanesh daemon unit may trade Fights First for full hit rerolls and rerolls of wound rolls of 1 until turn end."
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Archagonists (2 CP)",
+                    "id": "b7e8-acc5-7230-5e0e",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Fight before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "One Slaanesh daemon monster or up to two Slaanesh non-monster daemon units"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "+1 wound rolls for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Cavalcade Of Blades (1 CP)",
+                    "id": "47ef-61e7-49ef-5ed8",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own charge after move"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Slaanesh daemon unit that charged"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Choose engaged enemy; 1D6 per engaged model (6D6 for monster); 1 MW for every 4+."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Overwhelming Excess (1 CP)",
+                    "id": "5b31-3217-2a71-58b9",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Enemy shooting or fight, on target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Targeted Slaanesh daemon unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "-1 to hit against it for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Rapturous Agony (1 CP)",
+                    "id": "4bae-93cd-f922-5de7",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Enemy shooting or fight, on targeting"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Slaanesh daemon non-monster/non-vehicle"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "When S exceeds T, incoming attacks have -1 wound."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Sensory Excruciation (1 CP)",
+                    "id": "1c19-5ebe-9aa6-5dac",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own command"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Slaanesh daemon monster on battlefield"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Every friendly and enemy unit in Shadow tests battle-shock, -1 if below half strength."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Phantasmal Longing (1 CP)",
+                    "id": "9b45-dd36-7a6e-5137",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own movement or charge"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Slaanesh daemon unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Move through terrain this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -2531,10 +3076,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Scintillating Legion",
+                    "id": "83d1-7d94-b743-54d5",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Priority Assets."
+                  },
+                  {
                     "name": "Fates in Flux",
                     "id": "80bc-eca8-f505-af8f",
                     "description": "You start the battle with three Flux tokens (we recommend using a dice to track how many Flux tokens you have). You can spend one Flux token just after an Advance roll, Hit roll, Wound roll, Damage roll, saving throw or Hazardous test is made for a LEGIONES DAEMONICA TZEENTCH model or LEGIONES DAEMONICA TZEENTCH unit from your army to re‑roll the result of that roll, throw or test. Flux tokens can also be spent to enhance the effect of some Stratagems. Each time you spend a Flux token, reduce the number of Flux tokens you have by one and your opponent gains one Flux token. \n\n\n Whenever your opponent has one or more Flux tokens, they can spend one Flux token after an Advance roll, Hit roll, Wound roll or saving throw is made for a model or unit from their army, to re‑roll the result of that roll or throw. If they do, they reduce the number of Flux tokens they have by one and you gain one Flux token. This is ignored if your opponent has the Fates in Flux Detachment rule. \n\n\nIn your Command phase, if your opponent has one or more Flux tokens, you gain one Flux token. \n\n\n**Designer’s Note**: *When using fast dice rolling, this rule can be used to spend any number of Flux tokens (up to the amount you have), to re‑roll a number of dice up to the amount spent, after rolling multiple rolls or saving throws at once.*",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Pyrogenesis (1 CP)",
+                    "id": "5777-ffc0-19f7-5801",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own shooting or fight before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Tzeentch daemon unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Weapons S +2; spend 1 Flux instead for S +3 and AP improved 1, for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ficklefire (1 CP)",
+                    "id": "7fe0-cdae-e4e3-5e37",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own shooting"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Engaged Tzeentch daemon unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Ignore engagement for ranged targeting/resolution; whenever an engaged enemy model dies, on 5+ your unit takes 1 MW after attacker resolves attacks."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Delirium Unmade (1 CP)",
+                    "id": "8d5c-8c55-ab10-5486",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "End of enemy fight"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Unengaged Tzeentch daemon; spend 1 Flux for up to two (even engaged)"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Put chosen units into strategic reserves."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Flickering Reality (1 CP)",
+                    "id": "5b68-4f78-0e15-5892",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Fight on enemy target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Targeted Tzeentch daemon unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Roll D6; may spend Flux for reroll. For phase, enemy unmodified hits matching result fail, even critical hits."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Impossible Eclipse (1 CP)",
+                    "id": "0a4a-17bd-26f8-524a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Any phase"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Tzeentch daemon monster on battlefield"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Choose no man's land or enemy deployment; spend 1 Flux to choose both; areas are Shadow for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Fateborne Nightmares (1 CP)",
+                    "id": "3276-2af6-77ed-57ed",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own movement or charge"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Tzeentch daemon unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Move through terrain this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -2603,6 +3390,12 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Blood Legion",
+                    "id": "746b-0d67-2832-5c44",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+                  },
+                  {
                     "name": "Murdercall",
                     "id": "a060-8e3c-1962-c159",
                     "description": "In your opponent’s movement phase, each time an enemy unit (excluding **^^Aircraft^^**) ends a move within 8\" of one or more **^^Legiones Daemonica Khorne^^** units from your army, one of those ^^**Legiones Daemonica Khorne**^^ units can make a surge move of up to D6\".",
@@ -2613,6 +3406,242 @@
                     "id": "0a0b-2c0a-fc4a-757d",
                     "description": "At the end of a phase in which a **^^Legiones Daemonica Khorne**^^ unit from your army destroyed an enemy unit that was within range of an objective marker at the start of the phase, if your unit has a higher Level of Control over that objective marker, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Sheathed In Brass (1 CP)",
+                    "id": "ee9f-4401-d1f2-550f",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Enemy shooting, after target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Targeted Khorne daemon unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Sv becomes 3+ for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Gore‑Hungry Onslaught (1 CP)",
+                    "id": "2a06-60ce-2878-5568",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own movement or charge"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Khorne daemons"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Move through terrain this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wrath Undeniable (1 CP)",
+                    "id": "f4f8-1fd2-1858-550c",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Fight, after enemy selects targets"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Targeted Khorne daemon unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Unfought model slain by melee: on 4+ it fights after the attacker, then is removed."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Fools’ Flight (2 CP)",
+                    "id": "42d2-ea4f-cf48-5bba",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Enemy movement, after fallback"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Unengaged Khorne daemons within 6\""
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Charge; only enemy units which fell back this phase and are within charge distance may be targeted."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Blood Begets Skulls (1 CP)",
+                    "id": "0ab1-c8ab-8ec0-572a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own charge, before declaring"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Khorne daemon unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "May charge despite advancing this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Skulls Beget Blood (1 CP)",
+                    "id": "3d8a-4046-1990-58b2",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own shooting"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Unengaged Khorne daemon infantry/mounted, not fallen back"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Pick visible, unengaged enemy within 8\"; roll 6D6, 1 MW per 4+."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -2681,10 +3710,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Plague Legion",
+                    "id": "1d0e-f13a-548b-5d44",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Take and Hold."
+                  },
+                  {
                     "name": "Melancholic Miasma",
                     "id": "5d0f-7c63-fb1e-c882",
                     "description": "While an enemy unit is within 9\" of one or more LEGIONES DAEMONICA NURGLE units from your army, that enemy unit is within your army’s Shadow of Chaos. In each player’s Command phase, select one enemy unit within your army’s Shadow of Chaos. That unit must take a Battle‑shock test.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Seeping Virulence (1 CP)",
+                    "id": "906e-284f-c73d-5825",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Fight before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Nurgle daemon unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Critical hits on natural 5+ this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Murkshadows (1 CP)",
+                    "id": "9b5e-17aa-296a-5bfa",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own movement"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Nurgle daemon infantry"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Normal moves gain 5\" this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Fever Visions (1 CP)",
+                    "id": "a3f4-fa5a-46ba-5080",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own shooting or fight before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Nurgle daemon unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "+1 hit for phase; after attacks, one enemy hit must test battle-shock."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Foetid Resurgence (2 CP)",
+                    "id": "2f64-b120-ae6f-5c30",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own command"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Nurgle daemon unit on battlefield"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Revive 1 non-character model; D3 for Battleline instead; a monster heals D3+1 wounds instead."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Plague Of Woes (1 CP)",
+                    "id": "b9bd-56fc-4893-52b5",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Enemy command before Melancholic Miasma targets chosen"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Nurgle daemon unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "After Miasma triggers a test, pick another enemy within 9\" of your unit to test battle-shock."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Rot And Renewal (1 CP)",
+                    "id": "1ee9-e21e-7568-537c",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own movement or charge"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Nurgle daemon unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Move through terrain this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -2753,10 +4024,258 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Shadow Legion",
+                    "id": "9c60-270a-a625-5bee",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+                  },
+                  {
                     "name": "First Prince of Chaos",
                     "id": "78ed-576b-c0bf-0182",
                     "description": "Abilities for this Detachment are linked to the relevant units.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Thralls of the First Prince",
+                    "id": "eed5-2778-25ef-5797",
+                    "hidden": false,
+                    "description": "No Daemon Princes or Epic Heroes other than Be’lakor. Eligible Heretic Astartes (Chaos Lords, Terminators, Chosen, Damned, Dark Apostle, Havocs, Legionaries, Master of Possession, Possessed, Raptors, Sorcerers, Warp Talons) may be included up to 500/1000/1500 points at Incursion/Strike Force/Onslaught. Be’lakor and these Astartes gain Shadow Legion and Undivided; daemons gain Shadow Legion."
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Shade Path (2 CP)",
+                    "id": "35c4-cb36-fa96-5c73",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Start of enemy charge"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Shadow Legion unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Choose visible enemy within 12\"; -1 charge; if your unit Nurgle, enemy also tests battle-shock."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Encroaching Darkness (1 CP)",
+                    "id": "fe45-13b3-156a-5627",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own shooting"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Up to one Shadow Legion Heretic Astartes and one Shadow Legion daemon, arrived from reserves this turn"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Weapons gain Ignores Cover for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Death Denied (1 CP)",
+                    "id": "a044-157d-f445-53b6",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own command"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Shadow Legion unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Heal up to 3 wounds; Tzeentch also revives one non-character model at full wounds."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Spiteful Demise (1 CP)",
+                    "id": "0730-a864-2351-5047",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "On destruction, before removal/Deadly Demise"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Destroyed Shadow Legion unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "D6 per enemy engaged with last model (+2 if Slaanesh); 4-5: D3 MW; 6+: 3 MW."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Binding Shadow (1 CP)",
+                    "id": "55a5-bbcb-6ea4-5b17",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "End of enemy fight"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Up to one Shadow Legion Astartes and one daemon, unengaged"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Place chosen units into strategic reserves."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Channelled Wrath (1 CP)",
+                    "id": "fa4b-583a-0f0b-5b9e",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Fight before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Shadow Legion unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Melee gains Lance; Khorne also improves AP by 1 for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -2825,10 +4344,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Cavalcade of Chaos",
+                    "id": "55fe-6cad-117a-58b1",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Disruption."
+                  },
+                  {
                     "name": "Unholy Avalanche",
                     "id": "6409-f3cf-512e-0c87",
                     "description": "If a friendly **LEGIONES DAEMONICA MOUNTED** unit made a **fall‑back move** this turn, that move does not prevent that unit from being **eligible to shoot/eligible to declare a charge**.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Inescapable Manifestations (1 CP)",
+                    "id": "8f09-89da-7b99-5baa",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Cavalcade of Chaos Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Enemy movement, on fallback selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Mounted daemons engaging that enemy"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Enemy must use Desperate Escape; -1 hazard rolls if battle-shocked."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "From Beyond The Veil (2 CP)",
+                    "id": "3407-b5c3-d1dd-5fa1",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Cavalcade of Chaos Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "End of movement (either turn, from battle start)"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Mounted daemons in strategic reserves"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Make an ingress move."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Warp-Riders (1 CP)",
+                    "id": "4ca5-98e1-305a-5406",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Cavalcade of Chaos Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own movement, on selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Mounted daemons"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Gain Mobile."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -2918,10 +4562,174 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Lords of the Warp",
+                    "id": "fe64-efc2-810a-5f3d",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Take and Hold."
+                  },
+                  {
                     "name": "Loci of Power",
                     "id": "19c7-2501-d1b4-4451",
                     "description": "Friendly LEGIONES DAEMONICA CHARACTER models (excluding MONSTER models) have +1 Ld and OC.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Carnival Of Excess (1 CP)",
+                    "id": "54ab-0015-228a-56e9",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Lords of the Warp Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Fight after an enemy fought"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Unfought non-monster Slaanesh daemon character unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Fights First; must be your next activation."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Call To Murder (1 CP)",
+                    "id": "fe1e-a75e-348a-50d0",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Lords of the Warp Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Fight on activation after charge"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Non-monster Khorne daemon character unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Melee A +1."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Bilious Blessing (1 CP)",
+                    "id": "eb6b-20a1-aa1d-5d08",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Lords of the Warp Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Start of own shooting"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Non-monster Nurgle daemon character unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Visible enemy within 8\": roll 7D6, 1 MW each 4+."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Skirling Magicks (1 CP)",
+                    "id": "ee0f-29e1-dd76-54f9",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Lords of the Warp Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own shooting on activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Non-monster Tzeentch daemon character unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Ranged attacks gain Lethal Hits."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -2990,10 +4798,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Warptide",
+                    "id": "c89e-9507-e7d3-55de",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+                  },
+                  {
                     "name": "Shudderblink",
                     "id": "1e7e-379f-1b7e-df7d",
                     "description": "When a friendly **LEGIONES DAEMONICA BATTLELINE** unit is selected to make an **advance move**: \n- That unit’s ranged attacks have **[ASSAULT]** until the end of the turn. \n- That move does not prevent that unit from being **eligible to declare a charge**.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Soulseeing (1 CP)",
+                    "id": "b36e-e0ef-5276-527b",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Warptide Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Start of own shooting"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Daemon Battleline"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Visible enemy within 12\" gets +6\" detection range."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Incorporeal Entities (1 CP)",
+                    "id": "d6b8-7a7c-1297-517d",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Warptide Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Enemy shooting when targeted"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Daemon Battleline"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Incoming ranged S>T attacks suffer -1 wound."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Daemonic Infestation (1 CP)",
+                    "id": "6da6-3402-a54b-5826",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "ef71-cbfa-7e50-5eb0",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "4816-4f0b-4620-58b5",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "4aa6-1dec-7a5d-5cde",
+                        "$text": "Warptide Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "b5c2-3beb-38e1-554f",
+                        "$text": "Own command"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "968f-3330-02a0-560b",
+                        "$text": "Daemon Battleline except Pink Horrors"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "a241-c38f-c936-5a2b",
+                        "$text": "Heal 3 wounds."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "4957-c58c-9c77-5f6b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               }
@@ -3239,6 +5172,13 @@
             "hidden": false,
             "targetId": "9d61-cb44-2518-f584",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "850c-5878-5cf3-52d6",
+            "hidden": false,
+            "targetId": "3ac8-601a-3aaf-50f4",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -3768,7 +5708,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 320
+            "value": 310
           },
           {
             "name": "Crusade Points",
@@ -3893,6 +5833,13 @@
             "hidden": false,
             "targetId": "b864-9b7d-e224-f6be",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "ad38-58f5-06be-5490",
+            "hidden": false,
+            "targetId": "3ac8-601a-3aaf-50f4",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -5627,7 +7574,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 55
           }
         ],
         "entryLinks": [
@@ -8441,7 +10388,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -12188,6 +14135,13 @@
             "hidden": false,
             "targetId": "d4db-ebd5-8c2f-3616",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "3b94-5e8b-d265-5d33",
+            "hidden": false,
+            "targetId": "3ac8-601a-3aaf-50f4",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -15479,7 +17433,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 190
           },
           {
             "name": "Crusade Points",
@@ -15970,7 +17924,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this model, models in that unit have the Stealth ability.",
+                "$text": "Friendly LEGIONES DAEMONICA units within 6\" of this unit are shrouded. A shrouded unit gains Stealth against an enemy unit selected to shoot from more than 12\" away, until that enemy finishes shooting.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -16743,7 +18697,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 190
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -17991,7 +19945,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 305
+            "value": 285
           },
           {
             "name": "Crusade Points",
@@ -18089,6 +20043,13 @@
             "hidden": false,
             "targetId": "7213-ada6-8b04-e001",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "8b29-eb7f-3e8d-5176",
+            "hidden": false,
+            "targetId": "3ac8-601a-3aaf-50f4",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -18196,7 +20157,7 @@
             ]
           },
           {
-            "name": "One Head Looks Forward",
+            "name": "Tactical Leader",
             "id": "7b59-bde5-96c3-d746",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -18204,7 +20165,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your Command phase, if this model is on the battlefield, take a Leadership test for this model; if that test is passed, you gain 1CP.",
+                "$text": "Once per battle round per army, using a Core Stratagem targeting this unit costs 1 CP less.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -18659,7 +20620,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 320
+            "value": 310
           },
           {
             "name": "Crusade Points",
@@ -18809,6 +20770,13 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "38ab-e0b7-8422-5f55",
+            "hidden": false,
+            "targetId": "3ac8-601a-3aaf-50f4",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -19886,7 +21854,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -23419,7 +25387,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 115
           }
         ],
         "entryLinks": [
@@ -27924,7 +29892,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           }
         ],
         "entryLinks": [
@@ -28835,7 +30803,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 280
+            "value": 270
           },
           {
             "name": "Crusade Points",
@@ -28947,6 +30915,13 @@
                 "value": "6+"
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "3f1c-0890-5c67-520b",
+            "hidden": false,
+            "targetId": "3ac8-601a-3aaf-50f4",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -29487,7 +31462,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 265
+            "value": 255
           },
           {
             "name": "Crusade Points",
@@ -29626,6 +31601,13 @@
                 "value": "6+"
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "88b8-f179-62b3-5cd3",
+            "hidden": false,
+            "targetId": "3ac8-601a-3aaf-50f4",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -34195,7 +36177,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -34582,7 +36564,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "If you control an objective marker at the end of your Command phase and this unit is within range of that objective marker, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.",
+                "$text": "At the end of your Command phase, an objective you control within range of this unit remains yours until an opponent exceeds your Level of Control over it at the end of a phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -35033,7 +37015,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 45
+            "value": 40
           },
           {
             "name": "Crusade Points",
@@ -36470,7 +38452,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           }
         ],
         "entryLinks": [
@@ -36762,7 +38744,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 220,
+            "value": 200,
             "conditions": [
               {
                 "childId": "model",
@@ -38080,6 +40062,13 @@
             "hidden": false,
             "targetId": "25c8-c84a-4f3d-7b60",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "12ae-89c2-7080-5131",
+            "hidden": false,
+            "targetId": "3ac8-601a-3aaf-50f4",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -38951,6 +40940,13 @@
             "hidden": false,
             "targetId": "1d4c-b5d1-2e67-43f6",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "3557-201c-eef5-5820",
+            "hidden": false,
+            "targetId": "3ac8-601a-3aaf-50f4",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -41037,7 +43033,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -42277,7 +44273,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -45000,7 +46996,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -46147,7 +48143,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 190,
+            "value": 180,
             "conditions": [
               {
                 "childId": "model",

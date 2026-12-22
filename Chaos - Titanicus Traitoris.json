@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -229,6 +229,12 @@
         "id": "c639-12bb-21e1-201b",
         "description": "When mustering your army, if your Army Faction is **^^Titanicus Traitoris^^**, ignore the Select Detachment Rules step. In the Select Warlord step, select one **^^Titanicus Traitoris^^** model from your army to be your **^^Warlord^^**, even though that model does not have the **^^Character^^** keyword. Your army has the Take and Hold force disposition.",
         "hidden": false
+      },
+      {
+        "name": "Titanic Support",
+        "id": "dd65-f725-fa42-5b7d",
+        "hidden": false,
+        "description": "An all-CHAOS army may include one TITANICUS TRAITORIS model, even if the selected Army Faction is different."
       }
     ],
     "sharedSelectionEntries": [

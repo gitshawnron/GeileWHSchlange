@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 17,
+    "revision": 18,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -6994,6 +6994,36 @@
             "id": "d650-cfd1-3e18-1a8d"
           }
         ]
+      },
+      {
+        "name": "Stratagems",
+        "id": "738b-c16e-abb6-5d7c",
+        "characteristicTypes": [
+          {
+            "name": "CP",
+            "id": "a5de-7918-cad9-5a9d"
+          },
+          {
+            "name": "Type",
+            "id": "d490-d808-a697-5492"
+          },
+          {
+            "name": "When",
+            "id": "4bb4-697b-3c7c-5972"
+          },
+          {
+            "name": "Target",
+            "id": "37e4-fcec-ae0d-5a85"
+          },
+          {
+            "name": "Effect",
+            "id": "9279-dc73-fdf8-5783"
+          },
+          {
+            "name": "Restrictions / FAQ",
+            "id": "8c9b-567f-1b04-596b"
+          }
+        ]
       }
     ],
     "publications": [
@@ -7055,7 +7085,7 @@
               },
               {
                 "name": "Effect",
-                "$text": "Select one enemy unit within 24\" of and visible to the manifesting model. Until the end of the phase, each time a ^^**Thousand Sons^^** or ^^**Scintillating Legion^^** model from your army makes an attack that targets that unit, re-roll a Hit roll of 1. If the Psychic test result for this Ritual was 10+, you can re-roll the Hit roll instead.",
+                "$text": "Select one enemy unit within 24\" of and visible to the manifesting model. Until the end of the phase, each time a ^^**Thousand Sons^^** or ^^**Scintillating Legions^^** model from your army makes an attack that targets that unit, re-roll a Hit roll of 1. If the Psychic test result for this Ritual was 10+, you can re-roll the Hit roll instead.",
                 "typeId": "4e3c-58dd-9e6e-e1f4"
               }
             ]
@@ -7074,7 +7104,7 @@
               },
               {
                 "name": "Effect",
-                "$text": "Select one friendly ^^**Thousand Sons^^** or ^^**Scintillating Legions^^** unit that is not within Engagement Range of one or more enemy units and is within 24\" of and visible to the manifesting model. That unit can make a Normal move of up to D6\". If the Psychic test result for this Ritual was 10+, that model can make a Normal move of up to 6\" instead. In either case, until the end of the turn, that unit is not eligible to declare a charge.",
+                "$text": "Select one friendly ^^**Thousand Sons^^** or ^^**Scintillating Legions^^** unit that is not within Engagement Range of one or more enemy units and is within 24\" of and visible to the manifesting model. That unit can make a Normal move of up to D6\". If the Psychic test result for this Ritual was 10+, that unit can make a Normal move of up to 6\" instead. In either case, until the end of the turn, that unit is not eligible to declare a charge.",
                 "typeId": "4e3c-58dd-9e6e-e1f4"
               }
             ]
@@ -7112,7 +7142,7 @@
               },
               {
                 "name": "Effect",
-                "$text": "Select one enemy unit within 24\" of and visible to the manifesting model. Until the end of the phase, each time a ^^**Thousand Sons^^** or ^^**Scintillating Legion^^** model from your army makes an attack that targets that unit, improve the Armour Penetration characteristic of that attack by 1. If the Psychic test result for this Ritual was 12+, improve the Armour Penetration characteristic of that attack by 2 instead.",
+                "$text": "Select one enemy unit within 24\" of and visible to the manifesting model. Until the end of the phase, each time a ^^**Thousand Sons^^** or ^^**Scintillating Legions^^** model from your army makes an attack that targets that unit, improve the Armour Penetration characteristic of that attack by 1. If the Psychic test result for this Ritual was 12+, improve the Armour Penetration characteristic of that attack by 2 instead.",
                 "typeId": "4e3c-58dd-9e6e-e1f4"
               }
             ]
@@ -7353,8 +7383,14 @@
       {
         "name": "Cabal of Sorcerers",
         "id": "b280-6105-5358-ba2e",
-        "description": "If your army Faction is ^^**Thousand Sons^^**, at the start of your Shooting phase, one or more models from your army with this ability can attempt Rituals. To do so, select one model from your army with this ability that has not yet attempted a Ritual this turn and select one Ritual no model from your army has attempted to manifest this turn, then take a Psychic test by following the sequence below:\n\n1. Roll 2D6\n2. Optionally, roll one additional D6 (Channel the Warp). Then, if one or more doubles or triples were rolled during this test, that model's unit suffers D3 mortal wounds.\n3. If that model is not destroyed, the combined total of all the dice rolled during this test is the Psychic test result. If this equals or exceeds the Warp Charge value of the Ritual being attempted, that model manifests that Ritual and you resolve its effects.",
+        "description": "If your army Faction is ^^**Thousand Sons^^**, at the start of your Shooting phase, one or more models from your army with this ability can attempt Rituals. To do so, select one model from your army with this ability that has not yet attempted a Ritual this turn and select one Ritual no model from your army has attempted to manifest this turn, then take a Psychic test by following the sequence below:\n\n1. Roll 2D6\n2. Optionally, roll one additional D6 (Channel the Warp). Then, if one or more doubles or triples were rolled during this test, that model's unit suffers D3 mortal wounds.\n3. If that model is not destroyed, the combined total of all the dice rolled during this test is the Psychic test result. If this equals or exceeds the Warp Charge value of the Ritual being attempted, that model manifests that Ritual and you resolve its effects.\n\nFAQ: Resolve each Ritual individually, then decide on another. Channelling may be chosen after the first two dice; doubles/triples cause mortal wounds only if the Warp was channelled.",
         "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "8a7c-1b2d-6e3c-5676",
+        "hidden": false,
+        "description": "At the beginning of each battle round, gain 1 CP if a model with this ability is your WARLORD."
       }
     ],
     "sharedSelectionEntries": [
@@ -7498,20 +7534,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "1cc1-f11a-4e8f-1bcc"
-                  },
-                  {
-                    "name": "3DP Detachment",
-                    "id": "a827-7b4b-8a30-8fd8",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "7d80-2de5-816e-9d2b"
-                  },
-                  {
-                    "name": "Reconnaissance",
-                    "id": "e6bd-1823-19b9-3028",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "b4a7-5083-fe94-4d24"
                   }
                 ],
                 "constraints": [
@@ -7559,7 +7581,7 @@
                   {
                     "name": "Detachment Points",
                     "typeId": "82ae-1066-5107-6ae0",
-                    "value": 3
+                    "value": 2
                   },
                   {
                     "name": "Enhancements",
@@ -7569,10 +7591,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Hexwarp Thrallband",
+                    "id": "fd47-06b9-d0fe-580f",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Take and Hold."
+                  },
+                  {
                     "name": "Flow of Magic",
                     "id": "9fa6-3c29-04b1-b428",
-                    "description": "Certain areas of the battlefield are within your army’s Flow of Magic, as follows: \n- Your deployment zone is always within your army’s Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Flow of Magic. \n- At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Flow of Magic. \n\n\nEach time a Thousand Sons model from your army makes a Psychic Attack, re‑roll a Wound roll of 1. If such a model is wholly within your army’s Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead.",
+                    "description": "Certain areas of the battlefield are within your army’s Flow of Magic, as follows: \n- Your deployment zone is always within your army’s Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Flow of Magic. \n- At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Flow of Magic. \n\n\nEach time a Thousand Sons model from your army makes a Psychic Attack, re‑roll a Wound roll of 1. If such a non-VEHICLE model is wholly within your army’s Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Kaleidoscopic Tempest (1 CP)",
+                    "id": "3a39-1dc3-5284-5e58",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Enemy shooting on target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Targeted TS Psyker"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Stealth; if wholly in Flow of Magic, -3 detection range."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Warding Hex (1 CP)",
+                    "id": "6af3-a201-72d2-5239",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Command phase"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS Psyker on controlled objective wholly in Flow"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Control persists until enemy exceeds yours at phase end."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Through The Veil (1 CP)",
+                    "id": "3b47-e26e-ae8c-5a69",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Start of own reinforcements"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Rubrics or Scarab Occult Terminators in strategic reserves"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Rubrics gain Deep Strike for phase; Scarabs may Deep Strike wholly in Flow, >6\" horizontally from enemies."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "Scarabs cannot charge that turn."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Strands Of Time (1 CP)",
+                    "id": "5ae8-9702-81db-5996",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own movement after fallback"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS Psyker"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Shoot OR charge after fallback; both if wholly in Flow when targeted."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wrath Of The Doomed (1 CP)",
+                    "id": "b136-cb7f-f19b-58d2",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Fight on target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Targeted TS unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Unfought destroyed model fights after attacker on 4+ (+1 roll if wholly in Flow), then removed."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Scouring Warpflame (1 CP)",
+                    "id": "8213-82ed-f907-537d",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own shooting before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS Psyker wholly in Flow"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Ranged Ignores Cover; after shooting choose one enemy hit that cannot benefit from cover for rest of phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -7598,11 +7862,11 @@
                     "targetId": "7d80-2de5-816e-9d2b"
                   },
                   {
-                    "name": "Disruption",
-                    "id": "51c8-db20-b767-c4d5",
+                    "name": "Purge the Foe",
+                    "id": "1c8b-9e9f-779b-5a83",
                     "hidden": false,
                     "primary": false,
-                    "targetId": "ecf8-cf72-7d5b-1b5b"
+                    "targetId": "6fe0-3dbe-f7e0-10bb"
                   }
                 ],
                 "constraints": [
@@ -7655,10 +7919,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Grand Coven",
+                    "id": "ac23-431c-b1eb-5ac2",
+                    "hidden": false,
+                    "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Priority Assets, Purge the Foe."
+                  },
+                  {
                     "name": "Kindred Sorcery",
                     "id": "59b7-88a6-8e96-f854",
                     "description": "In your Command phase, you can select one of the abilities listed below to take effect until the start of your next Command phase. You can only select each of these abilities once per battle.\n\n\n**Imbued Manifestation**\nAdd 6\" to the range characteristic of ranged Psychic weapons equipped by ^^**Thousand Sons^^** models in your army.\n\n\n**Psychic Maelstrom**\nEach time a ^^**Thousand Sons^^** model from your army makes an attack with a Psychic weapon, add 1 to the Wound roll.\n\n\n**Wrath of the Immaterium**\nPsychic weapons equipped by ^^**Thousand Sons^^** models in your army have the [Devastating Wounds] ability.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Devastating Sorcery (2 CP)",
+                    "id": "a053-73df-8818-5fae",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own shooting before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS Psyker"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Psychic weapon range +9\", full hit/wound rerolls for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Destined By Fate (1 CP)",
+                    "id": "e1ff-691b-8957-554a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Any phase after failed save"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS Psyker model"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Set that attack's damage to 0; when fast rolling choose one failed save."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Desecration Of Worlds (1 CP)",
+                    "id": "a537-2595-f916-5df6",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own command"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS Psyker on controlled objective"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Control persists until enemy exceeds yours at phase end."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Arcane Focus (1 CP)",
+                    "id": "e347-48d8-17a0-5831",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own shooting after psychic test, before ritual"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS model that channelled Warp"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Reroll all test dice including extra channel die."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Psychic Dominion (1 CP)",
+                    "id": "2066-db8e-4acd-592d",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Any phase on enemy target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Targeted TS unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Incoming Psychic weapons gain Hazardous; unit gains FNP 4+ against Psychic attacks for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Egotistical Power (1 CP)",
+                    "id": "9435-6c0e-1ac0-5398",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own command"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS Psyker"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Choose Imbued Manifestation, Psychic Maelstrom or Wrath of Immaterium as unit's Kindred Sorcery until next own command, even if previously chosen."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -7727,10 +8233,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Changehost of Deceit",
+                    "id": "bb4f-8a2d-197c-5ab4",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Reconnaissance."
+                  },
+                  {
                     "name": "Infernal Pacts",
                     "id": "9cef-5b49-7f6c-e17c",
-                    "description": "^^**Scintillating Legions^^** units from your army have the following ability:\n\n**Daemonic Illusions (Aura)**: While a friendly ^^**Thousand Sons Psyker^^** unit is within 6\" of and visible to this unit, models in that unit have a 4+ invulnerable save against ranged attacks.\n\n^^**Thousand Sons^^** units from your army have the following ability:\n\n**Mortal Sorcery (Aura)**: While a friendly ^^**Scintillating Legions Psyker^^** unit from your army is within 6\" of and visible to this unit, that ^^**Scintillating Legions^^** unit has the Cabal of Sorcerers ability.",
+                    "description": "^^**Scintillating Legions^^** units from your army have the following ability:\n\n**Daemonic Illusions (Aura)**: While a friendly ^^**Thousand Sons Psyker^^** unit is within 6\" of and visible to this unit, models in that unit have a 4+ invulnerable save against ranged attacks.\n\n^^**Thousand Sons^^** units from your army have the following ability:\n\n**Mortal Sorcery (Aura)**: While a friendly ^^**Scintillating Legions Psyker^^** unit from your army is within 6\" of and visible to this unit, that ^^**Scintillating Legions^^** unit has the Cabal of Sorcerers ability.\n\nScintillating Legions allies: max 500/1000/1500 pts in Incursion/Strike Force/Onslaught; cannot serve as Warlord.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Sulphurous Veil (1 CP)",
+                    "id": "a07f-1169-69ab-57c9",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Enemy shooting or fight on target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Targeted TS or Scintillating Legions unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "-1 hit against it this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Deceptive Glamour (2 CP)",
+                    "id": "17e4-0be7-11ac-5803",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Start of fight"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Engaged enemy models must target eligible Scintillating Legions instead if possible."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Fractal Disjunction (1 CP)",
+                    "id": "6ead-f884-81e1-5f6e",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Enemy shooting on target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Targeted non-monster Scintillating Legions unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Only targetable by ranged attacks from models within 18\" for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Glimmershift Portal (1 CP)",
+                    "id": "c797-75fd-17ac-5add",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "End of enemy fight"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Up to two non-monster Scintillating Legions or one monster, all >3\" horizontally from enemies"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Move to strategic reserves."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ethereal Phantasm (1 CP)",
+                    "id": "7e85-c2ca-f68e-5700",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Enemy movement after normal/advance/fallback"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Unengaged Scintillating Legions within 8\" of mover"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Normal move D6\"; up to 6\" instead if wholly within 6\" of friendly TS."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Chronosorcerous Bleed (1 CP)",
+                    "id": "1643-956a-9f94-5f00",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Start of enemy charge"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Unengaged TS Psyker or Scintillating Legions"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Visible enemy within 12\" gets -1 charge."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -7806,10 +8554,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Warpmeld Pact",
+                    "id": "71bd-2dca-a3de-5731",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+                  },
+                  {
                     "name": "Warpmeld Sacrifice",
                     "id": "051d-bef5-f9ed-7178",
-                    "description": "Each time an enemy unit is selected to shoot or fight and one or more ^^**Tzeentch Mutant Infantry^^** or ^^**Tzeentch Mutant Mounted^^** units from your army are selected as a target of one or more of those attacks, each of those ^^**Tzeentch Mutant^^** units can make a Warpmeld Sacrifice. If it does, until the end of the phase, each time an attack targets that unit, subtract 1 from the Wound roll. At the end of the phase, that ^^**Tzeentch Mutant^^** unit suffers D3 mortal wounds.\n\nEach time a ^^**Tzeentch Mutant Infantry^^** or ^^**Tzeentch Mutant Mounted^^*** unit from your army is selected to shoot or fight, before selecting its targets, that unit can make a Warpmeld Sacrifice. If it does, until the end of the phase, each time a model in that unit makes an attack, add 1 to the Wound roll. At the end of the phase, that ^^**Tzeentch Mutant^^** unit suffers D3 mortal wounds.\n\n^^**Tzaangors^^** units from your army have the Battleline keyword, and while such a unit is not Battle-shocked, add 1 to the Objective Control characteristic of models in that unit.",
+                    "description": "Each time an enemy unit is selected to shoot or fight and one or more ^^**Tzeentch Mutant Infantry^^** or ^^**Tzeentch Mutant Mounted^^** units from your army are selected as a target of one or more of those attacks, each of those ^^**Tzeentch Mutant^^** units can make a Warpmeld Sacrifice. If it does, until the end of the phase, each time an attack targets that unit, subtract 1 from the Wound roll. At the end of the phase, that ^^**Tzeentch Mutant^^** unit suffers D3 mortal wounds.\n\nEach time a ^^**Tzeentch Mutant Infantry^^** or ^^**Tzeentch Mutant Mounted^^*** unit from your army is selected to shoot or fight, before selecting its targets, that unit can make a Warpmeld Sacrifice. If it does, until the end of the phase, each time a model in that unit makes an attack, add 1 to the Wound roll. At the end of the phase, that ^^**Tzeentch Mutant^^** unit suffers D3 mortal wounds.\n\n^^**Tzaangors^^** units from your army have the Battleline keyword, and while such a unit is not Battle-shocked, add 1 to the Objective Control characteristic of TZAANGOR models in that unit.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Gift Of Change (1 CP)",
+                    "id": "9c5f-8245-74c7-5dca",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Any phase on destruction"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Destroyed non-monster TS character"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "At phase end add 1-model Tzeentch Chaos Spawn as close as possible to death, outside engagement."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "Once per battle round."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Warped Vicissitude (1 CP)",
+                    "id": "0573-4711-dae1-5094",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Enemy shooting or fight on target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Targeted Tzaangors"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "4+ invulnerable save this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Deranged Ferocity (1 CP)",
+                    "id": "a96e-1b99-05ee-5a91",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Fight on activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Tzeentch mutant"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Pile-in/consolidate up to 6\"; models within 3\" of enemy can fight enemy within 3\" engaged with their unit."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Blessed Transmutations (1 CP)",
+                    "id": "8f00-499b-269c-577b",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own command"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS Psyker model and Tzaangors below starting strength within 12\""
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Revive D3+1 models in Tzaangors except characters."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Twisted Mirage (1 CP)",
+                    "id": "8264-8465-77ef-58bd",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own movement reinforcements"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Tzeentch mutant arriving from strategic reserves"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Set up >6\" (monster >8\") horizontally from enemies."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "No charge that turn."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Touched By Tzeentch (1 CP)",
+                    "id": "7b9b-e101-ee9e-5828",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Start of own movement"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Tzeentch mutant"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "May shoot OR charge after advance this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -7826,20 +8816,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "1cc1-f11a-4e8f-1bcc"
-                  },
-                  {
-                    "name": "3DP Detachment",
-                    "id": "f6de-cbbf-0f78-dacf",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "7d80-2de5-816e-9d2b"
-                  },
-                  {
-                    "name": "Priority Assets",
-                    "id": "f243-8da6-7303-46be",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "0936-9767-1cc7-52ae"
                   }
                 ],
                 "constraints": [
@@ -7887,15 +8863,257 @@
                   {
                     "name": "Detachment Points",
                     "typeId": "82ae-1066-5107-6ae0",
-                    "value": 3
+                    "value": 2
                   }
                 ],
                 "rules": [
+                  {
+                    "name": "Force Disposition — Rubricae Phalanx",
+                    "id": "be54-91b0-f505-523a",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Take and Hold."
+                  },
                   {
                     "name": "All is Dust",
                     "id": "88a5-7db5-fba3-cf36",
                     "description": "Each time an attack with an unmodified Damage characteristic of 1 is allocated to a ^^**Rubricae^^** model from your army, add 1 to any armour saving throw made against that attack.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Unwavering Phalanx (1 CP)",
+                    "id": "b60b-cae7-f760-5d73",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Enemy charge after move"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Rubrics engaging charger"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Until turn ends, incoming S>T attacks -1 wound."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Implacable Guardians (2 CP)",
+                    "id": "3712-6cca-dec1-522f",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Enemy shooting on target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Targeted Rubric Psyker unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Incoming damage -1 on non-Psyker models for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Revenge Of The Rubricae (1 CP)",
+                    "id": "60d3-4333-fe01-56a9",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Enemy shooting when TS Psyker model dies"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Rubricae within 6\" of model at death"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "After attacker finishes, shoot only at killer if eligible."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Inexorable Advance (1 CP)",
+                    "id": "29d2-ac91-bdd4-53b5",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own movement"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Rubricae"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Ignore move/advance modifiers; gain Assault until turn ends."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ardent Automata (1 CP)",
+                    "id": "baee-a1a5-b422-5252",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own movement after fallback"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Rubricae"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "May shoot and charge after fallback this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Infernal Fusillade (1 CP)",
+                    "id": "0dce-281f-9b7e-5836",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own shooting before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS Psyker"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Inferno bolt pistols, boltguns, combi-bolters and combi-weapons gain Psychic for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -7964,10 +9182,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Warpforged Cabal",
+                    "id": "9f8b-2ae5-23ff-5f31",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Priority Assets."
+                  },
+                  {
                     "name": "Warpfire Infusion",
                     "id": "5d2b-1237-8705-fb00",
                     "description": "Each time a ^^**Thousand Sons Vehicle^^** unit from your army is selected to shoot or fight, apply one of the following when resolving those attacks.\n- If that ^^**Vehicle^^** unit is within 6\" of one or more friendly ^^**Thousand Sons Psyker^^** models, you can re-roll one Hit roll, one Wound roll and one Damage roll.\n- Otherwise, you can re-roll one Hit roll, one Wound roll or one Damage roll.\n\n\nEach time a ^^**Thousand Sons Vehicle^^** model from your army with the Deadly Demise ability is destroyed while it is within 6\" of one or more friendly ^^**Thousand Sons Psyker^^** models, that model's Deadly Demise ability inflicts mortal wounds on a D6 roll of 5+ instead of only a 6.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Ensorcelled Infusion (2 CP)",
+                    "id": "d775-681e-b517-503d",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own shooting before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS vehicle within 6\" of TS Psyker"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Vehicles' ranged weapons gain Psychic and +1 wound for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hex-Marked Armour (1 CP)",
+                    "id": "e2cd-f729-fc47-5894",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Enemy shooting or fight on target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Targeted TS vehicle"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Incoming AP worsened 1 until attacker finishes."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Mutate Landscape (1 CP)",
+                    "id": "6e10-490b-50e4-51b6",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own command"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS Psyker on controlled objective"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Mutate marker; stays controlled until enemy exceeds at phase end. While yours, enemy ending normal/advance/fallback/charge in range suffers D3 MW on 4+."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Malevolent Animus (1 CP)",
+                    "id": "7a72-cbc7-cc02-59d9",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own command"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS vehicle within 6\" of TS Psyker"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Until next own command ignore any modifiers to model profiles, WS/BS and rolls/tests except saves."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Cyberspirit Machinations (1 CP)",
+                    "id": "43aa-5f17-40fb-5701",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own movement after fallback"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS vehicle and friendly TS Psyker within 6\""
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Vehicle can shoot and charge after fallback this turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Warpflame Gargoyles (1 CP)",
+                    "id": "958f-0c27-6f0f-506d",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Enemy charge after move"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS vehicle engaged with charger"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "6D6, 1 MW per 5+ to charger; it tests battle-shock."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -7979,11 +9439,11 @@
                 "type": "upgrade",
                 "categoryLinks": [
                   {
-                    "name": "Take and Hold",
-                    "id": "4135-e96e-3f6c-08a1",
+                    "name": "Priority Assets",
+                    "id": "37bd-b432-d3b2-5d19",
                     "hidden": false,
                     "primary": false,
-                    "targetId": "1cc1-f11a-4e8f-1bcc"
+                    "targetId": "0936-9767-1cc7-52ae"
                   }
                 ],
                 "constraints": [
@@ -8036,10 +9496,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Ritual of Regeneration",
+                    "id": "9b3e-8882-95e2-521a",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Priority Assets."
+                  },
+                  {
                     "name": "Sorcerous Invigoration",
                     "id": "4d68-e2b3-070a-c5a8",
                     "description": "(Once per turn, per unit) When a friendly **THOUSAND SONS PSYKER** unit (excluding **MONSTER** units) successfully manifests a **Ritual**, that unit **heals** D3 wounds.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Relentless Rebirth (1 CP)",
+                    "id": "bb88-eeb7-f0c0-5ee4",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Ritual of Regeneration Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Any phase on MW"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS infantry/mounted Psyker"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "FNP 5+ vs MW."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Mutagenic Magicks (1 CP)",
+                    "id": "f571-abde-9ea5-5539",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Ritual of Regeneration Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Start of fight"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Engaged TS Psyker"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Choose engaged enemy; 6D6, 1 MW per 4+."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Multitudinous Limbs (1 CP)",
+                    "id": "ee2b-d214-93bf-568d",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Ritual of Regeneration Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own movement on advance/fallback selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "TS infantry/mounted Psyker"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Move does not prevent starting action."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -8108,10 +9693,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Sekhetar Cohort",
+                    "id": "5105-688a-741f-53f1",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Disruption."
+                  },
+                  {
                     "name": "Ensorcelled Animus",
                     "id": "bb97-a2dd-c81c-683d",
                     "description": "- Friendly **SEKHETAR ROBOTS** units’ attacks have **[PSYCHIC]**. \n- Friendly **THOUSAND SONS PSYKER** units have the following ability: \nInfusion (Aura): While a friendly **SEKHETAR ROBOTS** unit is within 12\" of this unit, that unit’s melee attacks have +1 **WS**.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Warp Fields (1 CP)",
+                    "id": "5926-0841-bcb9-5bb5",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Sekhetar Cohort Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Enemy shooting on targeting"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Sekhetar Robots within 12\" of TS Psyker"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Incoming ranged S>T attacks -1 wound."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ectoplasmic Extrusion (1 CP)",
+                    "id": "41dc-2e74-6fe3-5cd3",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Sekhetar Cohort Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own shooting on action start"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Sekhetar Robots within 12\" of TS Psyker"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Action does not block shooting."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Arcane Venting (1 CP)",
+                    "id": "99dc-aa34-8eb1-59a1",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Sekhetar Cohort Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "End of own movement"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Sekhetar Robots"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Secure one objective the unit controls."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -8187,10 +9897,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Servants of Change",
+                    "id": "de57-4392-42b8-5fe7",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+                  },
+                  {
                     "name": "All-seeing Mutant Hordes",
                     "id": "8304-115a-fc14-30ec",
                     "description": "- Friendly **TZAANGORS** units have **BATTLELINE**. \n- In your Shooting phase, while a friendly **MUTANT** unit is shooting, enemy units have +6\" **detection range**. \nThis **detachment** has the **MUTANT** tag and cannot be taken with another **MUTANT detachment**.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Prismatic Displacement (1 CP)",
+                    "id": "b912-9976-b0e9-57b6",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Servants of Change Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own movement on advance/fallback selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Infantry/mounted mutant"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Ranged Assault to end of turn; can shoot/charge despite move."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Temporal Instability (1 CP)",
+                    "id": "5d68-7039-03de-5a03",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Servants of Change Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own movement on advance/fallback selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Infantry/mounted mutant"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Move does not prevent starting an action."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "The Land Writhes (1 CP)",
+                    "id": "a6e3-90dc-3215-5698",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "738b-c16e-abb6-5d7c",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "a5de-7918-cad9-5a9d",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "d490-d808-a697-5492",
+                        "$text": "Servants of Change Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "4bb4-697b-3c7c-5972",
+                        "$text": "Own movement on selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "37e4-fcec-ae0d-5a85",
+                        "$text": "Monster mutant"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "9279-dc73-fdf8-5783",
+                        "$text": "Gain Mobile."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "8c9b-567f-1b04-596b",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               }
@@ -8386,7 +10221,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -8483,6 +10318,13 @@
             "id": "234d-4eb0-91dc-0351",
             "hidden": false,
             "targetId": "b280-6105-5358-ba2e",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "4a89-23b1-0cb6-5f5c",
+            "hidden": false,
+            "targetId": "8a7c-1b2d-6e3c-5676",
             "type": "rule"
           }
         ],
@@ -9286,7 +11128,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a unit disembarks from this ^^**Transport^^** after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                "$text": "Units disembarking from this TRANSPORT after its Normal move make an Assault Disembark move (Core Rules 18.06).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -13272,7 +15114,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 185
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -14188,6 +16030,13 @@
             "id": "4e9d-2d84-3ff4-9793",
             "hidden": false,
             "targetId": "b280-6105-5358-ba2e",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "87c1-5b9c-6e30-5c45",
+            "hidden": false,
+            "targetId": "8a7c-1b2d-6e3c-5676",
             "type": "rule"
           }
         ],
@@ -15272,7 +17121,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -15361,6 +17210,13 @@
             "id": "00a2-63de-f380-370a",
             "hidden": false,
             "targetId": "b280-6105-5358-ba2e",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "fb6d-f886-324d-5759",
+            "hidden": false,
+            "targetId": "8a7c-1b2d-6e3c-5676",
             "type": "rule"
           }
         ],
@@ -17310,7 +19166,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -18587,7 +20443,7 @@
                           },
                           {
                             "name": "AP",
-                            "$text": "-1",
+                            "$text": "-2",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -18981,6 +20837,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "41b5-9462-b98a-ed59"
+          },
+          {
+            "name": "Daemon",
+            "id": "4e90-536d-693e-537c",
+            "hidden": false,
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           }
         ],
         "constraints": [
@@ -19027,7 +20890,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -19826,7 +21689,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -20830,7 +22693,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 455
+            "value": 440
           },
           {
             "name": "Crusade Points",
@@ -20926,6 +22789,13 @@
             "id": "a996-9d16-8412-dde1",
             "hidden": false,
             "targetId": "b280-6105-5358-ba2e",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "0d0b-02f0-9a43-5ee9",
+            "hidden": false,
+            "targetId": "8a7c-1b2d-6e3c-5676",
             "type": "rule"
           }
         ],
@@ -23266,7 +25136,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -23523,7 +25393,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 210,
+            "value": 190,
             "conditions": [
               {
                 "childId": "model",
@@ -24550,33 +26420,7 @@
                         "type": "selectionEntryGroup"
                       }
                     ],
-                    "infoLinks": [
-                      {
-                        "name": "Ignores Cover",
-                        "id": "d175-e6b1-3351-bf0d",
-                        "hidden": false,
-                        "targetId": "4640-43e7-30b-215a",
-                        "type": "rule",
-                        "modifiers": [
-                          {
-                            "field": "hidden",
-                            "type": "set",
-                            "value": true,
-                            "conditions": [
-                              {
-                                "childId": "d9f5-2270-b9b2-8060",
-                                "field": "selections",
-                                "includeChildSelections": true,
-                                "scope": "5d3d-e13b-8b76-dad3",
-                                "shared": true,
-                                "type": "lessThan",
-                                "value": 1
-                              }
-                            ]
-                          }
-                        ]
-                      }
-                    ],
+                    "infoLinks": [],
                     "profiles": [
                       {
                         "name": "Inferno boltgun",
@@ -24858,31 +26702,6 @@
                         "hidden": false,
                         "targetId": "be1e-ac8e-1e2c-3528",
                         "type": "rule"
-                      },
-                      {
-                        "name": "Ignores Cover",
-                        "id": "9e94-6aaf-4bf5-fcdc",
-                        "hidden": false,
-                        "targetId": "4640-43e7-30b-215a",
-                        "type": "rule",
-                        "modifiers": [
-                          {
-                            "field": "hidden",
-                            "type": "set",
-                            "value": true,
-                            "conditions": [
-                              {
-                                "childId": "d9f5-2270-b9b2-8060",
-                                "field": "selections",
-                                "includeChildSelections": true,
-                                "scope": "5d3d-e13b-8b76-dad3",
-                                "shared": true,
-                                "type": "lessThan",
-                                "value": 1
-                              }
-                            ]
-                          }
-                        ]
                       }
                     ],
                     "profiles": [
@@ -25055,7 +26874,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 200
+            "value": 190
           },
           {
             "name": "Crusade Points",
@@ -26964,7 +28783,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -28837,7 +30656,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 185
           },
           {
             "name": "Crusade Points",
@@ -28933,6 +30752,13 @@
             "id": "c26e-f18a-b5e2-1f28",
             "hidden": false,
             "targetId": "b280-6105-5358-ba2e",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "2e87-cebe-a545-59a3",
+            "hidden": false,
+            "targetId": "8a7c-1b2d-6e3c-5676",
             "type": "rule"
           }
         ],
@@ -29221,7 +31047,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly ^^**Thousand Sons Infantry^^** unit is within 6\" of this model, models in that unit have the Stealth ability.",
+                "$text": "Friendly THOUSAND SONS INFANTRY within 6\" of this unit are shrouded. Shrouded units gain Stealth against an enemy shooter more than 12\" away until that enemy finishes shooting.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -29775,7 +31601,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -29863,6 +31689,13 @@
             "id": "9baf-7fd1-ecb4-adbc",
             "hidden": false,
             "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "6517-0645-8560-5609",
+            "hidden": false,
+            "targetId": "8a7c-1b2d-6e3c-5676",
             "type": "rule"
           }
         ],
@@ -30066,7 +31899,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 20,
             "conditionGroups": [
               {
                 "type": "and",
@@ -30078,7 +31911,7 @@
                     "repeats": 1,
                     "scope": "parent",
                     "type": "atLeast",
-                    "value": 1,
+                    "value": 2,
                     "conditions": [
                       {
                         "childId": "any",
@@ -38484,7 +40317,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 305
+            "value": 285
           },
           {
             "name": "Crusade Points",
@@ -38635,7 +40468,7 @@
             ]
           },
           {
-            "name": "One Head Looks Forward",
+            "name": "Tactical Leader",
             "id": "f742-c180-96c5-62d2",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -38643,7 +40476,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your Command phase, if this model is on the battlefield, take a Leadership test for this model; if that test is passed, you gain 1CP.",
+                "$text": "Once per battle round per army, using a Core Stratagem targeting this unit costs 1 CP less.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -39020,7 +40853,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 320
+            "value": 310
           },
           {
             "name": "Crusade Points",
@@ -40084,6 +41917,29 @@
                       }
                     ]
                   }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Ignores Cover",
+                    "id": "e848-7c8a-452c-5e4a",
+                    "hidden": false,
+                    "targetId": "4640-43e7-30b-215a",
+                    "type": "rule"
+                  },
+                  {
+                    "name": "Torrent",
+                    "id": "4b2b-a764-88b0-52d6",
+                    "hidden": false,
+                    "targetId": "5edf-d619-23e0-9b56",
+                    "type": "rule"
+                  },
+                  {
+                    "name": "Psychic",
+                    "id": "efbd-0670-8991-52d3",
+                    "hidden": false,
+                    "targetId": "e9c4-2bb8-12ee-cd1b",
+                    "type": "rule"
+                  }
                 ]
               }
             ]
@@ -40258,6 +42114,29 @@
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Ignores Cover",
+                    "id": "ddad-d668-c2b2-59ee",
+                    "hidden": false,
+                    "targetId": "4640-43e7-30b-215a",
+                    "type": "rule"
+                  },
+                  {
+                    "name": "Torrent",
+                    "id": "ffa8-ef5c-aff4-5910",
+                    "hidden": false,
+                    "targetId": "5edf-d619-23e0-9b56",
+                    "type": "rule"
+                  },
+                  {
+                    "name": "Psychic",
+                    "id": "7317-456f-f409-5aa8",
+                    "hidden": false,
+                    "targetId": "e9c4-2bb8-12ee-cd1b",
+                    "type": "rule"
                   }
                 ]
               }
@@ -40705,7 +42584,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -45078,7 +46957,7 @@
             ]
           },
           {
-            "name": "Destroyer of Futures (Once per phase, per unit)",
+            "name": "Destroyer of Futures",
             "id": "4a4f-35c6-b9ee-b9f0",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -45086,7 +46965,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "You can target this unit with the Counteroffensive stratagem, regardless of any other uses of that stratagem this phase. If you do: \n- That use is ‑1 CP. \n- That use does not prevent any uses of that stratagem on other units this phase.'",
+                "$text": "Fire Overwatch and Counteroffensive cost 1 CP less when this unit is the target.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -46138,7 +48017,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 15
+            "value": 10
           },
           {
             "name": "Crusade Points",
@@ -46474,7 +48353,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 15
               },
               {
                 "name": "Crusade Points",
@@ -46948,7 +48827,7 @@
             ]
           },
           {
-            "name": "Incandeum",
+            "name": "Incandaeum",
             "id": "1150-7501-d526-d373",
             "collective": false,
             "comment": "Grand Coven",
@@ -47064,7 +48943,7 @@
             ],
             "profiles": [
               {
-                "name": "Incandeum",
+                "name": "Incandaeum",
                 "id": "a3a7-8d9c-4268-aec5",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -47719,7 +49598,7 @@
             ]
           },
           {
-            "name": "Diabolic Servant",
+            "name": "Diabolic Savant",
             "id": "5ccc-1a90-1727-663f",
             "comment": "Changehost",
             "hidden": false,
@@ -47743,7 +49622,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 15
               },
               {
                 "name": "Crusade Points",
@@ -47832,7 +49711,7 @@
             ],
             "profiles": [
               {
-                "name": "Diabolic Servant",
+                "name": "Diabolic Savant",
                 "id": "e4d0-035b-ed2c-24f2",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -47840,7 +49719,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer is within 6\" of one or more friendly ^^**Scintillating Legion^^** units, each time the bearer Channels the Warp, add 1 to the Psychic test result.",
+                    "$text": "While the bearer is within 6\" of one or more friendly ^^**Scintillating Legions^^** units, each time the bearer Channels the Warp, add 1 to the Psychic test result.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -49043,7 +50922,7 @@
             ]
           },
           {
-            "name": "Stave Abominus",
+            "name": "The Stave Abominus",
             "id": "ae8c-980f-21c4-5290",
             "comment": "Rubricae Phalanx",
             "hidden": false,
@@ -49067,7 +50946,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 15
               },
               {
                 "name": "Crusade Points",
@@ -49164,7 +51043,7 @@
             ],
             "profiles": [
               {
-                "name": "Stave Abominus",
+                "name": "The Stave Abominus",
                 "id": "7ca5-2e19-88e2-c948",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -49308,7 +51187,7 @@
             ]
           },
           {
-            "name": "Perplexing Cloak",
+            "name": "The Perplexing Cloak",
             "id": "3322-390b-8ea5-31f7",
             "comment": "Warpforged Cabal",
             "hidden": false,
@@ -49421,7 +51300,7 @@
             ],
             "profiles": [
               {
-                "name": "Perplexing Cloak",
+                "name": "The Perplexing Cloak",
                 "id": "e325-339b-b2a8-347b",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -49715,7 +51594,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 30
               },
               {
                 "name": "Crusade Points",
@@ -60581,6 +62460,14 @@
             ]
           }
         ]
+      }
+    ],
+    "rules": [
+      {
+        "name": "Pact of Sorcery",
+        "id": "8570-b9a1-0dc2-5ab3",
+        "hidden": false,
+        "description": "SCINTILLATING LEGIONS cannot be chosen as the Army Faction unless a rule explicitly allows it."
       }
     ]
   }

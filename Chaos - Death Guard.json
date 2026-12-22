@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 20,
+    "revision": 21,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -7416,6 +7416,36 @@
             "id": "298e-f7c1-1edd-76f1"
           }
         ]
+      },
+      {
+        "name": "Stratagems",
+        "id": "254b-47a9-7d70-55f2",
+        "characteristicTypes": [
+          {
+            "name": "CP",
+            "id": "e0a2-08fd-45ae-509b"
+          },
+          {
+            "name": "Type",
+            "id": "e728-4a47-735b-5516"
+          },
+          {
+            "name": "When",
+            "id": "8aa7-e74d-9617-52f7"
+          },
+          {
+            "name": "Target",
+            "id": "74ff-64d1-ce89-53f3"
+          },
+          {
+            "name": "Effect",
+            "id": "1c6a-e602-5926-5a42"
+          },
+          {
+            "name": "Restrictions / FAQ",
+            "id": "ab19-fde2-68e1-5cc6"
+          }
+        ]
       }
     ],
     "sharedAssociations": [
@@ -7555,10 +7585,16 @@
       {
         "name": "Nurgle's Gift (Aura)",
         "id": "ea42-7d15-fd81-73d6",
-        "description": "If your Army Faction is DEATH GUARD, while an enemy unit is within Contagion Range of one or more ^^**Death Guard^^** units from your army, it is Afflicted.\n\nCONTAGION RANGE\n1st Battle Round: Contagion Range = 3\"\n2nd Battle Round: Contagion Range = 6\"\n3rd Battle Round Onwards: Contagion Range = 9\"\n\nContagion Range cannot be greater than 12\" after modifiers.\n\n**AFFLICTED**\n\nDuring the Declare Battle Formations step, select one of the Plagues below. Until the end of the battle, while an enemy unit is Afflicted, subtract 1 from the Toughness characteristic of models in that unit, and that unit has the effect of your chosen Plague.\n\n**Skullsquirm Blight**\n- Each time a model in this unit makes a ranged attack, enemy units have the benefit of cover against that attack.\n- Each time a model in this unit makes a melee attack, subtract 1 from the Hit roll.\n\n**Rattlejoint Ague**\nWorsen the Save characteristic of models in this unit by 1.\n\n**Scabrous Soulrot**\nWorsen the Move, Leadership and Objective Control characteristics of models in this unit by 1 (this rule can only worsen a model's Objective Control characteristic to a minimum of 1).",
+        "description": "If your Army Faction is DEATH GUARD, while an enemy unit is within Contagion Range of one or more ^^**Death Guard^^** units from your army, it is Afflicted.\n\nCONTAGION RANGE\n1st Battle Round: Contagion Range = 3\"\n2nd Battle Round: Contagion Range = 6\"\n3rd Battle Round Onwards: Contagion Range = 9\"\n\nContagion Range cannot be greater than 12\" after modifiers.\n\n**AFFLICTED**\n\nDuring the Declare Battle Formations step, select one of the Plagues below. Until the end of the battle, while an enemy unit is Afflicted, subtract 1 from the Toughness characteristic of models in that unit, and that unit has the effect of your chosen Plague.\n\n**Skullsquirm Blight**\n- Each time a model in this unit makes a ranged attack, enemy units have the benefit of cover against that attack.\n- Each time a model in this unit makes a melee attack, subtract 1 from the Hit roll.\n\n**Rattlejoint Ague**\nWorsen the Save characteristic of models in this unit by 1.\n\n**Scabrous Soulrot**\nWorsen the Move, Leadership and Objective Control characteristics of models in this unit by 1 (this rule can only worsen a model's Objective Control characteristic to a minimum of 1).\n\nFAQ: Skullsquirm Blight applies to Afflicted enemy units.",
         "hidden": false,
         "page": 1,
         "publicationId": "6bb4-8611-986f-58fa"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "856f-f3b3-5305-5774",
+        "hidden": false,
+        "description": "At the beginning of each battle round, gain 1 CP if a model with this ability is your WARLORD."
       }
     ],
     "sharedSelectionEntries": [
@@ -7740,10 +7776,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Flyblown Host",
+                    "id": "7ed0-5b82-bbb2-507e",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+                  },
+                  {
                     "name": "Verminous Haze",
                     "id": "adba-7d95-8104-80da",
-                    "description": "In the **Declare Battle Formations** step, you can select up to two friendly **PLAGUE MARINES** units. Those units have **Infiltrators**. \n",
+                    "description": "In the **Declare Battle Formations** step, you can select up to two friendly **PLAGUE MARINES** units. Those units have **Infiltrators**. \n\nUnique FLYBLOWN tag.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Eye Of The Swarm (1 CP)",
+                    "id": "cf94-9a7b-944f-5a63",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Flyblown Host Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own shooting on activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Plague Marines"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Ranged attacks gain Close-Quarters."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Nauseating Paroxysms (1 CP)",
+                    "id": "564e-38be-50ec-5e68",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Flyblown Host Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Start of fight"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Engaged Plague Marines"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "One engaged enemy tests battle-shock at -1."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Droning Horror (1 CP)",
+                    "id": "42ca-7f25-dd40-5257",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Flyblown Host Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own shooting on activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Plague Marines"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Reroll hit 1s; reroll wound 1s vs targets at half range."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -7826,10 +7987,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Virulent Vectorium",
+                    "id": "3dbd-4f81-553d-54fc",
+                    "hidden": false,
+                    "description": "Detachment cost: 3 DP.\nAvailable Force Dispositions: Take and Hold, Purge the Foe."
+                  },
+                  {
                     "name": "Worldblight",
                     "id": "7fd0-7e69-2e30-8a86",
                     "description": "At the end of your Command phase, if a friendly DEATH GUARD unit is controlling an objective, that objective is secured. Until you lose control of that objective, while an enemy unit is within range of that objective, that enemy unit is Afflicted.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Disgustingly Resilient (2 CP)",
+                    "id": "4963-950c-fe31-5188",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Enemy shooting or fight on target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Targeted DG unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Incoming D -1 for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Leechspore Eruption (1 CP)",
+                    "id": "1e90-984c-3ce7-505a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own command"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Wounded DG model"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Choose enemy within 3\"; D6 per wound lost, each 5+ deals 1 MW and heals 1 wound, max 6 each."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Plaguesurge (2 CP)",
+                    "id": "a953-599b-8ea6-54f5",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own command"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG warlord on battlefield"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Army contagion range +3\" until next own command."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Putrid Detonation (1 CP)",
+                    "id": "a0e3-a3b7-43b9-5383",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Any phase on destruction"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG vehicle/monster with Deadly Demise"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Demise auto-triggers; struck enemies become Afflicted until next own turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Creeping Blight (1 CP)",
+                    "id": "eb65-e62c-0553-5ca5",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own shooting before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG infantry"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Reroll ranged hits and wounds vs Afflicted this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Overwhelming Generosity (1 CP)",
+                    "id": "0e9e-8cd5-ca01-5dfe",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Start of own shooting"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG character unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Pick visible enemy; friendly DG shooting it can reroll random attack count this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -7898,10 +8301,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Shamblerot Vectorium",
+                    "id": "4a34-e1ec-2897-501d",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Disruption."
+                  },
+                  {
                     "name": "Numberless Horde",
                     "id": "0f02-f07b-0ef7-7df4",
                     "description": "In your Command phase in each of the following battle rounds, depending on your chosen battle size, add a new ^^**Poxwalkers**^^ unit with a Starting Strength of 10 to your army, in Strategic Reserves.\n\nIncursion - Battle Rounds 2,3\nStrike Force - Battle Rounds 2,3,4\nOnslaught - Battle Round 2,3,4,5\n\n^^**Poxwalkers**^^ unit from your army gain the ^^**Battleline**^^ keyword.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Gnawing Hunger (1 CP)",
+                    "id": "b255-810a-21e9-5fc4",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own command"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Poxwalkers"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "M +1\", melee A and S +1 through turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Smeared With Filth (1 CP)",
+                    "id": "fee2-2af9-8a68-54ab",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Fight on destruction"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Destroyed Poxwalkers"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Choose enemy attacker; Afflicted permanently."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hidden Amongst The Dead (1 CP)",
+                    "id": "9a20-5518-064d-50c2",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own movement reinforcement step"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Unattached Poxwalkers in strategic reserves"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Deep Strike for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Grip Of The Walking Pox (1 CP)",
+                    "id": "fdfa-17ab-a456-5bc3",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Fight on target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Targeted Poxwalkers"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "After enemy fights, D6 per slain Poxwalker: each 6 deals 1 MW; if unit survives, enemy deaths count for Curse of Walking Pox."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Shock And Horror (1 CP)",
+                    "id": "68a9-9cd9-601d-586c",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own charge after move"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG charger"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "All engaged enemies test battle-shock at -1."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Shambling Wall (1 CP)",
+                    "id": "2184-0619-96fe-5d5a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Enemy shooting when targeted"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG target plus Poxwalkers within 3\" visible to both units"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "After wound rolls opponent chooses wounds one by one, ending attack and destroying Poxwalkers equal to attack D; remaining attacks continue when Poxwalkers gone."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "Devastating Wounds bypass this process."
+                      }
+                    ]
                   }
                 ]
               },
@@ -7970,10 +8615,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Death Lord's Chosen",
+                    "id": "acb4-83a1-6930-5905",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Priority Assets."
+                  },
+                  {
                     "name": "Deadly Vectors",
                     "id": "f105-0f20-ed0e-317f",
                     "description": "In your opponent's Command phase, roll 2D6 for each Afflicted enemy unit, subtracting 1 from the result if that unit is Below Half-strength. If the result is 6 or less, that enemy unit suffers D3 mortal wounds.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Grim Reapers (1 CP)",
+                    "id": "e386-fe94-a2fb-52d5",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Fight before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Terminator unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Reroll hits vs non-monster/non-vehicle for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Signal Pox (1 CP)",
+                    "id": "8ec2-c450-791f-5add",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own command"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Lord of Virulence model"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Pick visible objective within 30\"; enemies in range Afflicted until next own turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Blooming Pestilence (1 CP)",
+                    "id": "34a4-3fbe-8bf8-5090",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Epic Deed Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Start of any phase"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Terminator unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Contagion range +3\" for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Undying Spite (1 CP)",
+                    "id": "419f-f543-4ac4-5147",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Fight on target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Targeted Terminator unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Unfought destroyed model fights after attacker on 4+, then removed."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Mortarion's Teachings (1 CP)",
+                    "id": "dbc5-c904-76c1-57ae",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own shooting before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Terminator unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Ranged weapons gain Assault and Heavy through phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Sickening Impact (1 CP)",
+                    "id": "a2fa-dd01-8fab-5a0f",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own charge after move"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Terminator unit that charged"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Choose engaged enemy, D6 per friendly model engaging that enemy; 1 MW each 2+, max 6."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -8042,10 +8929,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Mortarion's Hammer",
+                    "id": "ac81-a8f0-edd1-52bd",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Purge the Foe."
+                  },
+                  {
                     "name": "Miasmic Bombardment",
                     "id": "bdb7-fa1a-4ee8-a078",
                     "description": "At the start of the battle round, select a number of enemy units more than 12\" away from every model in your army that is on the battle field. Until the end of the battle round, those enemy units are Afflicted. The maximum number of units you can select in this way depends on the battle size, as shown below.\n\nIncursion - 1 Unit\nStrike Force - 2 Units\nOnslaught - 3 Units",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Drawn To Despair (1 CP)",
+                    "id": "5111-ee7d-12f1-5dc3",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own shooting before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Reroll hits vs visible non-aircraft enemy in its deployment zone for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Eyestinger Storm (1 CP)",
+                    "id": "1816-5516-15e6-5fa2",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Enemy command"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG vehicle"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Pick visible objective; Afflicted enemies in range test battle-shock, no further tests that phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Stinking Mire (1 CP)",
+                    "id": "89cd-7da6-2272-5797",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Start of enemy charge"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Unengaged DG vehicle"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Visible enemy within 12\" has -1 charge."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Blighted Land (2 CP)",
+                    "id": "69af-aff2-e1da-53a4",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "End of own movement"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG vehicle"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Pick visible terrain within 24\"; enemies within 3\" of terrain are Afflicted until next own turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Font Of Filth (1 CP)",
+                    "id": "5922-e4ea-367b-5e95",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own shooting before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG vehicle"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Ranged weapons gain Assault this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Relentless Grind (1 CP)",
+                    "id": "5873-ed3d-9a56-59f6",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own movement or charge before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG vehicle"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Normal/advance/charge can pass horizontally through terrain this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -8114,10 +9243,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Champions of Contagion",
+                    "id": "02d7-5d02-c800-5014",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Take and Hold."
+                  },
+                  {
                     "name": "Manifold Maladies",
                     "id": "0ce6-ea96-c84b-c600",
                     "description": "At the start of the battle round, you can select one of the Plagues listed in Nurgle's Gift. Until the end of the battle, that is your chosen Plague instead of any previously chosen Plague.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Blessings Of Filth (1 CP)",
+                    "id": "917e-db17-4c57-5643",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own shooting or fight before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG attached unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Critical hits on natural 5+ for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Malignance Magnified (2 CP)",
+                    "id": "6e72-c9c9-b6bd-5057",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own shooting or fight before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG attached unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Reroll hits and wounds versus enemies below starting strength for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Grotesque Fortitude (1 CP)",
+                    "id": "c417-05a9-875c-549e",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Enemy shooting or fight on target selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Targeted DG attached unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "T +2 until phase ends."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Mobile Vector (1 CP)",
+                    "id": "c2e4-ae79-4d54-5696",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own movement before reinforcements"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Unattached DG character"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Attach to eligible friendly DG unit within 2\" horizontal/5\" vertical; not battle-shocked or already at leader limit (two or one character leading); adjust starting strength."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Rabid Infusion (1 CP)",
+                    "id": "6441-ca10-98d7-50e0",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Start of fight"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG unit containing 2 characters"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Fights First this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Death’s Heads (1 CP)",
+                    "id": "31ce-c573-20b9-59f5",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Wargear Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own shooting before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Unengaged Biologus Putrifier unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Visible non-vehicle enemy within 8\" suffers all Plagues until next own turn starts."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -8186,10 +9557,252 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Tallyband Summoners",
+                    "id": "f4b7-4d5c-8d9b-5972",
+                    "hidden": false,
+                    "description": "Detachment cost: 2 DP.\nAvailable Force Dispositions: Disruption."
+                  },
+                  {
                     "name": "Reverberant Rancidity",
                     "id": "54f8-e273-c8e4-03e2",
-                    "description": "While a ^^**Plague Legions^^** unit from your army is within 7\" of one or more ^^**Death Guard^^** units from your army, that ^^**Plague Legions^^** unit has the Nurgle's Gift ability.\n\nWhile a ^^**Death Guard^^** unit from your army is within 7\" of one or more ^^**Plague Legions^^** units from your army, add 3\" to that ^^**Death Guard^^** unit's Contagion Range.",
+                    "description": "While a ^^**Plague Legions^^** unit from your army is within 7\" of one or more ^^**Death Guard^^** units from your army, that ^^**Plague Legions^^** unit has the Nurgle's Gift ability.\n\nWhile a ^^**Death Guard^^** unit from your army is within 7\" of one or more ^^**Plague Legions^^** units from your army, add 3\" to that ^^**Death Guard^^** unit's Contagion Range.\n\nPlague Legions allies: max 500/1000/1500 pts in Incursion/Strike Force/Onslaught; none can be your Warlord.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Clutching Corruption (1 CP)",
+                    "id": "b809-a170-6689-53c6",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Battle Tactic Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Fight before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Reroll hits vs enemies engaged with friendly Plague Legions this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "All Is Rot (1 CP)",
+                    "id": "0811-1c3d-4631-56f7",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own shooting"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Engaged Plague Legions"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Ignore engagement for ranged target selection; whenever engaged enemy model loses wound, 5+ deals 1 MW to your unit after attacker finishes."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Persistent Pests (1 CP)",
+                    "id": "4fc7-5e37-c075-5e8b",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Any phase on destruction"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Destroyed Nurglings"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Add identical full-strength/wounds unit to strategic reserves."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "Once per battle."
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Avatars Of Decay (1 CP)",
+                    "id": "8afd-0e77-36db-5365",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own shooting"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Plague Legions"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Enemies within 6\" Afflicted for phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Mireslick (1 CP)",
+                    "id": "9f28-98fa-b243-5f5e",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Enemy movement on fallback selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Plague Legions engaging non-monster/non-vehicle"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Engaged enemy must pass Ld test to fallback this phase; failure forces stationary."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Fleshy Avalanche (1 CP)",
+                    "id": "1897-6e53-cdb9-5a7f",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Strategic Ploy Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own movement or charge before activation"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Plague Legions monster"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Normal/advance/charge horizontally through terrain this phase."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -8258,10 +9871,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Contagion Engines",
+                    "id": "f39b-8de9-8be6-5950",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Reconnaissance."
+                  },
+                  {
                     "name": "Warped and Rusted Animus",
                     "id": "128c-110a-7ad0-bd7c",
-                    "description": "Friendly FOETID BLOAT‑DRONE/FOETID BLOAT‑DRONE WITH HEAVY BLIGHT LAUNCHER/HELBRUTE/MYPHITIC BLIGHT‑HAULER units have CONTAGION ENGINE. \n- Friendly CONTAGION ENGINE units’ ranged attacks have [ASSAULT]. \n",
+                    "description": "Friendly FOETID BLOAT‑DRONE/FOETID BLOAT‑DRONE WITH HEAVY BLIGHT LAUNCHER/HELBRUTE/MYPHITIC BLIGHT‑HAULER units have CONTAGION ENGINE. \n- Friendly CONTAGION ENGINE units’ ranged attacks have [ASSAULT]. \n\nUnique ENGINES tag.",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Bloodrust Deluge (1 CP)",
+                    "id": "dce2-055c-3bb6-5b5a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Contagion Engines Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own shooting when selected"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Contagion Engine"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Visible enemy becomes Afflicted until engine's attacks finish."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Soulrot Flux (1 CP)",
+                    "id": "3818-81a5-d793-5727",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Contagion Engines Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Enemy movement on fallback selection"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Contagion Engine engaging enemy"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Roll D6: 1=1 MW, 2-5=D3 MW, 6=3 MW to enemy."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Fresh Vectors (1 CP)",
+                    "id": "378e-f25f-bcdf-53e3",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Contagion Engines Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own shooting or fight when selected"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "Contagion Engine"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Reroll wound rolls of 1."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               },
@@ -8330,10 +10068,135 @@
                 ],
                 "rules": [
                   {
+                    "name": "Force Disposition — Paragons of Putrescence",
+                    "id": "9734-e55f-972b-55fd",
+                    "hidden": false,
+                    "description": "Detachment cost: 1 DP.\nAvailable Force Dispositions: Priority Assets."
+                  },
+                  {
                     "name": "Hypervirulent Strains",
                     "id": "d785-c229-a3c7-b1de",
                     "description": "Friendly **DEATH GUARD CHARACTER** units have +3\" to their **Contagion Range** (to a maximum of 12\").",
                     "hidden": false
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Simultaneous Contamination (1 CP)",
+                    "id": "92f7-c940-85a5-553f",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Paragons of Putrescence Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Own shooting when starting action"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG character unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Action does not prevent shooting."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Aggravus Spasms (1 CP)",
+                    "id": "bcfc-ce81-ad49-5e0a",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Paragons of Putrescence Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Start of own shooting"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG character unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "Visible enemy in contagion range gains +6\" detection range."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Territorial Infection (1 CP)",
+                    "id": "d0e2-d19a-997a-504f",
+                    "hidden": false,
+                    "typeName": "Stratagems",
+                    "typeId": "254b-47a9-7d70-55f2",
+                    "characteristics": [
+                      {
+                        "name": "CP",
+                        "typeId": "e0a2-08fd-45ae-509b",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Type",
+                        "typeId": "e728-4a47-735b-5516",
+                        "$text": "Paragons of Putrescence Stratagem"
+                      },
+                      {
+                        "name": "When",
+                        "typeId": "8aa7-e74d-9617-52f7",
+                        "$text": "Start of command phase"
+                      },
+                      {
+                        "name": "Target",
+                        "typeId": "74ff-64d1-ce89-53f3",
+                        "$text": "DG character unit"
+                      },
+                      {
+                        "name": "Effect",
+                        "typeId": "1c6a-e602-5926-5a42",
+                        "$text": "OC +1 through turn."
+                      },
+                      {
+                        "name": "Restrictions / FAQ",
+                        "typeId": "ab19-fde2-68e1-5cc6",
+                        "$text": "—"
+                      }
+                    ]
                   }
                 ]
               }
@@ -8433,7 +10296,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 185
+            "value": 170
           },
           {
             "name": "Crusade Points",
@@ -8530,6 +10393,13 @@
             "id": "8a8-9010-3dbb-9c5b",
             "hidden": false,
             "targetId": "ea42-7d15-fd81-73d6",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "c47a-9418-dc29-5f52",
+            "hidden": false,
+            "targetId": "856f-f3b3-5305-5774",
             "type": "rule"
           }
         ],
@@ -8796,7 +10666,7 @@
             ]
           },
           {
-            "name": "Fevered Strategist",
+            "name": "Tactical Leader",
             "id": "0f8a-2008-862e-8af6",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -8804,7 +10674,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per Battle Round, one model from your army with this ability can use it when a friendly ^^**Death Guard^^** unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that Stratagem by 1CP.",
+                "$text": "Once per battle round per army, using a Core Stratagem targeting this unit costs 1 CP less.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -9131,6 +11001,13 @@
             "id": "96e0-a037-7586-63c9",
             "hidden": false,
             "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "b316-fc72-970a-5ab1",
+            "hidden": false,
+            "targetId": "856f-f3b3-5305-5774",
             "type": "rule"
           }
         ],
@@ -9683,7 +11560,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -9751,6 +11628,13 @@
             "id": "fab3-4597-8608-e9d4",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "8782-1e17-eaae-523e",
+            "hidden": false,
+            "targetId": "856f-f3b3-5305-5774",
             "type": "rule"
           }
         ],
@@ -13040,6 +14924,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "d207-706b-af33-5ce2",
+            "hidden": false,
+            "targetId": "856f-f3b3-5305-5774",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -13868,6 +15759,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "59c8-2d5c-5398-514f",
+            "hidden": false,
+            "targetId": "856f-f3b3-5305-5774",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -14155,7 +16053,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "The first time a model with this ability is destroyed in a battle round, roll one D6 at the end of the phase. On a 2+, set that model back up on the battlefield, as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with 3 wounds remaining. Each model can only be set up in this way once per battle.",
+                "$text": "Once per battle per unit, when a model with this ability dies, roll D6 at phase end. On 2+, restore it near its former position, outside engagement, with 3 wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -15777,7 +17675,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 60
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -16069,6 +17967,46 @@
                     "shared": true,
                     "type": "atLeast",
                     "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "9900-77d7-10e3-5c91",
+                        "childName": "Malignant Plaguecaster",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -16773,7 +18711,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -17048,7 +18986,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 175,
+            "value": 190,
             "conditions": [
               {
                 "childId": "model",
@@ -20859,7 +22797,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 130,
+            "value": 140,
             "conditions": [
               {
                 "id": "f3c9-f1b2-86e0-341f",
@@ -28291,7 +30229,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 370,
+            "value": 390,
             "conditions": [
               {
                 "id": "995e-4eaa-5f0c-fe61",
@@ -30601,6 +32539,62 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 190,
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 2
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "35b2-7490-1a7b-cd99",
+                        "childName": "Myphitic Blight-hauler",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "profiles": [
@@ -30649,7 +32643,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 95
+                "value": 0
               },
               {
                 "name": "Crusade Points",
@@ -31295,6 +33289,13 @@
                 ]
               }
             ]
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 105
           }
         ]
       },
@@ -33884,7 +35885,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                "$text": "Units disembarking from this model after its Normal move make an Assault Disembark move (Core Rules 18.06).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -35751,6 +37752,13 @@
                     "hidden": false,
                     "targetId": "c5c8-8b58-b8b6-7786",
                     "type": "rule"
+                  },
+                  {
+                    "name": "Lethal Hits",
+                    "id": "373b-5f2b-da64-5781",
+                    "hidden": false,
+                    "targetId": "d1d1-611e-5191-1095",
+                    "type": "rule"
                   }
                 ],
                 "profiles": [
@@ -36305,7 +38313,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -36969,7 +38977,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 375
+            "value": 390
           },
           {
             "name": "Crusade Points",
@@ -37068,6 +39076,13 @@
             "id": "cbdc-3975-fcbe-7869",
             "hidden": false,
             "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "c384-c4b9-8446-53b1",
+            "hidden": false,
+            "targetId": "856f-f3b3-5305-5774",
             "type": "rule"
           }
         ],
@@ -45563,6 +47578,13 @@
             "hidden": false,
             "targetId": "ea42-7d15-fd81-73d6",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "8f02-7f4f-8584-5bac",
+            "hidden": false,
+            "targetId": "856f-f3b3-5305-5774",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -46695,7 +48717,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 265
+            "value": 255
           },
           {
             "name": "Crusade Points",
@@ -47566,7 +49588,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 280
+            "value": 270
           },
           {
             "name": "Crusade Points",
@@ -48122,7 +50144,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -48270,7 +50292,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "If you control an objective marker at the end of your Command phase and this unit is within range of that objective marker, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.",
+                "$text": "At the end of your Command phase, an objective you control within range of this unit remains yours until an opponent exceeds your Level of Control over it at the end of a phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -48773,7 +50795,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -48868,7 +50890,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 220,
+            "value": 200,
             "conditions": [
               {
                 "childId": "model",
@@ -50166,7 +52188,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 45
+            "value": 40
           },
           {
             "name": "Crusade Points",
@@ -55030,7 +57052,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 15
+            "value": 10
           },
           {
             "name": "Crusade Points",
@@ -55407,7 +57429,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 40
+                "value": 25
               },
               {
                 "name": "Crusade Points",
@@ -55544,7 +57566,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 30
               },
               {
                 "name": "Crusade Points",
@@ -58226,7 +60248,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 35
+                "value": 20
               },
               {
                 "name": "Crusade Points",
@@ -67530,6 +69552,14 @@
             ]
           }
         ]
+      }
+    ],
+    "rules": [
+      {
+        "name": "Pact of Decay",
+        "id": "4270-bf7d-3ddd-5fd7",
+        "hidden": false,
+        "description": "PLAGUE LEGIONS cannot be chosen as the Army Faction unless a rule explicitly allows it."
       }
     ]
   }
