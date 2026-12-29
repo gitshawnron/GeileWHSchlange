@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 9,
+    "revision": 10,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -8530,48 +8530,6 @@
                 "shared": true,
                 "type": "max",
                 "value": 6
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "51b2-306e-1021-d207",
-                "type": "increment",
-                "value": 20,
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "localConditionGroups": [
-                      {
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "scope": "parent",
-                        "type": "atLeast",
-                        "value": 1,
-                        "conditions": [
-                          {
-                            "childId": "any",
-                            "field": "selections",
-                            "scope": "self",
-                            "shared": true,
-                            "type": "before",
-                            "value": 1
-                          },
-                          {
-                            "childId": "9b89-f132-4fef-8e51",
-                            "childName": "Victrix Honour Guard",
-                            "field": "selections",
-                            "scope": "self",
-                            "shared": true,
-                            "type": "instanceOf",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
               }
             ],
             "selectionEntries": [
