@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 30,
+    "revision": 31,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -114010,24 +114010,51 @@
                     "value": "Max 1 power fist per 5 models",
                     "conditionGroups": [
                       {
-                        "type": "and",
-                        "conditions": [
+                        "type": "or",
+                        "conditionGroups": [
                           {
-                            "childId": "model",
-                            "field": "selections",
-                            "scope": "2078-97ce-8793-3382",
-                            "shared": true,
-                            "type": "lessThan",
-                            "value": 10
+                            "type": "and",
+                            "conditions": [
+                              {
+                                "childId": "model",
+                                "field": "selections",
+                                "scope": "2078-97ce-8793-3382",
+                                "shared": true,
+                                "type": "lessThan",
+                                "value": 10
+                              },
+                              {
+                                "childId": "8154-2146-1197-90be",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "21d2-2e3d-5d22-ee9a",
+                                "shared": true,
+                                "type": "greaterThan",
+                                "value": 1
+                              }
+                            ]
                           },
                           {
-                            "childId": "8154-2146-1197-90be",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "21d2-2e3d-5d22-ee9a",
-                            "shared": true,
-                            "type": "greaterThan",
-                            "value": 1
+                            "type": "and",
+                            "conditions": [
+                              {
+                                "childId": "model",
+                                "field": "selections",
+                                "scope": "2078-97ce-8793-3382",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 10
+                              },
+                              {
+                                "childId": "8154-2146-1197-90be",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "21d2-2e3d-5d22-ee9a",
+                                "shared": true,
+                                "type": "greaterThan",
+                                "value": 2
+                              }
+                            ]
                           }
                         ]
                       }
@@ -114039,24 +114066,51 @@
                     "value": "Max 1 meltagun per 5 models",
                     "conditionGroups": [
                       {
-                        "type": "and",
-                        "conditions": [
+                        "type": "or",
+                        "conditionGroups": [
                           {
-                            "childId": "model",
-                            "field": "selections",
-                            "scope": "2078-97ce-8793-3382",
-                            "shared": true,
-                            "type": "lessThan",
-                            "value": 10
+                            "type": "and",
+                            "conditions": [
+                              {
+                                "childId": "model",
+                                "field": "selections",
+                                "scope": "2078-97ce-8793-3382",
+                                "shared": true,
+                                "type": "lessThan",
+                                "value": 10
+                              },
+                              {
+                                "childId": "f0ee-44c4-e1b1-42d",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "21d2-2e3d-5d22-ee9a",
+                                "shared": true,
+                                "type": "greaterThan",
+                                "value": 1
+                              }
+                            ]
                           },
                           {
-                            "childId": "f0ee-44c4-e1b1-42d",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "21d2-2e3d-5d22-ee9a",
-                            "shared": true,
-                            "type": "greaterThan",
-                            "value": 1
+                            "type": "and",
+                            "conditions": [
+                              {
+                                "childId": "model",
+                                "field": "selections",
+                                "scope": "2078-97ce-8793-3382",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 10
+                              },
+                              {
+                                "childId": "f0ee-44c4-e1b1-42d",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "21d2-2e3d-5d22-ee9a",
+                                "shared": true,
+                                "type": "greaterThan",
+                                "value": 2
+                              }
+                            ]
                           }
                         ]
                       }
